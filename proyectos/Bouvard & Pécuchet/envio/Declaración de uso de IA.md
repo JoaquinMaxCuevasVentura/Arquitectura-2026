@@ -33,6 +33,7 @@ Ninguna herramienta figura como autora. El autor eligió el tema, el método y l
 3. Quién hizo la lectura humana de la Tabla 2 y quiénes codificaron las salidas del apartado 5.
 4. Si entra el mosaico de imágenes generadas en el apartado 5: decir con qué modelo se hizo y revisar las condiciones de uso de ese servicio sobre la publicación de sus imágenes (ver `Figuras - pies, créditos y permisos.md`).
 5. En la plataforma OJS, pegar la misma declaración en «Comentarios al editor», además de dejarla en el archivo.
+6. Si interviene otra herramienta (por ejemplo, Codex de OpenAI), nombrarla junto a Claude en «Como herramienta de trabajo», con sus funciones y apartados, a partir de `Registro de contribuciones de IA.md`.
 
 ## Versión corta para OJS (si el campo tiene límite)
 
