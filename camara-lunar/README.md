@@ -28,8 +28,16 @@ La investigación inicial citaba sus fuentes con enlaces de redirección de Goog
 - **CompressorCam usa lente y filtro ND**, no estenopo.
 - **De las dos calculadoras de exposición, solo `ehagan` corrige la falla de reciprocidad**, y lo hace para papel Ilford MGIV.
 
+## Ensayos
+
+| Ensayo | Estado | Hallazgo principal |
+|---|---|---|
+| [1. Latas solarigráficas](ensayos/01_latas_solarigraficas/guia.md) | Guía lista; falta armarlas | En La Paz, **una lata que mira al norte no graba nada entre noviembre y febrero**, porque el sol pasa por la mitad sur del cielo. Para empezar ahora hay que mirar al sur. Con el *shift*, la lata ve un sol más alto sin torcer las verticales |
+| [2. Sin lente, en la computadora](ensayos/02_sin_lente_en_computadora/README.md) | Hecho | La reconstrucción funciona en una computadora común. Si se reconstruye con la PSF del dibujo, la imagen no desaparece: se descompone, porque la grilla de ventanas sobrevive pero el cielo se deshace. **La luna llena sirve para calibrar cada placa** |
+
 ## Decisiones pendientes
 
+- [ ] Armar y exponer la tanda de latas del ensayo 1. La exposición de un *phaxsi* va de la luna nueva del 8 de diciembre a la del 7 de enero.
 - [ ] Ruta técnica: 1, 2, 3a o 3b (o un cruce entre ellas).
 - [ ] Soporte: película en rollo 120, papel fotográfico, sensor digital o escáner.
 - [ ] Nombre definitivo, consultado con un hablante.
@@ -43,7 +51,10 @@ camara-lunar/
 ├── README.md                          este archivo
 ├── nombre/
 │   └── propuestas.md                  candidatos de nombre (aymara, quechua, neologismos)
-└── investigacion/
-    ├── rutas.md                       las tres rutas, corregidas y comparadas
-    └── referencias_verificadas.md     repositorios citados, verificados uno por uno
+├── investigacion/
+│   ├── rutas.md                       las tres rutas, corregidas y comparadas
+│   └── referencias_verificadas.md     repositorios citados, verificados uno por uno
+└── ensayos/
+    ├── 01_latas_solarigraficas/       guía de armado, cálculo del sol en La Paz y gráfico
+    └── 02_sin_lente_en_computadora/   reconstructor ADMM, toma real de cinta y simulación
 ```

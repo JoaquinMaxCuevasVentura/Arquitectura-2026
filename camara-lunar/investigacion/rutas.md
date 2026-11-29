@@ -45,7 +45,11 @@ Se cruza con *contenida*.
 
 **Riesgos.** Es la ruta más técnica: hay que instalar el entorno Python y calibrar con cuidado, y las reconstrucciones son de baja calidad. Además, LenslessPiCam es AGPL-3.0, así que el código derivado tendría que publicarse con la misma licencia.
 
-**Primer ensayo, sin construir nada.** LenslessPiCam publica fotos de su *TapeCam* en Hugging Face. Se puede instalar el software y reconstruir esas tomas para ver si el proceso y la estética interesan antes de comprar el sensor.
+**Primer ensayo: hecho.** Ver [`../ensayos/02_sin_lente_en_computadora/`](../ensayos/02_sin_lente_en_computadora/README.md).
+
+- Se reconstruyó una toma real de cinta adhesiva de LenslessPiCam con un reconstructor propio.
+- Se simuló una placa perforada a mano. Si se reconstruye con la PSF del dibujo, la imagen se descompone a partir de unos 25 µm de error por agujero.
+- La luna llena sirve como fuente puntual para medir la PSF de cada placa.
 
 ---
 
@@ -73,7 +77,9 @@ Se cruza con *Cosecha de piedras*.
 
 **Riesgos.** Que la lata se pierda o la roben, que entre humedad y que haya que esperar semanas para saber si funcionó.
 
-**Primer ensayo.** Tres o cuatro latas en lugares distintos durante una semana; después se escanean. En una segunda tanda, una lata con *shift*.
+**Primer ensayo.** La guía de armado, con medidas y una tanda de cuatro latas, está en [`../ensayos/01_latas_solarigraficas/guia.md`](../ensayos/01_latas_solarigraficas/guia.md).
+
+Un dato que cambia la orientación: en La Paz, entre noviembre y febrero, el sol pasa por la mitad sur del cielo y al mediodía casi por el cenit, así que **una lata que mira al norte no graba nada**. Para empezar ahora hay que mirar al sur. Mirar al norte sirve para una exposición de solsticio a solsticio, que empieza a grabar en marzo.
 
 ---
 
@@ -131,6 +137,6 @@ Se cruza con las panorámicas rotas de Llewellyn Hensley y con las capas tempora
 
 La ruta 1 es el salto conceptual más fuerte y la que más dialoga con *contenida*. También es la más difícil. Los ensayos de las otras rutas cuestan casi nada y uno de ellos tarda semanas en dar resultado, así que conviene hacer tres cosas en paralelo:
 
-1. **Esta semana:** armar dos o tres latas solarigráficas (ruta 2) y dejarlas expuestas. Son lo más barato y lo que más tarda en dar resultado, así que conviene empezar ya, elijas la ruta que elijas.
-2. **Mientras tanto:** instalar LenslessPiCam y reconstruir las tomas públicas de *TapeCam* (ruta 1), sin comprar hardware.
+1. **Esta semana:** armar las latas solarigráficas (ruta 2) siguiendo la [guía](../ensayos/01_latas_solarigraficas/guia.md) y dejarlas expuestas mirando al sur. Son lo más barato y lo que más tarda en dar resultado, así que conviene empezar ya, elijas la ruta que elijas.
+2. **Hecho:** se reconstruyó una toma pública de cinta adhesiva y se simuló el error de la mano (ruta 1), sin comprar hardware. Ver el [ensayo 2](../ensayos/02_sin_lente_en_computadora/README.md).
 3. **Con esos dos resultados:** decidir si la cámara final es sin lente, solarigráfica o un cruce entre ambas, por ejemplo una caja sin lente que exponga un ciclo lunar entero. Recién entonces armar la lista de piezas y los costos en La Paz.

@@ -21,6 +21,8 @@ Reparos:
 
 Para la imagen que produce la cámara se puede usar un derivado: una *jayri* hace **jayrigrafías**.
 
+El ensayo 2 refuerza el nombre. En la ruta sin lente, cada placa se calibra fotografiando la luna llena, la *urt'a* ([ver ensayo](../ensayos/02_sin_lente_en_computadora/README.md)). La cámara es la luna que no se ve, y aprende a ver con la luna llena.
+
 ## Otros candidatos
 
 | Nombre | Lengua | Qué significa | Por qué sirve | Reparos |
