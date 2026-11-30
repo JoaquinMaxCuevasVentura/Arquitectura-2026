@@ -21,7 +21,7 @@ with TemporaryDirectory() as carpeta, ZipFile(raiz/'fabricacion.zip') as z:
     assert z.testzip() is None
     step = Path(z.extract(f'Jayri-{p.REVISION}.step',carpeta))
     assert hashlib.sha256(step.read_bytes()).hexdigest()==revision['step_sha256']
-    assert len(cq.importers.importStep(str(step)).solids().vals())==7
+    assert len(cq.importers.importStep(str(step)).solids().vals())==11
     for nombre, anillos in [('frontal',p.JUNTA_FRONTAL),('trasera',p.JUNTA_TRASERA)]:
         plano = ezdxf.readfile(z.extract(f'junta-{nombre}.dxf',carpeta))
         assert plano.units==ezdxf.units.MM
@@ -32,4 +32,4 @@ with TemporaryDirectory() as carpeta, ZipFile(raiz/'fabricacion.zip') as z:
             coords = perfil.get_points(format='xy')
             assert max(x for x,y in coords)-min(x for x,y in coords)==ancho
             assert max(y for x,y in coords)-min(y for x,y in coords)==alto
-print('Revisión íntegra. Siete sólidos en STEP, seis láminas y cuatro contornos cerrados de junta.')
+print('Revisión íntegra. Once sólidos en STEP, seis láminas y cuatro contornos cerrados de junta.')

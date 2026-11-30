@@ -1,4 +1,4 @@
-"""Par estéreo de Jayri P2 para probar el parpadeo de Ken Jacobs.
+"""Par estéreo de Jayri para probar el parpadeo de Ken Jacobs.
 
 Importa las piezas del STEP de fabricación (vía los STL del paquete) y las
 renderiza desde dos puntos de vista separados en horizontal 1/30 de la
@@ -22,8 +22,8 @@ salida.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 escena = bpy.context.scene
 
-colores = {'A': (.037, .049, .05), 'B': (.49, .52, .50), 'C': (.043, .052, .055), 'D': (.065, .068, .064),
-           'E': (.09, .12, .12)}
+colores = {'A': (.018, .02, .021), 'B': (.60, .62, .61), 'C': (.015, .016, .017), 'D': (.02, .021, .022),
+           'E': (.035, .04, .043), 'K': (.075, .08, .083)}
 with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(zip_ruta) as z:
     for nombre, color in colores.items():
         ruta = z.extract(f'{nombre}.stl', tmp)
@@ -38,9 +38,9 @@ with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(zip_ruta) as z:
         bsdf = mat.node_tree.nodes['Principled BSDF']
         bsdf.inputs['Base Color'].default_value = (*color, 1)
         bsdf.inputs['Roughness'].default_value = .45
-        bsdf.inputs['Metallic'].default_value = .3 if nombre in ('B', 'C') else .05
+        bsdf.inputs['Metallic'].default_value = .12 if nombre == 'B' else .04
         pieza.data.materials.append(mat)
-# Los STL de fabricación vienen en posición baja: C y D (hoja cerrada) se suben 10 mm.
+# Los STL de fabricación vienen en posición baja: C y la tapa D (puesta) se suben 10 mm.
 for nombre in ('C', 'D'):
     bpy.data.objects[nombre].location.z += .010
 

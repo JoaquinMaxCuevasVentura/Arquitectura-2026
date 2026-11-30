@@ -28,8 +28,9 @@ def apuntar(objeto, destino):
     objeto.rotation_euler = (Vector(destino) - objeto.location).to_track_quat('-Z','Y').to_euler()
 
 
-acabados = {'A': (.037,.049,.05), 'B': (.49,.52,.50), 'C': (.043,.052,.055), 'D': (.065,.068,.064),
-            'E': (.09,.12,.12), 'G-estenopo': (.12,.12,.11), 'H-papel': (.8,.8,.7)}
+acabados = {'A': (.018,.02,.021), 'B': (.60,.62,.61), 'C': (.015,.016,.017), 'D': (.02,.021,.022),
+            'E': (.035,.04,.043), 'K': (.075,.08,.083), 'G-estenopo': (.12,.12,.11), 'H-papel': (.8,.8,.7),
+            'P-pomo': (.02,.021,.022), 'Q-pomo-1': (.02,.021,.022), 'Q-pomo-2': (.02,.021,.022)}
 gris = material('Estudio de volumen',(.40,.40,.40),rugosidad=.78)
 piezas = []
 for nombre, color in acabados.items():
@@ -40,7 +41,7 @@ for nombre, color in acabados.items():
         vertice.co = (x/1000, z/1000, y/1000)
     pieza.data.flip_normals()
     pieza.data.materials.append(gris)
-    piezas.append((pieza, material(nombre,color,.3 if nombre in ('B','C') else .06)))
+    piezas.append((pieza, material(nombre,color,.12 if nombre == 'B' else .04, .5 if nombre in ('B','K') else .42)))
 
 bpy.ops.mesh.primitive_plane_add(size=20,location=(0,0,-.06005))
 bpy.context.object.data.materials.append(material('Mesa',(.41,.40,.37)))
@@ -75,4 +76,9 @@ escena.render.filepath = f'//{revision}.jpg'
 escena.render.image_settings.color_mode = 'RGB'
 bpy.context.preferences.filepaths.save_version = 0
 bpy.ops.wm.save_as_mainfile(filepath=str(salida / f'{revision}.blend'),compress=True)
+bpy.ops.render.render(write_still=True)
+# Vista trasera desde la izquierda: estrías del respaldo, pomos, líneas de mira y ranura de sombra.
+cam.location = (-.175, .335, .118)
+apuntar(cam, (.012, .028, -.004))
+escena.render.filepath = str(salida / f'{revision}-atras.jpg')
 bpy.ops.render.render(write_still=True)

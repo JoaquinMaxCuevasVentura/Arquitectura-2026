@@ -63,10 +63,22 @@ Los cambios respetan las restricciones de forma del [`AGENTS.md`](AGENTS.md): fr
 
 Para regenerar sin Blender instalado basta el módulo `bpy` 4.3 de PyPI, que requiere Python 3.11. Ver [`entorno.md`](entorno.md).
 
+## P3: la forma desde las referencias
+
+Con las cuatro referencias a la vista ([lectura](jayri/referencias.md)) se vio que P1 y P2 las traducían de manera débil. La costilla se leía como un asa. La hoja D, que no viene de ninguna referencia, tapaba el cráter. Y el cuerpo no tenía radios. P3 conserva la óptica y las mejoras de uso de P2, y cambia la forma:
+
+| Cambio | Referencia | Comprobación |
+|---|---|---|
+| **El cráter sobresale como bocina:** Ø33, con la boca de Ø30 a 12 mm del estenopo | 4 | El rayo a la esquina más lejana pasa con 2,1 mm de margen en la boca |
+| **La hoja D pasa a ser una tapa concéntrica**, moleteada, con 5,5 mm de faldón forrado de terciopelo y atada con un cordón | 2 y 3 | 0,25 mm de juego con la bocina. Los 24 rayos se bloquean con la tapa puesta y pasan con ella quitada |
+| **La costilla sale de A y se vuelve el soporte K**: placa gris doblada a 40° y separada del núcleo por 3 mm de ranura de sombra | 3 | La ranura mide 3,00 mm. K lleva la tuerca del trípode y la ranura de la lengüeta |
+| **Frente con esquinas R6 y chaflán de 0,8. Núcleo con aristas R3** | 1 | Sólidos válidos |
+| **Allen M3 × 8 a ras** en cajeras de Ø5,9 × 3. Los insertos delanteros pasan a ±47 para dejar pared | 2 | Sin interferencias en los 6 estados |
+| **Estrías en el respaldo E, pomo moleteado P y pomos hexagonales Q** | 2 y 4 | Las estrías sirven para encontrar el respaldo a tientas |
+
 ## Lo que queda pendiente
 
-- **P3: respaldo intercambiable de plata y litio.** Un mismo cuerpo que acepte papel o el sensor HQ, para lo cual hay que medir la montura real del HQ. Con eso F deja de ser una placa suelta.
+- **P4: respaldo intercambiable de plata y litio.** Un mismo cuerpo que acepte papel o el sensor HQ, para lo cual hay que medir la montura real del HQ. Con eso F deja de ser una placa suelta.
 - **Chasis con cortina** para llevar varias hojas sin volver al cuarto oscuro.
-- **Imprimir una probeta** de la guía, la lengüeta y el reborde, y medir el juego real antes de imprimir el cuerpo entero.
-- **Mostrar las cuatro referencias formales.** Si existen, conviene agregarlas a `jayri/referencias/` para poder discutir la forma.
-- **Decidir sobre la costilla:** si su peso visual justifica 19 mm de ancho.
+- **Imprimir una probeta** de la guía, la lengüeta y la tapa con su terciopelo, y medir el juego real antes de imprimir el cuerpo entero.
+- **Pomo con excéntrica** en lugar del pasador, más fiel a la referencia 2.

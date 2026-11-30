@@ -1,5 +1,16 @@
-"""Jayri, prototipo de taller (revisión en parametros.REVISION). CadQuery 2.7."""
-from math import sqrt
+"""Jayri, prototipo de taller (revisión en parametros.REVISION). CadQuery 2.7.
+
+Piezas impresas:
+  A  núcleo: cámara oscura, marco del papel, insertos, nivel, líneas de mira
+  B  frente redondeado con cajeras para tornillos Allen
+  C  corredera con el cráter-bocina y el estenopo
+  D  tapa del cráter: concéntrica, moleteada, con terciopelo (P1/P2: hoja que giraba)
+  E  respaldo con lengüeta y estrías
+  K  soporte doblado, separado del núcleo por una ranura de sombra (P1/P2: costilla de A)
+  P  pomo moleteado del pasador        Q  pomo hexagonal de los tornillos del respaldo (×2)
+  F  portamáscaras del banco digital
+"""
+from math import sqrt, tan, radians, degrees, atan2
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -7,10 +18,16 @@ import cadquery as cq
 import ezdxf
 
 ROOT = Path(__file__).resolve().parent
-from parametros import (PAPEL_Z, AREA, ESTENOPO, RECORRIDO, GIRO, PIVOTE, BOCA_RADIO,
-                        BOCA_Z, GARGANTA_RADIO, JUNTA_FRONTAL, JUNTA_TRASERA, REVISION,
-                        JUEGO_HOJA, REBORDE, LENGUETA, RANURA_JUEGO, NIVEL, MUESCAS, SURCO)
-ANCLAJES = [(x, y) for x in (-32.5, 32.5) for y in (-48.8, 48.8)]
+from parametros import (PAPEL_Z, AREA, ESTENOPO, RECORRIDO, GIRO, BOCA_RADIO, BOCA_Z, GARGANTA_RADIO,
+                        JUNTA_FRONTAL, JUNTA_TRASERA, REVISION, LENGUETA, RANURA_JUEGO, NIVEL, MUESCAS,
+                        SURCO, CRATER_RADIO, TAPA_JUEGO, TAPA_FALDON, TAPA_PARED, TERCIOPELO, MOLETEADO,
+                        RADIO_FRENTE, CHAFLAN_FRENTE, RADIO_CUERPO, AVELLANADO, ESTRIAS, SOPORTE)
+
+# Insertos M3. Delante bajan a ±47 para dejar pared a la cajera del tornillo Allen en B.
+# Detrás quedan en ±48,8 para no tocar la junta trasera.
+ANCLAJES_FRENTE = [(x, y) for x in (-32.5, 32.5) for y in (-47.0, 47.0)]
+ANCLAJES_FONDO = [(x, y) for x in (-32.5, 32.5) for y in (-48.8, 48.8)]
+TORNILLOS_SOPORTE = [(-25.0, 12.0), (25.0, 12.0), (0.0, 48.0)]   # (x, z) en la cara inferior de A
 
 
 def caja(x0, x1, y0, y1, z0, z1):
@@ -22,6 +39,11 @@ def cilindro(x, y, radio, z0, z1):
     return cq.Workplane("XY").workplane(offset=z0).center(x,y).circle(radio).extrude(z1-z0)
 
 
+def cilindro_y(x, z, radio, y0, y1):
+    """Cilindro con eje vertical (Y)."""
+    return cq.Workplane("XY").newObject([cq.Solid.makeCylinder(radio, y1-y0, cq.Vector(x,y0,z), cq.Vector(0,1,0))])
+
+
 def ventana(x, y, radio, recorrido, z0, z1):
     return (cq.Workplane("XY").workplane(offset=z0).center(x,y+recorrido/2)
             .slot2D(recorrido+2*radio, 2*radio, 90).extrude(z1-z0))
@@ -31,45 +53,43 @@ def rectangulo(ancho, alto, z0, z1):
     return caja(-ancho/2,ancho/2,-alto/2,alto/2,z0,z1)
 
 
+def estriado(pieza, radio, cantidad, ancho, hondo, z0, z1):
+    """Estrías longitudinales en un cilindro de eje Z centrado en el origen."""
+    for i in range(cantidad):
+        surco = (cq.Workplane("XY").newObject([cq.Solid.makeBox(2*hondo, ancho, z1-z0,
+                 cq.Vector(radio-hondo, -ancho/2, z0))])
+                 .rotate((0,0,0), (0,0,1), i*360/cantidad))
+        pieza = pieza.cut(surco)
+    return pieza
+
+
 def cuerpo():
-    pieza = caja(-40,46,-52,52,.15,58)
+    envolvente = caja(-40,46,-52,52,.15,58).edges("|Z").fillet(RADIO_CUERPO)
+    pieza = envolvente
     pieza = pieza.cut(caja(-13,13,-11,21,-1,4))
     junta_frontal = rectangulo(*JUNTA_FRONTAL[0],0,.85).cut(rectangulo(*JUNTA_FRONTAL[1],-1,1))
     pieza = pieza.cut(junta_frontal.translate((0,5,0)))
     pieza = pieza.cut(rectangulo(69,90,3.15,53.5))
     pieza = pieza.cut(rectangulo(*AREA,53,59)).cut(rectangulo(64.6,84.6,PAPEL_Z,59))
-    # P2: muescas de borde. Extienden la ventana y marcan el margen de cada negativo.
+    # Muescas de borde: extienden la ventana y marcan el margen de cada negativo.
     for x0,x1,y0,y1 in MUESCAS:
         pieza = pieza.cut(caja(x0,x1,y0,y1,53,55.2))
-    # Dos macizos por columna protegen los insertos en las paredes delgadas.
-    # P2: se recortan a la envolvente; en P1 asomaban 2,05 mm por arriba.
-    envolvente = caja(-40,46,-52,52,.15,58)
-    for x,y in ANCLAJES:
+    # Macizos de los insertos, recortados a la envolvente.
+    for x,y in ANCLAJES_FRENTE:
         pieza = pieza.union(cilindro(x,y,5.25,.15,8).intersect(envolvente))
+    for x,y in ANCLAJES_FONDO:
         pieza = pieza.union(cilindro(x,y,5.25,49,58).intersect(envolvente))
     junta = rectangulo(*JUNTA_TRASERA[0],57.3,59).cut(rectangulo(*JUNTA_TRASERA[1],57,60))
     pieza = pieza.cut(junta)
-    for x,y in ANCLAJES:
+    for x,y in ANCLAJES_FRENTE:
         pieza = pieza.cut(cilindro(x,y,2.2,-1,6.8))
-        if y > 0:  # P2: atrás solo los dos de arriba; abajo engancha la lengüeta de E.
+    for x,y in ANCLAJES_FONDO:
+        if y > 0:  # atrás, solo los dos de arriba: abajo engancha la lengüeta de E
             pieza = pieza.cut(cilindro(x,y,2.2,50,60))
-    # Perfil local en Y,Z. La costilla cierra sobre la base y un puente posterior.
-    perfil = [(-60,-2),(-60,62),(8,62),(52,36),(48,29),(6,54),(-52,54),(-52,-2)]
-    costilla = cq.Workplane("YZ").workplane(offset=57).polyline(perfil).close().extrude(8)
-    base = caja(-40,65,-60,-52,-2,62)
-    pieza = pieza.union(base).union(costilla).union(caja(45,60,24,29,46,50))
-    # Bolsillo lateral para tuerca 1/4-20 de 7/16 pulgadas entre caras.
-    tuerca = (cq.Workplane("XZ").center(0,26).polygon(6,11.45*2/sqrt(3))
-              .extrude(6).translate((0,-52.6,0)))
-    entrada = caja(-42,0,-58.6,-52.6,20.275,31.725)
-    paso = cq.Workplane("XZ").center(0,26).circle(3.5).extrude(7.8).translate((0,-52.2,0))
-    pieza = pieza.cut(tuerca).cut(entrada).cut(paso)
-    # P2: ranura en la base para la lengüeta del respaldo.
-    ancho, espesor, largo = LENGUETA
-    zc = 58 + 1.5
-    pieza = pieza.cut(caja(-ancho/2-RANURA_JUEGO, ancho/2+RANURA_JUEGO, -52-largo-RANURA_JUEGO, -51.9,
-                           zc-espesor/2-RANURA_JUEGO, zc+espesor/2+RANURA_JUEGO))
-    # P2: alojamiento del nivel de burbuja y líneas de mira grabadas.
+    # Insertos para fijar A sobre el soporte K, desde abajo.
+    for x,z in TORNILLOS_SOPORTE:
+        pieza = pieza.cut(cilindro_y(x,z,2.2,-53,-46))
+    # Nivel de burbuja y líneas de mira.
     diametro, hondo, xn, zn = NIVEL
     pieza = pieza.cut(cq.Workplane("XZ").workplane(offset=-52).center(xn, zn).circle(diametro/2)
                       .extrude(hondo))
@@ -83,17 +103,13 @@ def surco_recto(p0, p1, cara):
     ancho, hondo = SURCO
     p0, p1 = cq.Vector(*p0), cq.Vector(*p1)
     largo = (p1 - p0).Length
-    medio = (p0 + p1) * .5
     if cara == 'arriba':
         bloque = cq.Solid.makeBox(ancho, 2*hondo, largo, cq.Vector(-ancho/2, -hondo, 0))
-        angulo = __import__('math').degrees(__import__('math').atan2(p1.x-p0.x, p1.z-p0.z))
-        bloque = bloque.rotate(cq.Vector(0,0,0), cq.Vector(0,1,0), angulo)
+        bloque = bloque.rotate(cq.Vector(0,0,0), cq.Vector(0,1,0), degrees(atan2(p1.x-p0.x, p1.z-p0.z)))
     else:
         bloque = cq.Solid.makeBox(2*hondo, ancho, largo, cq.Vector(-hondo, -ancho/2, 0))
-        angulo = __import__('math').degrees(__import__('math').atan2(-(p1.y-p0.y), p1.z-p0.z))
-        bloque = bloque.rotate(cq.Vector(0,0,0), cq.Vector(1,0,0), angulo)
-    inicio = bloque.translate(p0)
-    return cq.Workplane("XY").newObject([inicio])
+        bloque = bloque.rotate(cq.Vector(0,0,0), cq.Vector(1,0,0), degrees(atan2(-(p1.y-p0.y), p1.z-p0.z)))
+    return cq.Workplane("XY").newObject([bloque.translate(p0)])
 
 
 def lineas_de_mira():
@@ -114,55 +130,111 @@ def lineas_de_mira():
     return surcos
 
 
+def perfil_soporte():
+    s = SOPORTE
+    x_in = 46 + s['ranura']
+    x_out = x_in + s['espesor']
+    dx = (52 - s['quiebre_y'])*tan(radians(s['angulo']))
+    return [(-40,-60),(x_out,-60),(x_out,s['quiebre_y']),(x_out+dx,52),(x_in+dx,52),
+            (x_in,s['quiebre_y']),(x_in,-52),(-40,-52)]
+
+
+def soporte():
+    """K: placa doblada que recibe al núcleo, como el soporte de la referencia 3."""
+    z0, z1 = SOPORTE['z']
+    b0, b1 = SOPORTE['brazo_z']
+    # Base de toda la profundidad y brazo más angosto: el núcleo negro asoma delante y detrás.
+    base = caja(-40, 46+SOPORTE['ranura']+SOPORTE['espesor'], -60, -52, z0, z1)
+    brazo = cq.Workplane("XY").workplane(offset=b0).polyline(perfil_soporte()).close().extrude(b1-b0)
+    pieza = base.union(brazo).edges("|Z").fillet(1.0)
+    # Tuerca 1/4-20 de 7/16" entre caras, que entra de costado; paso del tornillo del trípode.
+    tuerca = (cq.Workplane("XZ").center(0,26).polygon(6,11.45*2/sqrt(3))
+              .extrude(6).translate((0,-52.6,0)))
+    entrada = caja(-42,0,-58.6,-52.6,20.275,31.725)
+    paso = cq.Workplane("XZ").center(0,26).circle(3.5).extrude(7.8).translate((0,-52.2,0))
+    pieza = pieza.cut(tuerca).cut(entrada).cut(paso)
+    # Ranura para la lengüeta del respaldo E.
+    ancho, espesor, largo = LENGUETA
+    zc = 58 + 1.5
+    pieza = pieza.cut(caja(-ancho/2-RANURA_JUEGO, ancho/2+RANURA_JUEGO, -52-largo-RANURA_JUEGO, -51.9,
+                           zc-espesor/2-RANURA_JUEGO, zc+espesor/2+RANURA_JUEGO))
+    # Tres M3 × 10 desde abajo, con cajera.
+    for x,z in TORNILLOS_SOPORTE:
+        pieza = pieza.cut(cilindro_y(x,z,1.7,-61,-51)).cut(cilindro_y(x,z,AVELLANADO[0]/2,-61,-60+AVELLANADO[1]))
+    # Paso del cordón que ata la tapa del cráter, cerca del extremo del quiebre.
+    s = SOPORTE
+    y_cordon = 46.0
+    x_cordon = 46 + s['ranura'] + (y_cordon - s['quiebre_y'])*tan(radians(s['angulo'])) + s['espesor']/2
+    pieza = pieza.cut(cq.Workplane("XY").newObject([cq.Solid.makeCylinder(1.5, 30,
+                      cq.Vector(x_cordon-15, y_cordon, SOPORTE['brazo_z'][0]+5), cq.Vector(1,0,0))]))
+    return pieza
+
+
 def bisel():
-    perfil = [(-42,-52),(39,-52),(48,-42),(48,41),(40,52),(-35,52),(-42,45)]
-    pieza = cq.Workplane("XY").workplane(offset=-5).polyline(perfil).close().extrude(5.15)
+    """B: placa frontal redondeada (referencia 1) con cuatro Allen a ras (referencia 2)."""
+    pieza = (caja(-42,48,-52,52,-5,.15).edges("|Z").fillet(RADIO_FRENTE)
+             .faces("<Z").chamfer(CHAFLAN_FRENTE))
     pieza = pieza.cut(caja(-22.25,22.25,-34.6,44.6,-3.15,1))
-    for x,y,r in [(0,0,19.7),(14,20,3.35),(8,20,1.45)]:
-        pieza = pieza.cut(ventana(x,y,r,RECORRIDO,-6,1))
+    pieza = pieza.cut(ventana(0,0,CRATER_RADIO+1.5,RECORRIDO,-6,1))
     for y in (27,27+RECORRIDO):
         pieza = pieza.cut(cilindro(-15,y,1.12,-6,1))
-    for x,y in ANCLAJES:
-        pieza = pieza.cut(cilindro(x,y,1.7,-6,1))
+    for x,y in ANCLAJES_FRENTE:
+        pieza = pieza.cut(cilindro(x,y,1.7,-6,1)).cut(cilindro(x,y,AVELLANADO[0]/2,-6,-5+AVELLANADO[1]))
     return pieza
 
 
 def corredera():
-    pieza = rectangulo(44,69,-3,0).union(cilindro(0,0,19.25,BOCA_Z,-2.9))
+    """C: placa deslizante con el cráter-bocina (referencia 4). El estenopo va en su dorso."""
+    pieza = rectangulo(44,69,-3,0).union(cilindro(0,0,CRATER_RADIO,BOCA_Z,-2.9))
     embudo = cq.Solid.makeCone(BOCA_RADIO,GARGANTA_RADIO,-BOCA_Z,cq.Vector(0,0,BOCA_Z),cq.Vector(0,0,1))
     pieza = pieza.cut(embudo)
-    extra = JUEGO_HOJA - .05
-    pieza = pieza.union(cilindro(*PIVOTE,3,-7.65-extra,-2.9)).cut(cilindro(*PIVOTE,.81,-8-extra,-.6))
-    pieza = pieza.union(cilindro(8,20,1,-9.35-extra,-2.9))
-    # P2: reborde anular alrededor de la boca. Con la hoja 0,6 por delante deja 0,2 de paso
-    # por encima: la luz rasante tiene que subir el reborde y volver a bajar.
-    r0, r1, alto = REBORDE
-    reborde = cilindro(0,0,r1,BOCA_Z-alto,BOCA_Z+.01).cut(cilindro(0,0,r0,BOCA_Z-alto-1,BOCA_Z+1))
-    pieza = pieza.union(reborde)
     return pieza.cut(cilindro(-15,27,1.12,-4,1))
 
 
 def obturador():
-    x,y = PIVOTE
-    pieza = cilindro(0,0,20.5,-9.7,-7.7).union(cilindro(x,y,9,-9.7,-7.7))
-    pieza = pieza.union(caja(-3,6,-25,-18,-9.7,-7.7)).cut(cilindro(x,y,1.15,-11,-7))
-    # Ranura anular de 90 grados. Los extremos redondos reciben el perno Ø2.
-    centro = cq.Workplane("XY").workplane(offset=-11).center(x,y)
-    ranura = (centro.moveTo(0,7.2).radiusArc((-7.2,0),-7.2).lineTo(-4.8,0)
-              .radiusArc((0,4.8),4.8).close().extrude(5))
-    pieza = pieza.cut(ranura).cut(cilindro(x-6,y,1.2,-11,-6)).cut(cilindro(x,y+6,1.2,-11,-6))
-    return pieza.translate((0,0,-(JUEGO_HOJA-.05)))  # P2: 0,6 de juego con la corona
+    """D: tapa concéntrica del cráter (referencia 2), moleteada, con terciopelo y cordón."""
+    juego_radial, juego_axial = TAPA_JUEGO
+    ri = CRATER_RADIO + juego_radial
+    ro = ri + TAPA_PARED
+    techo = BOCA_Z - juego_axial
+    fin = techo + TAPA_FALDON
+    pieza = cilindro(0,0,ro,techo-TAPA_PARED,fin).cut(cilindro(0,0,ri,techo,fin+1))
+    hondo, ancho = TERCIOPELO
+    pieza = pieza.cut(cilindro(0,0,ri+hondo,techo+1,techo+1+ancho).cut(cilindro(0,0,ri,techo,fin)))
+    n, a, h = MOLETEADO
+    pieza = estriado(pieza, ro, n, a, h, techo-TAPA_PARED-1, fin+1)
+    oreja = caja(ro-1.5, ro+4.5, -2.5, 2.5, techo-TAPA_PARED, techo).cut(cilindro(ro+2.2,0,.8,techo-5,techo+1))
+    return pieza.union(oreja)
 
 
 def tapa():
-    pieza = caja(-40,46,-52,52,58,61).union(rectangulo(62,82,56.25,58))
+    """E: respaldo con lengüeta abajo, dos tornillos arriba y estrías para encontrarlo a oscuras."""
+    pieza = caja(-40,46,-52,52,58,61).edges("|Z").fillet(RADIO_CUERPO).union(rectangulo(62,82,56.25,58))
     ancho, espesor, largo = LENGUETA
     zc = 58 + 1.5
     pieza = pieza.union(caja(-ancho/2, ancho/2, -52-largo, -51.99, zc-espesor/2, zc+espesor/2))
-    for x,y in ANCLAJES:
-        if y > 0:  # P2: dos tornillos moleteados arriba
-            pieza = pieza.cut(cilindro(x,y,1.7,57,62))
+    a, alto, paso = ESTRIAS
+    x = -34.0
+    while x <= 40.0:
+        pieza = pieza.union(caja(x-a/2, x+a/2, -42, 32, 60.99, 61+alto))
+        x += paso
+    for x,y in ANCLAJES_FONDO:
+        if y > 0:
+            pieza = pieza.cut(cilindro(x,y,1.7,57,62.5))
     return pieza
+
+
+def pomo_pasador():
+    """P: pomo moleteado para el pasador Ø2 (referencia 2). Se pega en la cabeza del pasador."""
+    pieza = cilindro(0,0,4.5,0,6)
+    pieza = estriado(pieza, 4.5, 18, .7, .4, -1, 7)
+    return pieza.cut(cilindro(0,0,1.05,2,7))
+
+
+def pomo_hexagonal():
+    """Q: pomo hexagonal para los tornillos M3 del respaldo (referencia 4). Se pega en la cabeza."""
+    pieza = cq.Workplane("XY").polygon(6, 11/(sqrt(3)/2)).extrude(8).edges(">Z").chamfer(.6)
+    return pieza.cut(cilindro(0,0,2.85,-1,3.2))
 
 
 def portamascara():
@@ -174,21 +246,37 @@ def portamascara():
 
 
 def movil(piezas, desplazamiento, giro):
-    eje = (*PIVOTE,0)
-    hoja = piezas['D'].rotate(eje, (*PIVOTE,1), giro)
-    return piezas['C'].translate((0,desplazamiento,0)), hoja.translate((0,desplazamiento,0))
+    """C sube con el estenopo. D cerrada (giro 0) va sobre el cráter; abierta, descansa en la mesa."""
+    c = piezas['C'].translate((0,desplazamiento,0))
+    if giro == 0:
+        d = piezas['D'].translate((0,desplazamiento,0))
+    else:
+        d = piezas['D'].rotate((0,0,0),(1,0,0),90)
+        bb = d.val().BoundingBox()
+        d = d.translate((-8, -60-bb.ymin, -48))
+    return c, d
+
+
+def piezas_impresas():
+    return dict(A=cuerpo(), B=bisel(), C=corredera(), D=obturador(), E=tapa(), K=soporte(),
+                P=pomo_pasador(), Q=pomo_hexagonal(), F=portamascara())
 
 
 def exportar():
-    piezas = dict(A=cuerpo(), B=bisel(), C=corredera(), D=obturador(), E=tapa(), F=portamascara())
-    colores = ['#374348','#afbab9','#343d40','#363334','#707e80']
+    piezas = piezas_impresas()
+    colores = dict(A='#1d2224', B='#c9cdca', C='#16191a', D='#1b1d1e', E='#2b3134', K='#7c8486')
     conjunto = cq.Assembly(name=f"Jayri_{REVISION}")
     c,d = movil(piezas,RECORRIDO,GIRO)
-    for (nombre,pieza),color in zip(dict(A=piezas['A'],B=piezas['B'],C=c,D=d,E=piezas['E']).items(),colores):
-        conjunto.add(pieza,name=nombre,color=cq.Color(color))
+    for nombre, pieza in dict(A=piezas['A'],B=piezas['B'],C=c,D=d,E=piezas['E'],K=piezas['K']).items():
+        conjunto.add(pieza,name=nombre,color=cq.Color(colores[nombre]))
     lamina = rectangulo(10,10,0,.04).cut(cilindro(0,0,ESTENOPO/2,-1,1))
     conjunto.add(lamina.translate((0,RECORRIDO,0)),name="G-estenopo",color=cq.Color("#292b29"))
     conjunto.add(rectangulo(64,84,PAPEL_Z,PAPEL_Z+.24),name="H-papel",color=cq.Color("#ebe9df"))
+    # Pomos en posición: el del pasador sobre B (posición elevada), los hexagonales sobre E.
+    conjunto.add(piezas['P'].rotate((0,0,0),(1,0,0),180).translate((-15,27+RECORRIDO,-5)),
+                 name="P-pomo",color=cq.Color('#1b1d1e'))
+    for i,(x,y) in enumerate([a for a in ANCLAJES_FONDO if a[1] > 0]):
+        conjunto.add(piezas['Q'].translate((x,y,61)),name=f"Q-pomo-{i+1}",color=cq.Color('#1b1d1e'))
     with TemporaryDirectory() as carpeta, ZipFile(ROOT/'fabricacion.zip','w',ZIP_DEFLATED) as z:
         ruta = Path(carpeta)
         conjunto.export(str(ruta/f'Jayri-{REVISION}.step'))

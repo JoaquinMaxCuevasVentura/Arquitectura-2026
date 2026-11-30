@@ -5,14 +5,14 @@ ESTENOPO = 0.33
 RECORRIDO = 10.0
 GIRO = 90.0
 PIVOTE = (14, 20)
-BOCA_RADIO = 17.5
-BOCA_Z = -7.65
+BOCA_RADIO = 15.0   # P3: boca del cráter-bocina (P1/P2: 17,5)
+BOCA_Z = -12.0      # P3: la bocina sobresale 9 mm más (P1/P2: -7,65)
 GARGANTA_RADIO = 2.0
 JUNTA_FRONTAL = ((34, 39), (30, 35))
 JUNTA_TRASERA = ((74, 91), (68, 87))
 
 # --- P2 ---------------------------------------------------------------------
-REVISION = "P2"
+REVISION = "P3"
 # Hoja D: juego real con la corona del cráter (en P1 era 0,05, imposible en FDM)
 # y un reborde en C que obliga a la luz a dar dos vueltas para llegar a la boca.
 JUEGO_HOJA = 0.6
@@ -28,3 +28,22 @@ NIVEL = (12.3, 4.0, 0.0, 42.0)     # diámetro, profundidad, centro X, centro Z
 MUESCAS = [(-24, -22, -41.2, -39.9), (-19, -17, -41.2, -39.9), (-31.2, -29.9, 30, 32)]
 # Líneas de mira grabadas: 0,8 de ancho y 0,5 de profundidad.
 SURCO = (0.8, 0.5)
+
+# --- P3: estudio de forma sobre las cuatro referencias -------------------------
+# Ref. 4 (estenopeica de metal): el cráter es una bocina que sobresale.
+CRATER_RADIO = 16.5                 # radio exterior de la bocina
+# Ref. 2 (tapa de montura): la hoja D se reemplaza por una tapa concéntrica.
+TAPA_JUEGO = (0.25, 0.5)            # juego radial con la bocina y axial con la boca
+TAPA_FALDON = 6.0                   # largo del faldón que abraza la bocina (laberinto)
+TAPA_PARED = 2.4                    # espesor del faldón y del techo
+TERCIOPELO = (0.6, 4.0)             # ranura interior para terciopelo: hondo y ancho
+MOLETEADO = (30, 0.8, 0.5)          # estrías de la tapa: cantidad, ancho y hondo
+# Ref. 1 (bloque de aluminio): frente redondeado y aristas blandas.
+RADIO_FRENTE = 6.0
+CHAFLAN_FRENTE = 0.8
+RADIO_CUERPO = 3.0
+# Ref. 2 (cuerpo negro): tornillos Allen a ras y estrías en el respaldo.
+AVELLANADO = (5.9, 3.0)             # cajera para cabeza M3 DIN 912 (Ø5,5 × 3)
+ESTRIAS = (2.0, 1.2, 5.0)           # ancho, alto y paso de las estrías de E
+# Ref. 3 (soporte doblado): pieza K separada del cuerpo por una ranura de sombra.
+SOPORTE = dict(ranura=3.0, espesor=6.0, quiebre_y=34.0, angulo=40.0, z=(-2.0, 61.0), brazo_z=(8.0, 50.0))

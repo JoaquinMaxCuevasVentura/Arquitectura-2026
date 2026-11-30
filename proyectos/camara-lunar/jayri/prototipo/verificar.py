@@ -2,63 +2,79 @@
 from math import atan, cos, degrees, hypot
 from itertools import combinations
 import cadquery as cq
-from parametros import PAPEL_Z, AREA, RECORRIDO, GIRO, REVISION, REBORDE, BOCA_Z, MUESCAS, NIVEL
-from cad import cuerpo, bisel, corredera, obturador, tapa, movil, portamascara
+from parametros import (PAPEL_Z, AREA, RECORRIDO, GIRO, REVISION, MUESCAS, NIVEL, BOCA_Z,
+                        TAPA_JUEGO, TAPA_FALDON, SOPORTE)
+from cad import piezas_impresas, movil, ANCLAJES_FONDO, caja
 
-p = dict(A=cuerpo(), B=bisel(), C=corredera(), D=obturador(), E=tapa(), F=portamascara())
+p = piezas_impresas()
 for id, pieza in p.items():
     assert pieza.val().isValid() and len(pieza.solids().vals()) == 1, id
     print(id, round(pieza.val().Volume()/1000, 2), 'cm³ macizos')
 
-def solape(a,b):
+
+def solape(a, b):
     return sum(s.Volume() for s in a.intersect(b).solids().vals())
 
-for h in (0,RECORRIDO/2,RECORRIDO):
-    for ang in (0,GIRO/4,GIRO/2,3*GIRO/4,GIRO):
-        c,d = movil(p,h,ang)
-        for a,b in combinations((p['A'],p['B'],c,d,p['E']), 2):
-            v=solape(a,b)
-            assert v < .001, (h, ang, v)
-    # Intersectar cada rayo con los sólidos opacos desde afuera hasta la emulsión.
-    c,d = movil(p,h,GIRO)
-    borde_x, borde_y = (v/2-.01 for v in AREA)
-    for x in (-borde_x,0,borde_x):
-        for y in (-borde_y,0,borde_y):
-            inicio = (-12*x/PAPEL_Z,h-12*(y-h)/PAPEL_Z,-12)
-            fin=(x,y,PAPEL_Z-.001)
-            vector=cq.Vector(*fin).sub(cq.Vector(*inicio))
-            rayo=cq.Solid.makeCylinder(.008,vector.Length,cq.Vector(*inicio),vector)
-            for parte in (p['A'],p['B'],c,d):
-                assert parte.val().intersect(rayo).Volume() < 1e-7, (h,x,y)
-            cerrado = movil(p,h,0)[1].val()
-            assert cerrado.intersect(rayo).Volume() > .0001, (h,'fuga directa')
-# P2: el cuerpo no asoma fuera de su caja (en P1 los macizos de los insertos sobresalían 2,05 mm).
-bb = p['A'].val().BoundingBox()
-assert bb.ymax <= 52.0001, ('A sobresale por arriba', bb.ymax)
-# P2: holguras del laberinto de la hoja D cerrada.
-c,d = movil(p,0,0)
-r0, r1, alto = REBORDE
-anillo = cq.Workplane("XY").workplane(offset=BOCA_Z-alto).circle(r1).circle(r0).extrude(alto)
-cara = cq.Workplane("XY").workplane(offset=BOCA_Z-.001).circle(19.25).circle(r1+.01).extrude(.001)
-paso_reborde = d.val().distance(anillo.val())
-paso_corona = d.val().distance(cara.val())
-assert .15 < paso_reborde < .3 and .5 < paso_corona < .7, (paso_reborde, paso_corona)
-print(f'Hoja D cerrada: {paso_corona:.2f} mm sobre la corona y {paso_reborde:.2f} mm sobre el reborde.')
-# P2: la luz llega a las muescas de borde en las dos alturas.
+
+pomos_q = [p['Q'].translate((x, y, 61)) for x, y in ANCLAJES_FONDO if y > 0]
+fijas = [p['A'], p['B'], p['E'], p['K'], *pomos_q]
+
+# Estados: tres alturas de la corredera, con la tapa del cráter puesta y quitada.
+estados = 0
+for h in (0, RECORRIDO/2, RECORRIDO):
+    for giro in (0, GIRO):
+        c, d = movil(p, h, giro)
+        partes = fijas + [c, d]
+        if h in (0, RECORRIDO):   # a media carrera el pasador está afuera
+            partes.append(p['P'].rotate((0,0,0), (1,0,0), 180).translate((-15, 27+h, -5)))
+        for a, b in combinations(partes, 2):
+            v = solape(a, b)
+            assert v < .001, (h, giro, v)
+        estados += 1
+
+# Rayos desde delante de la tapa hasta el papel: pasan con la tapa quitada, chocan con ella puesta.
+abiertos = cerrados = 0
 for h in (0, RECORRIDO):
-    c,d = movil(p,h,GIRO)
-    for x0,x1,y0,y1 in MUESCAS:
-        fin = ((x0+x1)/2, (y0+y1)/2, PAPEL_Z-.001)
-        inicio = (-12*fin[0]/PAPEL_Z, h-12*(fin[1]-h)/PAPEL_Z, -12)
-        v = cq.Vector(*fin).sub(cq.Vector(*inicio))
-        rayo = cq.Solid.makeCylinder(.008, v.Length, cq.Vector(*inicio), v)
-        for parte in (p['A'],p['B'],c,d):
-            assert parte.val().intersect(rayo).Volume() < 1e-7, ('muesca tapada', h, fin)
+    c, d = movil(p, h, GIRO)
+    tapa_puesta = movil(p, h, 0)[1].val()
+    borde_x, borde_y = (v/2-.01 for v in AREA)
+    destinos = [(x, y) for x in (-borde_x, 0, borde_x) for y in (-borde_y, 0, borde_y)]
+    destinos += [((x0+x1)/2, (y0+y1)/2) for x0, x1, y0, y1 in MUESCAS]
+    for x, y in destinos:
+        inicio = (-20*x/PAPEL_Z, h-20*(y-h)/PAPEL_Z, -20)
+        fin = (x, y, PAPEL_Z-.001)
+        vector = cq.Vector(*fin).sub(cq.Vector(*inicio))
+        rayo = cq.Solid.makeCylinder(.008, vector.Length, cq.Vector(*inicio), vector)
+        for parte in (p['A'], p['B'], c, p['K']):
+            assert parte.val().intersect(rayo).Volume() < 1e-7, (h, x, y)
+        abiertos += 1
+        assert tapa_puesta.intersect(rayo).Volume() > .0001, (h, 'fuga directa')
+        cerrados += 1
 print(f'{len(MUESCAS)} muescas de borde iluminadas en ambas alturas.')
-# P2: el nivel no perfora la cámara oscura.
+
+# Tapa del cráter: juego, largo del laberinto y distancia al frente.
+c, d = movil(p, 0, 0)
+juego = d.val().distance(c.val())
+assert .2 < juego < .3, juego
+solape_faldon = min(BOCA_Z - TAPA_JUEGO[1] + TAPA_FALDON, -2.9) - BOCA_Z
+for h in (0, RECORRIDO):
+    c, d = movil(p, h, 0)
+    assert d.val().distance(p['B'].val()) > 1.0
+print(f'Tapa del cráter: {juego:.2f} mm de juego con la bocina y {solape_faldon:.1f} mm de faldón sobre ella; '
+      f'a más de 1 mm del frente en las dos alturas.')
+
+# Soporte K: ranura de sombra entre el brazo y el núcleo.
+brazo = p['K'].intersect(caja(40, 90, -50, 60, -10, 70))
+ranura = brazo.val().distance(p['A'].val())
+assert abs(ranura - SOPORTE['ranura']) < .05, ranura
+print(f'Ranura de sombra entre el soporte y el núcleo: {ranura:.2f} mm.')
+
+# El núcleo no asoma fuera de su caja y el nivel no perfora la cámara oscura.
+assert p['A'].val().BoundingBox().ymax <= 52.0001
 interior = cq.Workplane("XY").box(69,90,50.35).translate((0,0,3.15+50.35/2))
 alojamiento = cq.Workplane("XZ").workplane(offset=-52).center(NIVEL[2],NIVEL[3]).circle(NIVEL[0]/2).extrude(NIVEL[1])
 assert alojamiento.val().distance(interior.val()) > 2.5
-r=hypot(AREA[0]/2,AREA[1]/2+RECORRIDO)
-print('Esquina +10: ángulo',degrees(atan(r/PAPEL_Z)), 'cos⁴',cos(atan(r/PAPEL_Z))**4)
-print(f'{REVISION}: 15 estados sin interferencia volumétrica, 27 rayos abiertos y 27 bloqueados.')
+
+r = hypot(AREA[0]/2, AREA[1]/2+RECORRIDO)
+print('Esquina +10: ángulo', degrees(atan(r/PAPEL_Z)), 'cos⁴', cos(atan(r/PAPEL_Z))**4)
+print(f'{REVISION}: {estados} estados sin interferencia volumétrica, {abiertos} rayos abiertos y {cerrados} bloqueados.')

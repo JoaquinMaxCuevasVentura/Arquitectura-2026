@@ -24,7 +24,7 @@ La pregunta que la cámara puede responder con objetos, y no con discurso, es co
 
 *Tesis: geología de los medios (Potosí y Uyuni).*
 
-La cámara se diseña para aceptar los dos soportes en el mismo cuerpo: un respaldo de papel (P2) y un respaldo con sensor. El portamáscaras F del P1 es un primer paso, pero no se monta en ninguna parte. El objetivo del P3 es que la misma caja, con el mismo estenopo o la misma placa perforada, pueda pasar de la plata al litio.
+La cámara se diseña para aceptar los dos soportes en el mismo cuerpo: un respaldo de papel (P2 y P3) y un respaldo con sensor. El portamáscaras F del P1 es un primer paso, pero no se monta en ninguna parte. El objetivo del P4 es que la misma caja, con el mismo estenopo o la misma placa perforada, pueda pasar de la plata al litio.
 
 Cada prototipo lleva además una **cuenta geológica**: qué material tiene cada pieza, de qué mineral viene y si su origen se conoce. Están el PETG (petróleo), el aluminio del estenopo (bauxita), la plata del papel, el silicio del sensor, el cobre de los cables y el litio de la batería. Mejorar la función también importa minerales. La primera idea para el respaldo del P2 eran imanes de neodimio, una tierra rara refinada casi toda en China. Se descartaron por geometría, pero de haberse usado, la cuenta tendría que haberlo dicho.
 
@@ -120,13 +120,13 @@ Así, la batería de Jayri de litio no suma extracción nueva.
 
 | Decisión | Dónde queda | Estado |
 |---|---|---|
-| Muescas de borde en el marco del papel | `jayri/prototipo/cad.py` (P2) | Hecho en el CAD |
-| Cuenta geológica de piezas | `jayri/prototipo/compras.md` | Hecho para P2 |
+| Muescas de borde en el marco del papel | `jayri/prototipo/cad.py` (desde P2) | Hecho en el CAD |
+| Cuenta geológica de piezas | `jayri/prototipo/compras.md` | Hecho para P3 |
 | Paper Print: imprimir y recuperar | `ensayos/04_paper_print/` | Hecho y probado con escaneo simulado |
 | Visor de parpadeo y pliegue | `ensayos/05_parpadeo/` | Hecho |
 | Serie de deterioro y entierro | `ensayos/01_latas_solarigraficas/guia.md` | Protocolo agregado |
-| Respaldo intercambiable plata/litio | P3 | Pendiente: requiere medir el sensor HQ real |
-| Riel estéreo | Accesorio del P3 | Pendiente |
+| Respaldo intercambiable plata/litio | P4 | Pendiente: requiere medir el sensor HQ real |
+| Riel estéreo | Accesorio del P4 | Pendiente |
 | Taller "una placa por persona" | Propuesta | Pendiente |
 
 ## Lecturas que sostienen cada decisión

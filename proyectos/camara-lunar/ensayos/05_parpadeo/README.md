@@ -24,7 +24,7 @@ Abre [`visor.html`](visor.html) en el navegador, con doble clic: no necesita ins
 |---|---|
 | Error de la mano: PSF del dibujo / PSF medida | Las dos reconstrucciones del caso "mano real" del [ensayo 2](../02_sin_lente_en_computadora/README.md). En parpadeo, la imagen salta entre lo que la máquina cree y lo que la mano hizo: la grilla de ventanas queda quieta y el cielo hierve |
 | Paper Print: original / vuelta por el papel | El cuadro 07 de la prueba del [ensayo 4](../04_paper_print/README.md), antes y después de imprimirse y fotografiarse con celular. Sin corrimiento, el parpadeo deja ver solo la pérdida: grano, contraste y los rayos finos de la estrella |
-| Jayri P2 en estéreo | Dos renders de la cámara desde 397 mm de distancia, separados 13,2 mm en horizontal (1/30 de la distancia). Alternados a 4–8 Hz, el cuerpo gana volumen, aunque ninguna de las dos imágenes se mueva. Los genera [`par_estereo_jayri.py`](par_estereo_jayri.py) con Blender |
+| Jayri P3 en estéreo | Dos renders de la cámara desde 397 mm de distancia, separados 13,2 mm en horizontal (1/30 de la distancia). Alternados a 4–8 Hz, el cuerpo gana volumen, aunque ninguna de las dos imágenes se mueva. Los genera [`par_estereo_jayri.py`](par_estereo_jayri.py) con Blender |
 
 ## Lo que esto dice sobre el *shift*
 
@@ -32,7 +32,7 @@ El par de tomas del [ensayo 3](../03_fachada_con_shift/README.md), con el esteno
 
 - **Por qué no:** la base vertical es de 10 mm, así que una fachada a 10 m se corre 0,055 mm en el papel. Eso es seis veces menos que el desenfoque del estenopo.
 - **Qué se ve en parpadeo:** la imagen entera sube y baja. Es un "pliegue" del encuadre, no profundidad.
-- **Cómo conseguir volumen:** hacen falta dos tomas separadas en horizontal alrededor de 1/30 de la distancia, es decir, unos 30 cm para una fachada a 10 m. Esa separación da 1,65 mm en el papel. Es el accesorio "riel estéreo" que queda pendiente para el P3.
+- **Cómo conseguir volumen:** hacen falta dos tomas separadas en horizontal alrededor de 1/30 de la distancia, es decir, unos 30 cm para una fachada a 10 m. Esa separación da 1,65 mm en el papel. Es el accesorio "riel estéreo" que queda pendiente para el P4.
 
 ## Sobre P5LIVE e hydra
 

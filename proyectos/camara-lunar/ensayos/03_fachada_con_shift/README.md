@@ -4,7 +4,7 @@
 
 **Estado.** Ensayo propuesto, pendiente de fabricación y prueba de campo.
 
-El [prototipo P2 de Jayri](../../jayri/prototipo/README.md) integra ambas alturas en una placa deslizante con pasador. En P2 se suman un nivel de burbuja en la cara superior y líneas de mira grabadas, arriba y a la izquierda, para nivelar y encuadrar sin visor. Para probar el P2 impreso, seguir su orden de montaje y usar la misma lámina en ambas posiciones. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
+El [prototipo P3 de Jayri](../../jayri/prototipo/README.md) integra ambas alturas en una placa deslizante con pasador. Desde P2 tiene un nivel de burbuja en la cara superior y líneas de mira grabadas, arriba y a la izquierda, para nivelar y encuadrar sin visor. Para probar el P3 impreso, seguir su orden de montaje y usar la misma lámina en ambas posiciones. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
 
 ## Geometría inicial
 
@@ -50,7 +50,7 @@ Las dos tomas, a 0 y a +10 mm, parecen un par estéreo, pero no lo son.
 - **Qué se ve en parpadeo:** en el [visor](../05_parpadeo/visor.html), el par no da volumen. Lo que se ve es el encuadre que sube y baja: un aplanamiento como el de *Disorient Express*, no la profundidad de *Capitalism: Slavery*.
 - **Cómo conseguir volumen:** hacen falta dos tomas separadas en horizontal alrededor de 1/30 de la distancia, unos 30 cm para una fachada a 10 m (ver [`../../concepto/marco.md`](../../concepto/marco.md), decisión 5).
 
-Las muescas de borde de P2 dejan tres marcas en el margen de cada negativo. Con ellas se orienta cada hoja al escanearla, antes de comparar el par. En el positivo bien orientado:
+Las muescas de borde del marco del papel dejan tres marcas en el margen de cada negativo. Con ellas se orienta cada hoja al escanearla, antes de comparar el par. En el positivo bien orientado:
 
 - las **dos marcas** quedan en el borde superior, a la derecha del centro;
 - la **marca suelta** queda en el borde derecho, abajo.

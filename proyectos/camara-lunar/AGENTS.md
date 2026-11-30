@@ -6,9 +6,28 @@ Estas instrucciones se aplican a la carpeta de la cámara. Abrir esta carpeta co
 
 ## Qué se diseña
 
-Jayri debe poder cargarse a oscuras y utilizarse sobre trípode para obtener dos negativos comparables de una fachada. Conservar el frente facetado y asimétrico, el cráter cóncavo, la costilla lateral quebrada con vacío pasante y la lectura táctil de los mandos. La primera referencia aporta el rehundido en una superficie continua. La segunda, las fijaciones visibles y el núcleo oscuro. La tercera, la separación entre placa y costilla. La cuarta, la concavidad que conduce la luz.
+Jayri debe poder cargarse a oscuras y usarse sobre trípode para obtener dos negativos comparables de una fachada. La forma sale de las cuatro referencias de Joaco, leídas en [`jayri/referencias.md`](jayri/referencias.md):
 
-La revisión vigente es P2 (`REVISION` en `parametros.py`). Se fabrica en PETG opaco con inserciones metálicas. A integra cámara oscura, costilla y pie, con el alojamiento del nivel, las líneas de mira y las muescas de borde del marco del papel. B retiene la guía. C reúne corredera, cráter, estenopo y el reborde de laberinto. D es la hoja que gira 90° sobre C, a 0,6 mm de la corona. E cierra el respaldo: engancha abajo con una lengüeta y se fija arriba con dos tornillos moleteados. F es el portamáscaras del banco digital. G es la lámina óptica y H la hoja de papel. La altura se selecciona con pasador. La leva excéntrica, el cráter torneado y el plegado de chapa pertenecen al desarrollo de la versión metálica.
+1. **El bloque de aluminio:** un volumen continuo de aristas blandas, con un rehundido.
+2. **El cuerpo negro de cine:** núcleo oscuro, tornillos Allen visibles, estrías, pomo moleteado y tapa concéntrica.
+3. **El soporte doblado:** una placa gris separada del bloque por una ranura de sombra, con un quiebre oblicuo arriba.
+4. **La estenopeica de metal:** un cráter cónico que sobresale y pomos hexagonales.
+
+No agregar elementos visibles que no respondan a una referencia o a una función. Las fotos no están en el repositorio porque es público.
+
+La revisión vigente es P3 (`REVISION` en `parametros.py`), en PETG opaco con insertos metálicos:
+
+- **A · núcleo:** cámara oscura con marco y muescas de borde, nivel y líneas de mira.
+- **B · frente:** redondeado, con cuatro Allen M3 × 8 a ras.
+- **C · corredera:** lleva la bocina y el estenopo.
+- **D · tapa del cráter:** concéntrica, con terciopelo y atada al soporte con un cordón.
+- **E · respaldo:** estriado, con lengüeta abajo y pomos hexagonales Q arriba.
+- **K · soporte doblado:** base y brazo a 3 mm del núcleo; lleva la tuerca del trípode.
+- **P · pomo del pasador.**
+- **F · portamáscaras** del banco digital.
+- **G · lámina** y **H · papel.**
+
+La altura se elige con el pasador. La excéntrica con pomo pertenece a la versión metálica. Colores: B claro, K gris, el resto negro mate. El camino óptico va siempre en negro mate.
 
 ## Geometría y evidencia
 
