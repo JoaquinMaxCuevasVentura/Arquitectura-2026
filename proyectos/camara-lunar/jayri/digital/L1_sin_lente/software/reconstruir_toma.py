@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 
-ENSAYO_2 = Path(__file__).resolve().parents[3] / "ensayos" / "02_sin_lente_en_computadora"
+ENSAYO_2 = Path(__file__).resolve().parents[4] / "ensayos" / "02_sin_lente_en_computadora"
 sys.path.insert(0, str(ENSAYO_2))
 from admm import admm, para_mostrar  # noqa: E402
 

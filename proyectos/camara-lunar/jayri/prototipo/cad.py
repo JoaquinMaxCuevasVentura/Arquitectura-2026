@@ -4,13 +4,13 @@ Piezas impresas:
   A  núcleo: cámara oscura, marco del papel, insertos, nivel, líneas de mira
   B  frente redondeado con cajeras para tornillos Allen
   C  corredera con el cráter-bocina y el estenopo
-  D  plancha: óvalo que gira 90° sobre un poste de B; cerrada tapa la bocina (P3: tapa)
+  D  tapa del cráter: concéntrica, moleteada, con terciopelo (P1/P2: hoja que giraba)
   E  respaldo con lengüeta y estrías
   K  soporte doblado, separado del núcleo por una ranura de sombra (P1/P2: costilla de A)
   P  pomo moleteado del pasador        Q  pomo hexagonal de los tornillos del respaldo (×2)
   F  portamáscaras del banco digital
 """
-from math import sqrt, tan, radians, degrees, atan2, cos, sin, hypot
+from math import sqrt, tan, radians, degrees, atan2
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -20,7 +20,7 @@ import ezdxf
 ROOT = Path(__file__).resolve().parent
 from parametros import (PAPEL_Z, AREA, ESTENOPO, RECORRIDO, GIRO, BOCA_RADIO, BOCA_Z, GARGANTA_RADIO,
                         JUNTA_FRONTAL, JUNTA_TRASERA, REVISION, LENGUETA, RANURA_JUEGO, NIVEL, MUESCAS,
-                        SURCO, CRATER_RADIO, PLANCHA,
+                        SURCO, CRATER_RADIO, TAPA_JUEGO, TAPA_FALDON, TAPA_PARED, TERCIOPELO, MOLETEADO,
                         RADIO_FRENTE, CHAFLAN_FRENTE, RADIO_CUERPO, AVELLANADO, ESTRIAS, SOPORTE)
 
 # Insertos M3. Delante bajan a ±47 para dejar pared a la cajera del tornillo Allen en B.
@@ -161,7 +161,7 @@ def soporte():
     # Tres M3 × 10 desde abajo, con cajera.
     for x,z in TORNILLOS_SOPORTE:
         pieza = pieza.cut(cilindro_y(x,z,1.7,-61,-51)).cut(cilindro_y(x,z,AVELLANADO[0]/2,-61,-60+AVELLANADO[1]))
-    # Paso del cordón que ata el pasador al soporte, cerca del extremo del quiebre.
+    # Paso del cordón que ata la tapa del cráter, cerca del extremo del quiebre.
     s = SOPORTE
     y_cordon = 46.0
     x_cordon = 46 + s['ranura'] + (y_cordon - s['quiebre_y'])*tan(radians(s['angulo'])) + s['espesor']/2
@@ -180,50 +180,7 @@ def bisel():
         pieza = pieza.cut(cilindro(-15,y,1.12,-6,1))
     for x,y in ANCLAJES_FRENTE:
         pieza = pieza.cut(cilindro(x,y,1.7,-6,1)).cut(cilindro(x,y,AVELLANADO[0]/2,-6,-5+AVELLANADO[1]))
-    # P4: el lugar de la plancha, grabado: contorno de la posición estacionada y arco del recorrido.
-    for surco in dibujo_plancha():
-        pieza = pieza.cut(surco)
-    # Poste de la plancha (inserto M3 desde adelante) y perno de tope.
-    px, py = PLANCHA['pivote']
-    atras = BOCA_Z - PLANCHA['juego']
-    pieza = pieza.union(cilindro(px,py,4.0,atras+.05,-4.9)).cut(cilindro(px,py,2.2,atras-1,atras+6))
-    pieza = pieza.union(cilindro(px-PLANCHA['tope'],py,1.0,atras-PLANCHA['espesor']+.2,-4.9))
     return pieza
-
-
-def plancha_cerrada_estadio(z0, z1, extra=0.0):
-    cx, cy = PLANCHA['cerrada']
-    r = PLANCHA['radio'] + extra
-    return (cq.Workplane("XY").workplane(offset=z0).center(cx, cy)
-            .slot2D(PLANCHA['largo']+2*r, 2*r, 90).extrude(z1-z0))
-
-
-def girar_en_pivote(pieza, grados):
-    px, py = PLANCHA['pivote']
-    return pieza.rotate((px,py,0), (px,py,1), grados)
-
-
-def dibujo_plancha():
-    """Surcos en la cara de B: dónde descansa la plancha abierta y por dónde pasa su centro."""
-    ancho, hondo = PLANCHA['surco']
-    r = PLANCHA['radio'] + 1.2
-    anillo = plancha_cerrada_estadio(-5-hondo, -4.9, r+ancho/2-PLANCHA['radio']).cut(
-             plancha_cerrada_estadio(-6, -4, r-ancho/2-PLANCHA['radio']))
-    surcos = [girar_en_pivote(anillo, 90)]
-    px, py = PLANCHA['pivote']
-    cx, cy = PLANCHA['cerrada']
-    radio = hypot(cx-px, cy-py)
-    a0 = atan2(cy-py, cx-px)
-    for i in range(18):                       # arco del centro, en tramos cortos
-        a = a0 + radians(90)*i/18
-        b = a0 + radians(90)*(i+1)/18
-        p0 = (px+radio*cos(a), py+radio*sin(a))
-        p1 = (px+radio*cos(b), py+radio*sin(b))
-        largo = hypot(p1[0]-p0[0], p1[1]-p0[1]) + ancho
-        ang = degrees(atan2(p1[1]-p0[1], p1[0]-p0[0]))
-        surcos.append(cq.Workplane("XY").workplane(offset=-5-hondo).center((p0[0]+p1[0])/2, (p0[1]+p1[1])/2)
-                      .slot2D(largo, ancho, ang).extrude(hondo+.1))
-    return surcos
 
 
 def corredera():
@@ -235,30 +192,19 @@ def corredera():
 
 
 def obturador():
-    """D: plancha. Óvalo que tapa la bocina en las dos alturas, brazo y cubo sobre el poste de B.
-
-    Lleva un terciopelo de 1 mm pegado en el dorso del óvalo: sella contra la boca y da fricción.
-    El tope es un perno de B que corre por una ranura de 90° del cubo.
-    """
-    atras = BOCA_Z - PLANCHA['juego']
-    frente = atras - PLANCHA['espesor']
-    px, py = PLANCHA['pivote']
-    cx, cy = PLANCHA['cerrada']
-    pieza = plancha_cerrada_estadio(frente, atras)
-    largo = hypot(px-cx, py-cy)
-    angulo = degrees(atan2(py-cy, px-cx))
-    brazo = (cq.Workplane("XY").workplane(offset=frente).center((px+cx)/2, (py+cy)/2)
-             .slot2D(largo, PLANCHA['brazo'], angulo).extrude(PLANCHA['espesor']))
-    pieza = pieza.union(brazo).union(cilindro(px,py,PLANCHA['cubo'],frente,atras))
-    # Pestaña para el dedo, del lado opuesto al pivote.
-    pieza = pieza.union(cilindro(cx-PLANCHA['radio'],cy,5.0,frente,atras))
-    pieza = pieza.cut(cilindro(px,py,1.7,frente-1,atras+1))
-    t = PLANCHA['tope']
-    ranura = (cq.Workplane("XY").workplane(offset=frente-1).center(px,py)
-              .moveTo(0,t+1.2).radiusArc((-t-1.2,0),-(t+1.2)).lineTo(-t+1.2,0)
-              .radiusArc((0,t-1.2),t-1.2).close().extrude(PLANCHA['espesor']+2))
-    pieza = pieza.cut(ranura).cut(cilindro(px-t,py,1.2,frente-1,atras+1)).cut(cilindro(px,py+t,1.2,frente-1,atras+1))
-    return pieza
+    """D: tapa concéntrica del cráter (referencia 2), moleteada, con terciopelo y cordón."""
+    juego_radial, juego_axial = TAPA_JUEGO
+    ri = CRATER_RADIO + juego_radial
+    ro = ri + TAPA_PARED
+    techo = BOCA_Z - juego_axial
+    fin = techo + TAPA_FALDON
+    pieza = cilindro(0,0,ro,techo-TAPA_PARED,fin).cut(cilindro(0,0,ri,techo,fin+1))
+    hondo, ancho = TERCIOPELO
+    pieza = pieza.cut(cilindro(0,0,ri+hondo,techo+1,techo+1+ancho).cut(cilindro(0,0,ri,techo,fin)))
+    n, a, h = MOLETEADO
+    pieza = estriado(pieza, ro, n, a, h, techo-TAPA_PARED-1, fin+1)
+    oreja = caja(ro-1.5, ro+4.5, -2.5, 2.5, techo-TAPA_PARED, techo).cut(cilindro(ro+2.2,0,.8,techo-5,techo+1))
+    return pieza.union(oreja)
 
 
 def tapa():
@@ -300,8 +246,15 @@ def portamascara():
 
 
 def movil(piezas, desplazamiento, giro):
-    """C sube con el estenopo. La plancha D gira sobre su poste fijo en B: 0° cerrada, 90° abierta."""
-    return piezas['C'].translate((0,desplazamiento,0)), girar_en_pivote(piezas['D'], giro)
+    """C sube con el estenopo. D cerrada (giro 0) va sobre el cráter; abierta, descansa en la mesa."""
+    c = piezas['C'].translate((0,desplazamiento,0))
+    if giro == 0:
+        d = piezas['D'].translate((0,desplazamiento,0))
+    else:
+        d = piezas['D'].rotate((0,0,0),(1,0,0),90)
+        bb = d.val().BoundingBox()
+        d = d.translate((-8, -60-bb.ymin, -48))
+    return c, d
 
 
 def piezas_impresas():

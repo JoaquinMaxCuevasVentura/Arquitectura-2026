@@ -1,0 +1,175 @@
+"""Jayri de litio · cámara de dos capas.
+
+Al disparar, la cámara guarda dos cosas que nunca mezcla:
+  - lo hallado: lo que leen los doce fotodiodos del ojo (o, en una toma de plata, nada: el negativo
+    lo pone Jayri P3);
+  - la propuesta: lo que la máquina supone que hay ahí, calculado sin luz (terreno, cumbres, sol,
+    luna, dónde quedan la plata y el litio), como dibujo punteado violeta.
+La placa se arma después en el taller: abajo lo hallado, encima una capa opaca y el dibujo de la
+máquina. La mano raspa.
+
+Sin la cámara, con escenas de prueba:
+    python jayri_litio.py --simular todas
+En la Pi (sin probar todavía en hardware: ver jayri/digital/README.md):
+    python3 jayri_litio.py --placa plata --shift 10
+"""
+import argparse
+import base64
+import datetime as dt
+import io
+import json
+import time
+from pathlib import Path
+
+import acta
+import capas
+import datos
+
+AQUI = Path(__file__).resolve().parent
+MUESTRAS = AQUI.parent / "muestras"
+VISOR = AQUI.parents[2] / "ensayos" / "06_esgrafiado" / "visor.html"
+UTC = dt.timezone.utc
+
+ESCENAS = {
+    # nombre: (geometría, shift, fecha UTC, acimut, inclinación, alcance km, aire)
+    "illimani": ("doce", 0, dt.datetime(2027, 6, 18, 22, 30, tzinfo=UTC), 116.0, 6.0, 60.0,
+                 dict(temperatura=6.5, presion=652)),
+    "illimani_plata": ("plata", 10, dt.datetime(2027, 6, 18, 22, 30, tzinfo=UTC), 116.0, 0.0, 60.0,
+                       dict(temperatura=6.5, presion=652)),
+    "plata_y_litio": ("doce", 0, dt.datetime(2026, 12, 8, 14, 0, tzinfo=UTC), 157.0, 3.0, 60.0,
+                      dict(temperatura=14.0, presion=653)),
+    "bajo_tierra": ("doce", 0, dt.datetime(2026, 12, 9, 4, 0, tzinfo=UTC), None, None, 60.0,
+                    dict(temperatura=4.0, presion=651)),
+}
+LUGAR = (-16.4957, -68.1336)     # La Paz, centro (aproximado)
+
+
+# --- El ojo de doce píxeles y los sensores (en la Pi) ---------------------------------------------
+def leer_nmea(linea):
+    """Posición de una frase GGA del GNSS: (lat, lon, altura) o None si no hay fijación."""
+    campos = linea.strip().split(",")
+    if not campos[0].endswith("GGA") or len(campos) < 10 or campos[6] in ("", "0"):
+        return None
+    def grados(valor, hemisferio, ancho):
+        g = float(valor[:ancho]) + float(valor[ancho:])/60
+        return -g if hemisferio in ("S", "W") else g
+    return grados(campos[2], campos[3], 2), grados(campos[4], campos[5], 3), float(campos[9])
+
+
+class Sensores:
+    """Hardware previsto (a comprar y probar): GNSS por UART, BNO055 (rumbo e inclinación),
+    BME280 (aire), tres ADS1115 para los doce fotodiodos, INA219 (litio gastado) y el pomo."""
+
+    def __init__(self):
+        import board, busio, serial                       # noqa: E401  (solo en la Pi)
+        import adafruit_bno055, adafruit_bme280.basic as bme, adafruit_ina219
+        from adafruit_ads1x15 import ads1115, analog_in
+        i2c = busio.I2C(board.SCL, board.SDA)
+        self.gnss = serial.Serial("/dev/serial0", 9600, timeout=1)
+        self.imu = adafruit_bno055.BNO055_I2C(i2c)
+        self.aire = bme.Adafruit_BME280_I2C(i2c)
+        self.litio = adafruit_ina219.INA219(i2c)
+        adcs = [ads1115.ADS1115(i2c, address=a) for a in (0x48, 0x49, 0x4A)]
+        self.ojo = [analog_in.AnalogIn(adc, canal) for adc in adcs for canal in range(4)]
+
+    def posicion(self, espera_s=60):
+        fin = time.time() + espera_s
+        while time.time() < fin:
+            p = leer_nmea(self.gnss.readline().decode("ascii", "ignore"))
+            if p:
+                return p
+        raise TimeoutError("sin fijación GNSS: la cámara no sabe dónde está")
+
+    def mirada(self):
+        rumbo, _, cabeceo = self.imu.euler          # grados; el montaje fija el signo del cabeceo
+        return rumbo, -cabeceo
+
+    def doce(self):
+        return [canal.voltage for canal in self.ojo]
+
+    def ambiente(self):
+        return dict(temperatura=self.aire.temperature, presion=self.aire.pressure)
+
+
+# --- Una toma ---------------------------------------------------------------------------------------
+def tomar(nombre, geometria, shift, cuando, acimut, inclinacion, alcance, aire, terreno, lugar=LUGAR,
+          lecturas=None, salida=MUESTRAS):
+    if acimut is None:            # "bajo tierra": mirar hacia el sol, que a esa hora está bajo los pies
+        c = datos.cielo(*lugar, float(terreno.elevacion(*lugar)), cuando)
+        acimut, inclinacion = c["sol"]["acimut"], c["sol"]["altura"]
+    t = acta.tomar_datos(*lugar, cuando, acimut, inclinacion, alcance, terreno, aire, numero=nombre)
+    placa = capas.Placa(geometria, t["acimut"], t["inclinacion"] if geometria == "doce" else 0.0, shift)
+    elementos = capas.trazos(placa, t, terreno)
+    carpeta = salida / nombre
+    carpeta.mkdir(parents=True, exist_ok=True)
+    texto = acta.texto(t)
+    (carpeta / "acta.txt").write_text("\n".join(texto) + "\n")
+    (carpeta / "encima.svg").write_text(capas.svg(placa, elementos, t))
+    encima = capas.png_encima(placa, elementos, t)
+    valores = None
+    if geometria == "doce":
+        valores = lecturas if lecturas is not None else capas.simular_doce(placa, t, terreno).ravel().tolist()
+    abajo = capas.png_abajo(placa, valores)
+    encima.save(carpeta / "encima.png", optimize=True)
+    abajo.save(carpeta / "abajo.png", optimize=True)
+    registro = {k: v for k, v in t.items() if k not in ("cuando_utc", "hora_local")}
+    registro.update(cuando_utc=t["cuando_utc"].isoformat(), hora_local=t["hora_local"].isoformat(),
+                    geometria=geometria, shift=placa.g["shift"],
+                    hallado={"doce_pixeles": valores, "simulado": lecturas is None} if valores else
+                            {"negativo_de_plata": "lo pone Jayri P3"})
+    registro["luna"] = {k: (v.isoformat() if isinstance(v, dt.datetime) else v) for k, v in t["luna"].items()}
+    (carpeta / "toma.json").write_text(json.dumps(registro, indent=1, ensure_ascii=False, default=float))
+    if VISOR.exists():
+        visor_con_datos(carpeta / "esgrafiado.html", abajo, encima, texto, nombre)
+    return carpeta, texto
+
+
+def _dato_png(im, ancho=1100):
+    if im.width > ancho:
+        im = im.resize((ancho, round(im.height*ancho/im.width)))
+    b = io.BytesIO()
+    im.save(b, "PNG", optimize=True)
+    return "data:image/png;base64," + base64.b64encode(b.getvalue()).decode()
+
+
+def visor_con_datos(ruta, abajo, encima, texto, nombre):
+    """Copia el visor de esgrafiado con las dos capas adentro: abre con doble clic, sin servidor."""
+    datos_visor = dict(nombre=nombre, abajo=_dato_png(abajo), encima=_dato_png(encima), acta=texto)
+    html = VISOR.read_text().replace("const DATOS = null;", "const DATOS = " + json.dumps(datos_visor) + ";")
+    ruta.write_text(html)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--simular", nargs="?", const="todas", help="escena de prueba o 'todas'")
+    ap.add_argument("--placa", choices=list(capas.GEOMETRIAS), default="doce")
+    ap.add_argument("--shift", type=float, default=0.0)
+    ap.add_argument("--alcance", type=float, default=60.0)
+    a = ap.parse_args()
+    terreno = datos.Terreno()
+    if a.simular:
+        for nombre in (ESCENAS if a.simular == "todas" else [a.simular]):
+            carpeta, texto = tomar(nombre, *ESCENAS[nombre], terreno)
+            print(f"== {nombre} -> {carpeta.relative_to(AQUI.parent)}")
+            print("\n".join(texto))
+        return
+    s = Sensores()
+    from gpiozero import Button
+    pomo = Button(17, pull_up=True)
+    print("Jayri de litio lista: apretar el pomo para tomar.")
+    while True:
+        pomo.wait_for_press()
+        lat, lon, _ = s.posicion()
+        az, inc = s.mirada()
+        lecturas = s.doce() if a.placa == "doce" else None
+        if lecturas:
+            m = max(lecturas) or 1
+            lecturas = [v/m for v in lecturas]
+        nombre = dt.datetime.now(UTC).strftime("%Y%m%d-%H%M%S")
+        tomar(nombre, a.placa, a.shift, dt.datetime.now(UTC), az, inc, a.alcance, s.ambiente(), terreno,
+              (lat, lon), lecturas, salida=Path.home() / "jayri_placas")
+        pomo.wait_for_release()
+
+
+if __name__ == "__main__":
+    main()

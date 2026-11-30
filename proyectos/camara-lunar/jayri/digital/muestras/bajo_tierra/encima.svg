@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130.0mm" height="122.5mm" viewBox="0 0 130.00 122.50">
+<g fill="none" stroke="#5e2a84" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.35">
+<polyline points="40.47,10.00 40.47,13.00" stroke-dasharray="0.01 1.1"/>
+<polyline points="67.95,10.00 67.95,13.00" stroke-dasharray="0.01 1.1"/>
+<polyline points="95.62,10.00 95.62,13.00" stroke-dasharray="0.01 1.1"/>
+<polyline points="68.38,44.03 68.33,43.51 68.20,43.00 67.98,42.53 67.68,42.10 67.31,41.73 66.88,41.43 66.41,41.21 65.90,41.07 65.38,41.03 64.86,41.07 64.35,41.21 63.88,41.43 63.45,41.73 63.08,42.10 62.78,42.53 62.56,43.00 62.43,43.51 62.38,44.03 62.43,44.55 62.56,45.06 62.78,45.53 63.08,45.96 63.45,46.33 63.88,46.63 64.35,46.85 64.86,46.98 65.38,47.03 65.90,46.98 66.41,46.85 66.88,46.63 67.31,46.33 67.68,45.96 67.98,45.53 68.20,45.06 68.33,44.55 68.38,44.03" stroke-dasharray="0.01 1.1"/>
+<polyline points="68.00,51.25 67.95,50.73 67.82,50.22 67.60,49.75 67.30,49.32 66.93,48.95 66.50,48.65 66.03,48.43 65.52,48.30 65.00,48.25 64.48,48.30 63.97,48.43 63.50,48.65 63.07,48.95 62.70,49.32 62.40,49.75 62.18,50.22 62.05,50.73 62.00,51.25 62.05,51.77 62.18,52.28 62.40,52.75 62.70,53.18 63.07,53.55 63.50,53.85 63.97,54.07 64.48,54.20 65.00,54.25 65.52,54.20 66.03,54.07 66.50,53.85 66.93,53.55 67.30,53.18 67.60,52.75 67.82,52.28 67.95,51.77 68.00,51.25" stroke-dasharray="0.01 1.1"/>
+<polyline points="69.20,51.25 71.00,51.25" stroke-dasharray="0.01 1.1"/>
+<polyline points="67.97,48.28 69.24,47.01" stroke-dasharray="0.01 1.1"/>
+<polyline points="65.00,47.05 65.00,45.25" stroke-dasharray="0.01 1.1"/>
+<polyline points="62.03,48.28 60.76,47.01" stroke-dasharray="0.01 1.1"/>
+<polyline points="60.80,51.25 59.00,51.25" stroke-dasharray="0.01 1.1"/>
+<polyline points="62.03,54.22 60.76,55.49" stroke-dasharray="0.01 1.1"/>
+<polyline points="65.00,55.45 65.00,57.25" stroke-dasharray="0.01 1.1"/>
+<polyline points="67.97,54.22 69.24,55.49" stroke-dasharray="0.01 1.1"/>
+<polyline points="38.86,21.76 33.56,15.77" stroke-dasharray="0.01 1.1"/>
+<polyline points="37.48,16.58 33.56,15.77 33.88,19.76" stroke-dasharray="0.01 1.1"/>
+<polyline points="13.10,-68.92 13.10,90.50" stroke-dasharray="1.6 1.2"/>
+</g>
+<g stroke="#5e2a84" stroke-width="0.25">
+<path d="M6.00,10.00H14.00M10.00,6.00V14.00"/>
+<circle cx="10.00" cy="10.00" r="1.6" fill="none"/>
+<path d="M116.00,10.00H124.00M120.00,6.00V14.00"/>
+<circle cx="120.00" cy="10.00" r="1.6" fill="none"/>
+<path d="M6.00,92.50H14.00M10.00,88.50V96.50"/>
+<circle cx="10.00" cy="92.50" r="1.6" fill="none"/>
+<path d="M116.00,92.50H124.00M120.00,88.50V96.50"/>
+<circle cx="120.00" cy="92.50" r="1.6" fill="none"/>
+</g>
+<g fill="#5e2a84" font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+<text x="40.47" y="16.40" font-size="2.20">180°</text>
+<text x="67.95" y="16.40" font-size="2.20">190°</text>
+<text x="95.62" y="16.40" font-size="2.20">200°</text>
+<text x="65.38" y="39.43" font-size="2.20">jayri 0 % · 46° bajo tierra</text>
+<text x="65.00" y="59.45" font-size="2.20">sol · 50° bajo tierra</text>
+<text x="42.05" y="26.95" font-size="1.90">plata · Cerro Rico de Potosí · 429 km</text>
+<text x="28.48" y="92.00" font-size="2.00">litio · Salar de Uyuni · 410 km</text>
+<text x="10.00" y="100.50" font-size="2.60" text-anchor="start">Jayri de litio · toma bajo_tierra · 09-12-2026 00:00 BOT · -16.4957, -68.1336 · 3647 m</text>
+<text x="10.00" y="104.66" font-size="2.60" text-anchor="start">mira a 189° y -50° · alcance 60 km · geometría doce</text>
+<text x="10.00" y="108.82" font-size="2.60" text-anchor="start">lo punteado es lo que la máquina supone: raspa lo que no quieras creerle</text>
+</g></svg>

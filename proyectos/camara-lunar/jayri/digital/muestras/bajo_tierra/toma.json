@@ -1,0 +1,122 @@
+{
+ "numero": "bajo_tierra",
+ "lat": -16.4957,
+ "lon": -68.1336,
+ "elevacion": 3647.4906307489164,
+ "ciudad": "La Paz",
+ "acimut": 188.91922119699584,
+ "inclinacion": -50.233749816977245,
+ "alcance_km": 60.0,
+ "horizonte": {
+  "angulo": 4.121519738583056,
+  "km": 3.5999999999999996
+ },
+ "cumbres": [
+  {
+   "nombre": "Illimani",
+   "km": 41.208970996216856,
+   "acimut": 115.42231812331357,
+   "angulo": 3.618758467885301,
+   "cota": 6371.133221871556,
+   "visible": true,
+   "dentro": false,
+   "dx": -73.35035888561535
+  },
+  {
+   "nombre": "Huayna Potosí",
+   "km": 25.770649190549026,
+   "acimut": 355.43604296865675,
+   "angulo": 5.170172993231472,
+   "cota": 6026.122598334846,
+   "visible": false,
+   "dentro": false,
+   "dx": 165.8393389456641
+  },
+  {
+   "nombre": "Chacaltaya",
+   "km": 16.417352537307963,
+   "acimut": 2.5503502025755025,
+   "angulo": 5.807402991325139,
+   "cota": 5337.150602155885,
+   "visible": false,
+   "dentro": false,
+   "dx": 172.7399921323246
+  },
+  {
+   "nombre": "Mururata",
+   "km": 34.999202142730155,
+   "acimut": 92.82766775957704,
+   "angulo": 3.038335162379497,
+   "cota": 5590.340222139819,
+   "visible": false,
+   "dentro": false,
+   "dx": -95.9564770183787
+  }
+ ],
+ "sol": {
+  "acimut": 188.91922119699584,
+  "altura": -50.233749816977245,
+  "dentro": true,
+  "dx": 0.0,
+  "dy": 0.0,
+  "horizonte_local": 4.121519738583056,
+  "estado": "bajo tus pies"
+ },
+ "luna": {
+  "acimut": 189.2322077855225,
+  "altura": -46.10339782208713,
+  "iluminacion_pct": 0.2,
+  "edad_dias": 0.13,
+  "angulo_de_fase": 175.231538638941,
+  "fase": "jayri (luna nueva)",
+  "proxima_jayri": "2027-01-07T20:24:18.661474+00:00",
+  "proxima_urta": "2026-12-24T01:28:09.426524+00:00",
+  "dentro": true,
+  "dx": 0.21701209810670313,
+  "dy": 4.130351994890113,
+  "horizonte_local": 4.264240334730803,
+  "estado": "bajo tus pies",
+  "limbo": -177.22284083594207
+ },
+ "origenes": {
+  "plata": {
+   "nombre": "el Cerro Rico de Potosí",
+   "km": 429.0681703496647,
+   "acimut": 144.39420379962087,
+   "dentro": false,
+   "dx": -44.52501739737497
+  },
+  "litio": {
+   "nombre": "el Salar de Uyuni",
+   "km": 410.2168728727478,
+   "acimut": 170.55302276342624,
+   "dentro": false,
+   "dx": -18.366198433569593
+  }
+ },
+ "ambiente": {
+  "temperatura": 4.0,
+  "presion": 651
+ },
+ "cuando_utc": "2026-12-09T04:00:00+00:00",
+ "hora_local": "2026-12-09T00:00:00-04:00",
+ "geometria": "doce",
+ "shift": 0,
+ "hallado": {
+  "doce_pixeles": [
+   0.9770335680843547,
+   0.9720079349142726,
+   0.9870657766625774,
+   0.9766275548315474,
+   0.9641417936871791,
+   0.9816309646539908,
+   1.0,
+   0.9930430554793598,
+   0.9608659114460666,
+   0.9499177156963206,
+   0.9624342252851211,
+   0.9753883895081832
+  ],
+  "simulado": true
+ }
+}

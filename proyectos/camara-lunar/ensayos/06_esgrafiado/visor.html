@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jayri · esgrafiado</title>
+<style>
+  :root { --fondo:#f3f1ec; --texto:#24222a; --suave:#6d6873; --violeta:#5e2a84; --borde:#d6d1c7; --panel:#fbfaf7; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --fondo:#1c1b20; --texto:#ece9f1; --suave:#a49eab; --violeta:#b48ae0; --borde:#3a3741; --panel:#25232a; } }
+  :root[data-theme="dark"] { --fondo:#1c1b20; --texto:#ece9f1; --suave:#a49eab; --violeta:#b48ae0; --borde:#3a3741; --panel:#25232a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:15px/1.45 system-ui, sans-serif; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:20px; padding:20px; max-width:1300px; margin:auto; }
+  @media (max-width: 820px) { main { grid-template-columns:minmax(0,1fr); padding:16px; } }
+  h1 { font-size:18px; margin:0 0 4px; } p.nota { color:var(--suave); margin:0 0 14px; font-size:13px; }
+  .placa { background:var(--panel); border:1px solid var(--borde); border-radius:6px; padding:10px; }
+  canvas { display:block; width:100%; height:auto; touch-action:none; cursor:crosshair; border-radius:3px; }
+  aside { display:flex; flex-direction:column; gap:14px; min-width:0; }
+  fieldset { border:1px solid var(--borde); border-radius:6px; padding:10px 12px; margin:0; min-width:0; background:var(--panel); }
+  legend { color:var(--suave); font-size:12px; padding:0 4px; }
+  .fila { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  button, label.boton { font:inherit; font-size:14px; padding:6px 10px; border:1px solid var(--borde); border-radius:5px;
+    background:transparent; color:var(--texto); cursor:pointer; }
+  button[aria-pressed="true"] { border-color:var(--violeta); color:var(--violeta); font-weight:600; }
+  input[type=file] { display:none; } input[type=range] { width:100%; }
+  .cifra { font-size:24px; font-variant-numeric:tabular-nums; color:var(--violeta); }
+  .cifras { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .cifras div span { display:block; color:var(--suave); font-size:12px; }
+  pre { white-space:pre-wrap; font:12.5px/1.5 ui-monospace, monospace; margin:0; color:var(--texto); }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h1 id="titulo">Jayri · esgrafiado</h1>
+    <p class="nota">Abajo está lo hallado y encima la propuesta de la máquina, en violeta sobre cera. Raspa con el dedo o el ratón para decidir qué le crees.</p>
+    <div class="placa"><canvas id="lienzo" width="900" height="1200" aria-label="Placa de dos capas: raspa para revelar la capa de abajo"></canvas></div>
+  </section>
+  <aside>
+    <fieldset><legend>Herramienta</legend>
+      <div class="fila">
+        <button id="raspar" aria-pressed="true">Raspar</button>
+        <button id="despegar" aria-pressed="false">Despegar</button>
+        <button id="reiniciar">Volver a cubrir</button>
+      </div>
+      <label for="grosor" style="display:block;margin-top:10px;font-size:13px;color:var(--suave)">Grosor <span id="grosorv"></span></label>
+      <input id="grosor" type="range" min="4" max="80" value="18">
+    </fieldset>
+    <fieldset><legend>Lo que decidió la mano</legend>
+      <div class="cifras" aria-live="polite">
+        <div><b class="cifra" id="hipotesis">100 %</b><span>de la hipótesis sigue en pie</span></div>
+        <div><b class="cifra" id="hallado">0 %</b><span>de lo hallado está a la vista</span></div>
+      </div>
+    </fieldset>
+    <fieldset><legend>Capas</legend>
+      <div class="fila">
+        <label class="boton">Abajo…<input id="cargarAbajo" type="file" accept="image/*"></label>
+        <label class="boton">Encima…<input id="cargarEncima" type="file" accept="image/*"></label>
+        <button id="guardar">Guardar PNG</button>
+      </div>
+    </fieldset>
+    <fieldset><legend>Acta</legend><pre id="acta">Sin acta: carga las capas que generó jayri_litio.py.</pre></fieldset>
+  </aside>
+</main>
+<script>
+const DATOS = null;
+const VIOLETA = [94, 42, 132];
+const lienzo = document.getElementById('lienzo'), ctx = lienzo.getContext('2d');
+const encima = document.createElement('canvas'), ectx = encima.getContext('2d', { willReadFrequently: true });
+let abajo = null, original = null, muestrasVioleta = [], herramienta = 'raspar', previo = null;
+
+function cargar(src) {
+  return new Promise((ok, mal) => { const im = new Image(); im.onload = () => ok(im); im.onerror = mal; im.src = src; });
+}
+function lienzoDe(im) {
+  const c = document.createElement('canvas'); c.width = im.width; c.height = im.height;
+  c.getContext('2d').drawImage(im, 0, 0); return c;
+}
+function prepararEncima(im) {
+  original = im;
+  encima.width = lienzo.width = im.width; encima.height = lienzo.height = im.height;
+  ectx.globalCompositeOperation = 'source-over'; ectx.clearRect(0, 0, encima.width, encima.height);
+  ectx.drawImage(im, 0, 0);
+  const px = ectx.getImageData(0, 0, encima.width, encima.height).data;
+  muestrasVioleta = [];
+  for (let i = 0; i < px.length; i += 4 * 3) {
+    const d = Math.abs(px[i] - VIOLETA[0]) + Math.abs(px[i + 1] - VIOLETA[1]) + Math.abs(px[i + 2] - VIOLETA[2]);
+    if (d < 90) muestrasVioleta.push(i + 3);
+  }
+  dibujar(); contar();
+}
+function dibujar() {
+  ctx.clearRect(0, 0, lienzo.width, lienzo.height);
+  if (abajo) ctx.drawImage(abajo, 0, 0, lienzo.width, lienzo.height);
+  ctx.drawImage(encima, 0, 0);
+}
+function contar() {
+  const px = ectx.getImageData(0, 0, encima.width, encima.height).data;
+  let quedan = 0; for (const i of muestrasVioleta) if (px[i] > 128) quedan++;
+  let vistos = 0, total = 0;
+  for (let i = 3; i < px.length; i += 4 * 7) { total++; if (px[i] < 128) vistos++; }
+  document.getElementById('hipotesis').textContent = (muestrasVioleta.length ? Math.round(100 * quedan / muestrasVioleta.length) : 0) + ' %';
+  document.getElementById('hallado').textContent = Math.round(100 * vistos / total) + ' %';
+}
+function punto(e) {
+  const r = lienzo.getBoundingClientRect();
+  return { x: (e.clientX - r.left) * lienzo.width / r.width, y: (e.clientY - r.top) * lienzo.height / r.height };
+}
+function grosor() { return +document.getElementById('grosor').value * lienzo.width / 900; }
+function trazo(a, b) {
+  ectx.globalCompositeOperation = 'destination-out';
+  const g = grosor(), largo = Math.hypot(b.x - a.x, b.y - a.y), pasos = Math.max(1, largo / (g * .25));
+  const ang = Math.atan2(b.y - a.y, b.x - a.x);
+  for (let k = 0; k <= pasos; k++) {
+    const x = a.x + (b.x - a.x) * k / pasos, y = a.y + (b.y - a.y) * k / pasos;
+    if (herramienta === 'raspar') {
+      for (let j = 0; j < 7; j++) {            // borde irregular de una punta que raspa
+        const rr = g * (.15 + Math.random() * .35), dx = (Math.random() - .5) * g, dy = (Math.random() - .5) * g;
+        ectx.globalAlpha = .55 + Math.random() * .45;
+        ectx.beginPath(); ectx.arc(x + dx, y + dy, rr, 0, 7); ectx.fill();
+      }
+    } else {                                   // despegar: una tira ancha de borde rasgado
+      ectx.globalAlpha = 1; ectx.beginPath();
+      const w = g * 1.6, n = 9;
+      for (let j = 0; j <= n; j++) {
+        const s = -w + 2 * w * j / n + (Math.random() - .5) * g * .4;
+        const px = x + Math.cos(ang + Math.PI / 2) * s, py = y + Math.sin(ang + Math.PI / 2) * s;
+        const salto = (Math.random() - .3) * g * .5;
+        j ? ectx.lineTo(px + Math.cos(ang) * salto, py + Math.sin(ang) * salto) : ectx.moveTo(px, py);
+      }
+      for (let j = n; j >= 0; j--) {
+        const s = -w + 2 * w * j / n;
+        ectx.lineTo(x + Math.cos(ang + Math.PI / 2) * s - Math.cos(ang) * g * .6, y + Math.sin(ang + Math.PI / 2) * s - Math.sin(ang) * g * .6);
+      }
+      ectx.closePath(); ectx.fill();
+    }
+  }
+  ectx.globalAlpha = 1; ectx.globalCompositeOperation = 'source-over';
+}
+lienzo.addEventListener('pointerdown', e => { lienzo.setPointerCapture(e.pointerId); previo = punto(e); trazo(previo, previo); dibujar(); });
+lienzo.addEventListener('pointermove', e => { if (!previo) return; const p = punto(e); trazo(previo, p); previo = p; dibujar(); });
+const soltar = () => { if (previo) { previo = null; contar(); } };
+lienzo.addEventListener('pointerup', soltar); lienzo.addEventListener('pointercancel', soltar);
+
+for (const id of ['raspar', 'despegar']) document.getElementById(id).onclick = () => {
+  herramienta = id;
+  for (const b of ['raspar', 'despegar']) document.getElementById(b).setAttribute('aria-pressed', b === id);
+};
+document.getElementById('reiniciar').onclick = () => original && prepararEncima(original);
+const gv = () => document.getElementById('grosorv').textContent = document.getElementById('grosor').value;
+document.getElementById('grosor').oninput = gv; gv();
+document.getElementById('cargarAbajo').onchange = async e => {
+  if (!e.target.files[0]) return; abajo = lienzoDe(await cargar(URL.createObjectURL(e.target.files[0]))); dibujar();
+};
+document.getElementById('cargarEncima').onchange = async e => {
+  if (!e.target.files[0]) return; prepararEncima(await cargar(URL.createObjectURL(e.target.files[0])));
+};
+document.getElementById('guardar').onclick = () => {
+  const a = document.createElement('a'); a.download = 'placa-raspada.png'; a.href = lienzo.toDataURL('image/png'); a.click();
+};
+(async () => {
+  if (!DATOS) return;
+  document.getElementById('titulo').textContent = 'Jayri · esgrafiado · ' + DATOS.nombre;
+  document.getElementById('acta').textContent = DATOS.acta.join('\n');
+  abajo = lienzoDe(await cargar(DATOS.abajo));
+  prepararEncima(await cargar(DATOS.encima));
+})();
+</script>
+</body>
+</html>

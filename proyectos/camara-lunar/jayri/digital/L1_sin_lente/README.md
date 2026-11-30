@@ -1,6 +1,6 @@
 # Jayri de litio · L1
 
-Es la versión digital de Jayri. **No usa estenopo ni lente**: delante de un sensor Raspberry Pi HQ va una placa de máscara (aluminio perforado a mano, cinta adhesiva o una placa zonal impresa) a 1–2 mm del vidrio. La foto cruda parece ruido, y la imagen sale después, en la computadora, con la PSF de esa misma placa (ver el [ensayo 2](../../ensayos/02_sin_lente_en_computadora/README.md)).
+Es la versión digital de Jayri. **No usa estenopo ni lente**: delante de un sensor Raspberry Pi HQ va una placa de máscara (aluminio perforado a mano, cinta adhesiva o una placa zonal impresa) a 1–2 mm del vidrio. La foto cruda parece ruido, y la imagen sale después, en la computadora, con la PSF de esa misma placa (ver el [ensayo 2](../../../ensayos/02_sin_lente_en_computadora/README.md)).
 
 ![Jayri L1 de frente: aletas, placa clara con el cartucho moleteado y la tapa sobre la mesa](L1.jpg)
 
@@ -12,9 +12,9 @@ Es la versión digital de Jayri. **No usa estenopo ni lente**: delante de un sen
 
 ## Por qué es un cuerpo aparte
 
-El [marco](../../concepto/marco.md) pedía un solo cuerpo con dos respaldos, uno de papel y otro con sensor. **No funciona.** Sin lente, la máscara tiene que estar a 1–2 mm del sensor, y detrás de la caja oscura de la versión de papel el sensor solo vería la luz del estenopo. Por eso L1 es un cuerpo hermano, no un respaldo:
+El [marco](../../../concepto/marco.md) pedía un solo cuerpo con dos respaldos, uno de papel y otro con sensor. **No funciona.** Sin lente, la máscara tiene que estar a 1–2 mm del sensor, y detrás de la caja oscura de la versión de papel el sensor solo vería la luz del estenopo. Por eso L1 es un cuerpo hermano, no un respaldo:
 
-- comparte el lenguaje de la línea A de las [alternativas](../alternativas/README.md): soporte doblado, placa clara, respaldo estriado y pomos hexagonales;
+- comparte el lenguaje de la línea A de las [alternativas](../../alternativas/README.md): soporte doblado, placa clara, respaldo estriado y pomos hexagonales;
 - y toma de la referencia 2 lo que en la versión de papel era solo forma: **las aletas disipan la Pi** y **la tapa concéntrica cubre la montura**.
 
 ## Piezas impresas
@@ -81,8 +81,8 @@ Cada toma deja tres archivos: el DNG, un JPG y un JSON. El JSON guarda la placa,
 | Componente | Precio local |
 |---|---|
 | Raspberry Pi Zero 2 W | **Bs 400**, código 03848 en el catálogo de AWERS ([Raspberry y accesorios](https://descargas.sawers.com.bo/Raspberry_Y_Accesorios.pdf), según la lista de Codex) |
-| Cámara HQ, celda 18650, cargador, cable de cámara, pulsador, LED, interruptor y almohadilla | **Pendiente**. Para la HQ, consultar Patzitec, en El Alto. Para la celda, mejor una **recuperada de una batería de laptop**, probada con un probador de capacidad y cargada con protección (ver el [marco](../../concepto/marco.md), decisión 9) |
-| Piezas impresas | PETG negro, claro y gris, como la versión de papel ([compras](../prototipo/compras.md)) |
+| Cámara HQ, celda 18650, cargador, cable de cámara, pulsador, LED, interruptor y almohadilla | **Pendiente**. Para la HQ, consultar Patzitec, en El Alto. Para la celda, mejor una **recuperada de una batería de laptop**, probada con un probador de capacidad y cargada con protección (ver el [marco](../../../concepto/marco.md), decisión 9) |
+| Piezas impresas | PETG negro, claro y gris, como la versión de papel ([compras](../../prototipo/compras.md)) |
 
 Cuenta geológica de la versión de litio:
 

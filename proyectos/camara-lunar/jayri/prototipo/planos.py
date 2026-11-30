@@ -83,15 +83,15 @@ def planos():
     c,d = cad.movil(P,cad.RECORRIDO,cad.GIRO)
     conjunto = cq.Compound.makeCompound([q.val() for q in (A,B,c,E,K)]).BoundingBox()
     envolvente = " × ".join(f"{v:.0f}" for v in (conjunto.xlen,conjunto.ylen,conjunto.zlen))
-    hoja(1,'Conjunto y montaje','Vista de las piezas modeladas con la plancha abierta y la corredera elevada.')
+    hoja(1,'Conjunto y montaje','Vista de las piezas modeladas con la tapa del cráter quitada y la corredera elevada.')
     PDF.drawImage(str(cad.ROOT/f'{R}.jpg'),12,47,162,120,preserveAspectRatio=True)
     notas(182,164,99,[
-        ('Envolvente nominal',f'{envolvente} (ancho × alto × fondo), sin pomos.'),
-        ('Orden de montaje','Insertos M3 en A: cuatro delante, dos detrás arriba y tres abajo. Tuerca 1/4-20 en K por su canal lateral. Atornillar K bajo A (tres Allen M3 × 10). Fijar el estenopo a C, meter C en B desde atrás y atornillar B a A con cuatro Allen M3 × 8 a ras. Pegar el nivel, el pomo P en el pasador y los pomos Q en los tornillos del respaldo. Pegar terciopelo de 1 mm en el dorso del óvalo de la plancha D y montarla en su poste con un M3 × 8 y una arandela ondulada.'),
-        ('Uso','Cargar el papel a oscuras, enganchar E en la base y apretar los pomos Q a mano. Nivelar con la burbuja y encuadrar con las líneas de mira. Elegir la altura con el pasador con la plancha cerrada. Para exponer, girar la plancha hasta su lugar grabado y volver a cerrarla.'),
+        ('Envolvente nominal',f'{envolvente} (ancho × alto × fondo), sin pomos ni tapa del cráter.'),
+        ('Orden de montaje','Insertos M3 en A: cuatro delante, dos detrás arriba y tres abajo. Tuerca 1/4-20 en K por su canal lateral. Atornillar K bajo A (tres Allen M3 × 10). Fijar el estenopo a C, meter C en B desde atrás y atornillar B a A con cuatro Allen M3 × 8 a ras. Pegar el nivel, el pomo P en el pasador y los pomos Q en los tornillos del respaldo. Pegar terciopelo dentro de la tapa D y atarla al soporte.'),
+        ('Uso','Cargar el papel a oscuras, enganchar E en la base y apretar los pomos Q a mano. Nivelar con la burbuja y encuadrar con las líneas de mira. Elegir la altura con el pasador, quitar D para exponer y volver a ponerla.'),
         ('Proceso','A, C, D, E, P y Q en PETG negro mate; B en PETG claro; K en PETG gris. Interior del cráter negro mate.'),
-        ('Cambios respecto de P3','Vuelve la plancha D: un óvalo que gira 90° sobre un poste fijo en B, tapa la bocina en las dos alturas y se estaciona sobre su contorno grabado. Reemplaza a la tapa del P3. El resto sigue igual: bocina, soporte K, frente redondeado, estrías y pomos.')])
-    texto(12,32,'A núcleo   B frente   C corredera y bocina   D plancha   E respaldo   K soporte   P, Q pomos',3.2,TINTA,True)
+        ('Cambios respecto de P2','La hoja pivotante D pasa a ser una tapa concéntrica con terciopelo. El cráter sobresale como bocina. La costilla sale de A y se vuelve el soporte doblado K, a 3 mm del núcleo. Frente redondeado con Allen a ras, estrías en E y pomos P y Q.')])
+    texto(12,32,'A núcleo   B frente   C corredera y bocina   D tapa del cráter   E respaldo   K soporte   P, Q pomos',3.2,TINTA,True)
     PDF.showPage()
 
     hoja(2,'Sección óptica y apoyos','Corte paralelo a YZ por X=0,01. Distancias referidas al plano de la lámina.')
@@ -135,27 +135,22 @@ def planos():
     texto(25,172,'B   ·   cara anterior',3,VERDE,True);texto(128,163,'C   ·   corredera y bocina',3,VERDE,True)
     notas(197,169,86,[
         ('Frente B',f'90 × 104 × 5,15, esquinas R{medida(cad.RADIO_FRENTE)} y chaflán {medida(cad.CHAFLAN_FRENTE)} en la cara anterior. Cuatro Ø3,4 con cajera Ø{medida(cad.AVELLANADO[0])} × {medida(cad.AVELLANADO[1])} para Allen M3 × 8 a ras. Alojamiento trasero 44,50 × 79,20, profundidad 3,30. Ventana de la bocina R{medida(cad.CRATER_RADIO+1.5)} con carrera {medida(cad.RECORRIDO)}.'),
-        ('Poste y lugar de la plancha',f'Poste Ø8 en ({medida(cad.PLANCHA["pivote"][0])}; {medida(cad.PLANCHA["pivote"][1])}) hasta Z={medida(cad.BOCA_Z-cad.PLANCHA["juego"]+.05)}, con inserto M3. Perno de tope Ø2 a {medida(cad.PLANCHA["tope"])} del pivote. Grabados de {medida(cad.PLANCHA["surco"][0])} × {medida(cad.PLANCHA["surco"][1])}: contorno de la plancha estacionada y arco que recorre su centro.'),
         ('Corredera C',f'44 × 69 × 3. Bocina exterior Ø{medida(2*cad.CRATER_RADIO)} de Z={medida(cad.BOCA_Z)} a −2,9, boca Ø{medida(2*cad.BOCA_RADIO)}, garganta Ø{medida(2*cad.GARGANTA_RADIO)}. Holgura lateral 0,25 por lado.'),
         ('Enclavamiento','Pasador liso Ø2, salida bajo cabeza 4,7, con el pomo moleteado P (Ø9 × 6) pegado. En B, dos Ø2,24 en X=-15, Y=27 y 37. En C, un Ø2,24 en (-15,27). Atar el pasador al soporte.')])
     PDF.showPage()
 
-    hoja(5,'D y E · Plancha y respaldo','La plancha gira 90° sobre un poste de B. Cerrada tapa la bocina en las dos alturas; abierta descansa sobre su lugar grabado.')
-    zp = cad.BOCA_Z - cad.PLANCHA['juego'] - cad.PLANCHA['espesor']/2
-    seccion(B,'XY',-5.2,60,112,.72,'#8c9691')
-    seccion(cad.movil(P,0,0)[1],'XY',zp,60,112,.72,VERDE)
-    seccion(cad.movil(P,0,cad.GIRO)[1],'XY',zp,60,112,.72,TINTA)
-    centro(60,112); horizontal(60-42*.72,60+48*.72,62,'90')
-    texto(16,172,'B con la plancha cerrada (verde) y abierta (negro)',3,VERDE,True)
-    bocina = C.translate((0,cad.RECORRIDO,0)).intersect(cad.caja(-25,25,-11,31,-20,1))
-    seccion(bocina,'YZ',.01,150,104,1.6,TINTA); seccion(cad.movil(P,cad.RECORRIDO,0)[1],'YZ',.01,150,104,1.6,VERDE)
-    texto(118,172,'Bocina y plancha cerrada, corte por X=0, 1,6:1',3,VERDE,True)
-    pl = cad.PLANCHA
+    hoja(5,'D y E · Tapa del cráter y respaldo','La tapa abraza la bocina: la luz tiene que recorrer el faldón con terciopelo para llegar a la boca.')
+    bocina = C.intersect(cad.caja(-25,25,-21,21,-20,1))
+    seccion(bocina,'YZ',.01,72,112,2.2,TINTA); seccion(D,'YZ',.01,72,112,2.2,VERDE)
+    texto(14,172,'C (zona de la bocina) y D   ·   corte por el eje, escala 2,2:1',3,VERDE,True)
+    seccion(E,'XY',59,150,112,.62);seccion(E,'XY',61.5,150,112,.62,VERDE)
+    horizontal(150-40*.62,150+46*.62,72,'86'); texto(124,172,'E   ·   Z=59 y estrías',3,VERDE,True)
+    jr, ja = cad.TAPA_JUEGO
     notas(196,168,88,[
-        ('Plancha D',f'Óvalo de {medida(2*pl["radio"])} × {medida(2*pl["radio"]+pl["largo"])}, espesor {medida(pl["espesor"])}, con brazo de {medida(pl["brazo"])} y cubo R{medida(pl["cubo"])}. Gira 90° sobre el poste de B; ranura de tope de 90° en el cubo. Pestaña R5 para el dedo.'),
-        ('Sello',f'Juego de {medida(pl["juego"])} con la boca de la bocina en las dos alturas, lleno con terciopelo negro de 1 mm pegado en el dorso del óvalo. El terciopelo sella y frena: la plancha queda donde se la deja.'),
-        ('Fuera del haz','Abierta, el óvalo queda horizontal abajo a la derecha, a 2,3 mm del haz más cercano (esquina inferior, altura 0). Verificado con 24 rayos por altura.'),
-        ('Respaldo E','Sin cambios desde P3: 86 × 104 × 3, lengüeta inferior que engancha en K, quince estrías y dos pomos hexagonales Q sobre M3 × 10.')])
+        ('Tapa D',f'Ø{medida(round(2*(cad.CRATER_RADIO+jr+cad.TAPA_PARED),1))}, faldón de {medida(cad.TAPA_FALDON)} y pared {medida(cad.TAPA_PARED)}. Juego {medida(jr)} con la bocina y {medida(ja)} con la boca. {cad.MOLETEADO[0]} estrías en el canto. Oreja con paso Ø1,6 para el cordón.'),
+        ('Trampa de luz',f'Ranura interior de {medida(cad.TERCIOPELO[1])} × {medida(cad.TERCIOPELO[0])} para una tira de terciopelo negro autoadhesivo, como en los chasis de película. Da fricción y cierra el paso de la luz rasante.'),
+        ('Respaldo E','86 × 104 × 3 con radios del núcleo. Lengüeta inferior 38 × 1,8 × 3 que engancha en K. Dos Ø3,4 arriba para los tornillos de los pomos Q. Quince estrías de 2 × 1,2 cada 5 para encontrarlo a tientas.'),
+        ('Cierre','Enganchar la lengüeta, girar E hasta asentar y apretar a mano los pomos hexagonales Q (11 entre caras), pegados sobre M3 × 10.')])
     PDF.showPage()
 
     hoja(6,'F · Portamáscaras de banco','Exploración digital independiente de la cámara de papel. Plano de interfaz para una bancada de calibración.')

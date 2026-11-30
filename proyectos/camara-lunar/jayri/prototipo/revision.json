@@ -1,5 +1,5 @@
 {
-  "revision": "P4",
+  "revision": "P3",
   "unidades": "mm",
   "elevacion_y": 10.0,
   "obturador_grados": 90.0,
@@ -16,21 +16,21 @@
     "Q-pomo-1",
     "Q-pomo-2"
   ],
-  "step_sha256": "2ea1ddd04fbb63bdf4c9fd9d8b8643127dfc9fd9a91743a53ee5094809be632c",
+  "step_sha256": "bdf4d80020a23079752d7c92b1c4b33df1adba83472b5e911bb58979da59a9dd",
   "fuentes": {
-    "parametros.py": "16cbdacb5885f2f4fe5592b31afaead2496913bb32b9fd32e10dd09e459a7b53",
-    "cad.py": "c7ea788b025e4f620f722d5f8061f4d41f095f1d034045add3e76793c42acf4e",
-    "planos.py": "95e7787cb6b564af0169a70a4a374167b808004cbf616439b02a5ba945632123",
-    "verificar.py": "0b71e7ff4ac868af26028bafd4d5f9b7af776dfd734fc5595a569dadb2436ffb",
+    "parametros.py": "259c03166517d651b3ba0de23baba5e55bc272a385f98d7a28acdf93ae749cfc",
+    "cad.py": "ae6b43d9bb71b6972740917500203537439e816bc7e6269706f554097f37b1c3",
+    "planos.py": "a21262952d395281ff87455a38aef082d394f958cf6b2af4de20971ccf8047b7",
+    "verificar.py": "f0779ecfb1a242cf809cffeaa9988d5a253598febc35285188eb2d5f4d97918b",
     "render.py": "2625a8786bfe80430309a6910f5d15f153071b15e923863899bd2a80d7a355e3",
     "reconstruir.py": "bcfab1264a5be52a7b9d9314a2c5e04602db15ae394c9a20c7213f9e620ee549"
   },
   "salidas": {
-    "fabricacion.zip": "dd46c7a1d9432e8fac1fa8e025e2d6ac5a65a7c346667e9861271eb03cdea3e1",
-    "planos-P4.pdf": "092eb261a088c2fd2f95580c264193d843db483a30c85001de63e063dfe8e708",
-    "volumen.jpg": "02da1c10dd2e122da8bd16b325df2fb737b64f203d9909bbe935dcd7a2936500",
-    "P4.jpg": "a1cab20db94bc763d69fcb53fa03b1018b7c33e4bf9cb68219f43b93ee58b8dc",
-    "P4-atras.jpg": "f2705c11bb51b67dc46d6b9c931b6235a404973af95abd80d813516c19a5710c",
-    "P4.blend": "1b4878c70c2a34e5cdcd949e24f31abc06207ee4f857373ca8c5647188d3f1d6"
+    "fabricacion.zip": "a26fd12b73fa88f81e6996b3f548f85ff02785ba6ba29bf67b10337d3d7fd382",
+    "planos-P3.pdf": "0b8a351ab6c41a844c03bf9c2761bc156d96b32f750c4779a5c2cfc4560e75a3",
+    "volumen.jpg": "a028964c338a04a1fa051d5efffcbd27cf5feb6e0f8af201e4a680ebf44eb964",
+    "P3.jpg": "7c6140137fce138b0b556115c94120e04ac082f56ed9d201172d885b9494c0cb",
+    "P3-atras.jpg": "fd7e7f72fe32ed9b6861479781675df1be4cbf180eefd4359dd675421b43ced6",
+    "P3.blend": "30523c9eaece111c91ce12fb94a0b205fd3c052056276f5958830a7960293e44"
   }
 }

@@ -12,7 +12,7 @@ JUNTA_FRONTAL = ((34, 39), (30, 35))
 JUNTA_TRASERA = ((74, 91), (68, 87))
 
 # --- P2 ---------------------------------------------------------------------
-REVISION = "P4"
+REVISION = "P3"
 # Hoja D: juego real con la corona del cráter (en P1 era 0,05, imposible en FDM)
 # y un reborde en C que obliga a la luz a dar dos vueltas para llegar a la boca.
 JUEGO_HOJA = 0.6
@@ -47,20 +47,3 @@ AVELLANADO = (5.9, 3.0)             # cajera para cabeza M3 DIN 912 (Ø5,5 × 3)
 ESTRIAS = (2.0, 1.2, 5.0)           # ancho, alto y paso de las estrías de E
 # Ref. 3 (soporte doblado): pieza K separada del cuerpo por una ranura de sombra.
 SOPORTE = dict(ranura=3.0, espesor=6.0, quiebre_y=34.0, angulo=40.0, z=(-2.0, 61.0), brazo_z=(8.0, 50.0))
-
-# --- P4: vuelve la plancha, con un lugar propio ---------------------------------
-# La plancha D es un óvalo (estadio) que gira 90° sobre un poste fijo en el frente B.
-# Cerrada, tapa la boca de la bocina en las dos alturas (por eso mide 10 mm más de largo).
-# Abierta, se estaciona abajo a la derecha, fuera del haz, sobre su contorno grabado.
-PLANCHA = dict(
-    pivote=(28.5, -1.5),        # poste fijo en B, fuera de la ventana de la bocina
-    cerrada=(0.0, 5.0),         # centro del óvalo cerrado: entre las dos alturas
-    radio=18.5,                 # cubre el borde de la bocina (Ø33) con 2 mm de solape
-    largo=10.0,                 # distancia entre los centros de los semicírculos = carrera del shift
-    espesor=2.4,
-    juego=0.8,                  # entre la plancha y la boca; lo llena un terciopelo de 1 mm
-    cubo=9.5,                   # radio del cubo alrededor del pivote
-    brazo=12.0,                 # ancho del brazo entre el óvalo y el cubo
-    tope=6.0,                   # radio del perno de tope respecto del pivote
-    surco=(0.8, 0.5),           # contorno y recorrido grabados en B: ancho y hondo
-)

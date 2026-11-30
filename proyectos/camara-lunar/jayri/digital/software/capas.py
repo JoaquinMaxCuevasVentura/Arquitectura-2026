@@ -1,0 +1,375 @@
+"""Jayri de litio · la placa de dos capas (esgrafiado).
+
+    capa de abajo   lo hallado: una huella pobre del lugar. El ojo de doce píxeles de la cámara
+                    o el negativo de plata de Jayri P3, escaneado.
+    capa de encima  la propuesta de la máquina: lo que supone que hay ahí, calculado sin luz,
+                    en línea punteada violeta sobre una capa opaca (cera o grafito).
+
+Las dos capas se generan por separado, en la misma geometría, con marcas de registro, y nunca se
+mezclan: la placa sale cubierta y la mano raspa. Salidas por toma:
+    encima.svg   para el plotter o para perforar y estarcir (línea punteada, violeta)
+    encima.png   la capa de encima sobre la capa opaca, para el visor de esgrafiado
+    abajo.png    la capa de abajo (doce píxeles, escaneo o papel sin exponer)
+"""
+import math
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+import datos as d
+
+VIOLETA = (94, 42, 132)                 # tinta de sello
+CAPAS_OPACAS = {"cera": (233, 228, 216), "grafito": (58, 58, 62)}
+PX_MM = 10                              # resolución de los PNG
+FUENTE = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+
+# Geometrías: dónde cae cada dirección en la placa. Así las dos capas registran.
+GEOMETRIAS = {
+    # Jayri de plata P3: estenopo a 55 mm de un papel de 60 × 80 (vertical); shift 0 o +10 mm.
+    "plata": dict(f=55.0, ancho=60.0, alto=80.0, shift=0.0, escala=1.0, margen=(12.0, 12.0, 30.0), letra=.8),
+    # Ojo de doce píxeles de Jayri de litio: estenopo a 20 mm de 4 × 3 fotodiodos de 5,5 mm.
+    "doce": dict(f=20.0, ancho=22.0, alto=16.5, shift=0.0, escala=5.0, margen=(10.0, 10.0, 30.0), letra=1.0, rejilla=(4, 3)),
+}
+
+
+class Placa:
+    def __init__(self, geometria, acimut, inclinacion, shift=None):
+        self.g = dict(GEOMETRIAS[geometria])
+        if shift is not None:
+            self.g["shift"] = shift
+        self.nombre = geometria
+        self.F = d.vector(acimut, inclinacion)
+        r = np.cross(self.F, [0, 0, 1.0])
+        self.R = r/np.linalg.norm(r)
+        self.U = np.cross(self.R, self.F)
+        e, (mx, my, mb) = self.g["escala"], self.g["margen"]
+        self.w, self.h = self.g["ancho"]*e, self.g["alto"]*e         # área de imagen en la placa, mm
+        self.mx, self.my, self.mb = mx, my, mb
+        self.ancho_hoja, self.alto_hoja = self.w + 2*mx, self.h + my + mb
+
+    # imagen (mm desde el centro, y hacia arriba, en el positivo) <-> dirección
+    def proyectar(self, acimut, altura):
+        v = d.vector(acimut, altura)
+        c = float(v @ self.F)
+        if c < .05:
+            return None
+        f = self.g["f"]
+        return f*float(v @ self.R)/c, f*float(v @ self.U)/c - self.g["shift"]
+
+    def direccion(self, x, y):
+        f = self.g["f"]
+        v = self.F + (x/f)*self.R + ((y + self.g["shift"])/f)*self.U
+        v = v/np.linalg.norm(v)
+        return math.degrees(math.atan2(v[0], v[1])) % 360, math.degrees(math.asin(v[2]))
+
+    def hoja(self, x, y):
+        """mm de imagen -> mm de hoja (origen arriba a la izquierda, como SVG)."""
+        e = self.g["escala"]
+        return self.mx + self.w/2 + x*e, self.my + self.h/2 - y*e
+
+    def dentro(self, x, y, holgura=0.0):
+        return abs(x) <= self.g["ancho"]/2 + holgura and abs(y) <= self.g["alto"]/2 + holgura
+
+    def borde(self, x, y):
+        """Lleva un punto fuera del cuadro al borde, sobre la recta desde el centro."""
+        a, b = self.g["ancho"]/2 - 1, self.g["alto"]/2 - 1
+        k = min(a/abs(x) if x else 1e9, b/abs(y) if y else 1e9, 1.0)
+        return x*k, y*k
+
+
+# --- La propuesta de la máquina ---------------------------------------------------------------
+def trazos(placa, t, terreno):
+    """Lista de elementos en mm de imagen: ('punteada'|'rayada', [(x, y), ...]) y ('texto', (x, y), str, tam)."""
+    out = []
+    medio = math.degrees(math.atan(placa.g["ancho"]/2/placa.g["f"])) + 6
+    acimuts = t["acimut"] + np.arange(-medio, medio, .25)
+    ojo = t["elevacion"] + 1.5
+    ang, _ = terreno.horizonte(t["lat"], t["lon"], ojo, acimuts, t["alcance_km"])
+    for tipo, alturas in (("punteada", ang), ("rayada", np.zeros_like(ang))):
+        tramo = []
+        for az, al in zip(acimuts, alturas):
+            p = placa.proyectar(az, al)
+            if p and placa.dentro(*p):
+                tramo.append(p)
+            elif tramo:
+                out.append((tipo, tramo)); tramo = []
+        if tramo:
+            out.append((tipo, tramo))
+    # Escala de acimut en el borde de arriba: la máquina mide.
+    for az in range(int(t["acimut"] - medio)//10*10, int(t["acimut"] + medio) + 10, 10):
+        p = placa.proyectar(az, 0)
+        if p and abs(p[0]) < placa.g["ancho"]/2 - 1:
+            y0 = placa.g["alto"]/2
+            out.append(("punteada", [(p[0], y0), (p[0], y0 - 1.5/placa.g["escala"]*2)]))
+            out.append(("texto", (p[0], y0 - 3.2/placa.g["escala"]*2), f"{az % 360}°", 2.2))
+    for c in t["cumbres"]:
+        p = placa.proyectar(c["acimut"], c["angulo"])
+        if not (p and placa.dentro(*p)):
+            continue
+        s = 1.2/placa.g["escala"]*2
+        x, y = p
+        out.append(("punteada", [(x - s, y + s*2.2), (x, y + s*.4), (x + s, y + s*2.2), (x - s, y + s*2.2)]))
+        rot = c["nombre"] if c["visible"] else f"({c['nombre']}, detrás del cerro)"
+        out.append(("texto", (x, y + s*3.6), f"{rot} · {c['km']:.0f} km", 2.2))
+    for nombre, a, femenino in (("luna", t["luna"], True), ("sol", t["sol"], False)):
+        p = placa.proyectar(a["acimut"], a["altura"])
+        etiqueta = nombre
+        if nombre == "luna":
+            etiqueta = a["fase"].split(" (")[0] + f" {a['iluminacion_pct']:.0f} %"
+        if a["estado"] == "bajo tus pies":
+            etiqueta += f" · {-a['altura']:.0f}° bajo tierra"
+        elif a["estado"] == "detrás del cerro":
+            etiqueta += " · detrás del cerro"
+        if p and placa.dentro(*p):
+            r = max(3.0/placa.g["escala"], .27*placa.g["f"]*math.pi/180)
+            circulo = [(p[0] + r*math.cos(k*math.pi/18), p[1] + r*math.sin(k*math.pi/18)) for k in range(37)]
+            out.append(("punteada", circulo))
+            if nombre == "luna" and 3 <= a["iluminacion_pct"] <= 97:
+                out.append(("punteada", terminador(p, r, a)))
+            if nombre == "sol":
+                for k in range(8):
+                    ang_k = k*math.pi/4
+                    out.append(("punteada", [(p[0] + 1.4*r*math.cos(ang_k), p[1] + 1.4*r*math.sin(ang_k)),
+                                             (p[0] + 2.0*r*math.cos(ang_k), p[1] + 2.0*r*math.sin(ang_k))]))
+            arriba = nombre == "luna"                      # la luna rotula arriba y el sol abajo: no se pisan
+            out.append(("texto", (p[0], p[1] + (r + .8/placa.g["escala"]*2 if arriba else -r - 2.6/placa.g["escala"]*2)),
+                        etiqueta, 2.2))
+        else:
+            out.extend(flecha(placa, a["acimut"], a["altura"], etiqueta))
+    for material, o in t["origenes"].items():
+        p = placa.proyectar(o["acimut"], 0)
+        texto_o = f"{material} · {o['nombre'].replace('el ', '')} · {o['km']:.0f} km"
+        if p and abs(p[0]) <= placa.g["ancho"]/2:
+            fondo = -placa.g["alto"]/2 + 2/placa.g["escala"]
+            out.append(("rayada", [(p[0], p[1]), (p[0], fondo)]))
+            out.append(("texto", (p[0], fondo - 2.2/placa.g["escala"]*2), texto_o, 2.0))
+        else:
+            out.extend(flecha(placa, o["acimut"], 0, texto_o))
+    return out
+
+
+def terminador(p, r, a):
+    """Borde de la parte iluminada de la luna: media elipse según el ángulo de fase y el limbo."""
+    i = math.radians(a["angulo_de_fase"])
+    chi = math.radians(a["limbo"])                 # desde arriba, positivo a la derecha
+    ux, uy = math.sin(chi), math.cos(chi)          # hacia el limbo iluminado
+    vx, vy = -uy, ux
+    pts = []
+    for k in range(19):
+        s = -math.pi/2 + k*math.pi/18
+        a_ = math.cos(s)*math.cos(i)               # elipse del terminador
+        b_ = math.sin(s)
+        pts.append((p[0] + r*(a_*ux + b_*vx), p[1] + r*(a_*uy + b_*vy)))
+    return pts
+
+
+def flecha(placa, acimut, altura, etiqueta):
+    """Algo fuera del cuadro: una flecha punteada en el borde que apunta hacia donde está."""
+    dx = (acimut - math.degrees(math.atan2(placa.F[0], placa.F[1])) + 180) % 360 - 180
+    dy = altura - math.degrees(math.asin(placa.F[2]))
+    n = math.hypot(dx, dy) or 1
+    ux, uy = dx/n, dy/n
+    a, b = placa.g["ancho"]/2, placa.g["alto"]/2
+    k = min(a/abs(ux) if ux else 1e9, b/abs(uy) if uy else 1e9)
+    x, y = ux*k*.86, uy*k*.86
+    s = 2.0/placa.g["escala"]*2
+    cuerpo = [(x - ux*s*2, y - uy*s*2), (x, y)]
+    punta = [(x - ux*s*.8 + uy*s*.6, y - uy*s*.8 - ux*s*.6), (x, y), (x - ux*s*.8 - uy*s*.6, y - uy*s*.8 + ux*s*.6)]
+    detras = " (a tu espalda)" if abs(dx) > 90 else ""
+    return [("punteada", cuerpo), ("punteada", punta),
+            ("texto", (x - ux*s*3.2, y - uy*s*3.2 - s*.4), etiqueta + detras, 1.9)]
+
+
+def pie(t, placa):
+    h = t["hora_local"]
+    return [f"Jayri de litio · toma {t['numero'] or '-'} · {h:%d-%m-%Y %H:%M} BOT · "
+            f"{t['lat']:.4f}, {t['lon']:.4f} · {t['elevacion']:.0f} m",
+            f"mira a {t['acimut']:.0f}° y {t['inclinacion']:+.0f}° · alcance {t['alcance_km']:.0f} km · "
+            f"geometría {placa.nombre}{' con shift +%g' % placa.g['shift'] if placa.g['shift'] else ''}",
+            "lo punteado es lo que la máquina supone: raspa lo que no quieras creerle"]
+
+
+# --- Salidas ----------------------------------------------------------------------------------
+def textos_en_hoja(placa, elementos):
+    """Textos en mm de hoja, corridos para que entren en el área de imagen y no se pisen."""
+    puestos, out = [], []
+    x_min, x_max = placa.mx + .5, placa.mx + placa.w - .5
+    for el in elementos:
+        if el[0] != "texto":
+            continue
+        tam = el[3]*placa.g["letra"]
+        x, y = placa.hoja(*el[1])
+        ancho, alto = .58*tam*len(el[2]), tam*1.25
+        x = min(max(x, x_min + ancho/2), x_max - ancho/2)
+        y = min(max(y, placa.my + alto), placa.my + placa.h - .5)
+        for intento in range(12):
+            caja = (x - ancho/2, y - alto, x + ancho/2, y)
+            if not any(caja[0] < c[2] and c[0] < caja[2] and caja[1] < c[3] and c[1] < caja[3] for c in puestos):
+                break
+            y += alto*(1 if intento % 2 == 0 else -1)*(intento + 1)
+        puestos.append((x - ancho/2, y - alto, x + ancho/2, y))
+        out.append((x, y, el[2], tam))
+    return out
+
+
+def tam_pie(placa, lineas):
+    f = ImageFont.truetype(FUENTE, 100)
+    largo = max(f.getlength(linea) for linea in lineas)/100          # mm por mm de cuerpo
+    return min(2.6, (placa.ancho_hoja - placa.mx - 3)/largo)
+
+
+def svg(placa, elementos, t):
+    W, H = placa.ancho_hoja, placa.alto_hoja
+    color = "#%02x%02x%02x" % VIOLETA
+    partes = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W:.1f}mm" height="{H:.1f}mm" '
+              f'viewBox="0 0 {W:.2f} {H:.2f}">',
+              f'<g fill="none" stroke="{color}" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.35">']
+    for el in elementos:
+        if el[0] in ("punteada", "rayada"):
+            pts = " ".join(f"{placa.hoja(x, y)[0]:.2f},{placa.hoja(x, y)[1]:.2f}" for x, y in el[1])
+            dash = "0.01 1.1" if el[0] == "punteada" else "1.6 1.2"
+            partes.append(f'<polyline points="{pts}" stroke-dasharray="{dash}"/>')
+    partes.append("</g>")
+    partes += registro_svg(placa, color)
+    partes.append(f'<g fill="{color}" font-family="DejaVu Sans, sans-serif" text-anchor="middle">')
+    for x, y, txt, tam in textos_en_hoja(placa, elementos):
+        partes.append(f'<text x="{x:.2f}" y="{y:.2f}" font-size="{tam:.2f}">{escapar(txt)}</text>')
+    lineas = pie(t, placa)
+    tp = tam_pie(placa, lineas)
+    for k, linea in enumerate(lineas):
+        partes.append(f'<text x="{placa.mx:.2f}" y="{placa.my + placa.h + 8 + k*tp*1.6:.2f}" font-size="{tp:.2f}" '
+                      f'text-anchor="start">{escapar(linea)}</text>')
+    partes.append("</g></svg>")
+    return "\n".join(partes)
+
+
+def escapar(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def esquinas(placa):
+    x0, y0 = placa.mx, placa.my
+    return [(x0, y0), (x0 + placa.w, y0), (x0, y0 + placa.h), (x0 + placa.w, y0 + placa.h)]
+
+
+def registro_svg(placa, color):
+    """Cruces de registro en las cuatro esquinas del área de imagen: iguales en las dos capas."""
+    out = [f'<g stroke="{color}" stroke-width="0.25">']
+    for x, y in esquinas(placa):
+        out.append(f'<path d="M{x-4:.2f},{y:.2f}H{x+4:.2f}M{x:.2f},{y-4:.2f}V{y+4:.2f}"/>')
+        out.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="1.6" fill="none"/>')
+    out.append("</g>")
+    return out
+
+
+def _lienzo(placa, fondo):
+    return Image.new("RGB", (round(placa.ancho_hoja*PX_MM), round(placa.alto_hoja*PX_MM)), fondo)
+
+
+def _registro(dib, placa, color):
+    for x, y in esquinas(placa):
+        X, Y = x*PX_MM, y*PX_MM
+        dib.line([(X - 40, Y), (X + 40, Y)], fill=color, width=2)
+        dib.line([(X, Y - 40), (X, Y + 40)], fill=color, width=2)
+        dib.ellipse([X - 16, Y - 16, X + 16, Y + 16], outline=color, width=2)
+
+
+def png_encima(placa, elementos, t, capa="cera"):
+    im = _lienzo(placa, CAPAS_OPACAS[capa])
+    dib = ImageDraw.Draw(im)
+    for el in elementos:
+        if el[0] in ("punteada", "rayada"):
+            pts = [tuple(v*PX_MM for v in placa.hoja(x, y)) for x, y in el[1]]
+            paso, largo = (11, 0) if el[0] == "punteada" else (28, 16)
+            _discontinua(dib, pts, paso, largo)
+    for x, y, txt, tam in textos_en_hoja(placa, elementos):
+        dib.text((x*PX_MM, y*PX_MM), txt, fill=VIOLETA, font=ImageFont.truetype(FUENTE, round(tam*PX_MM)), anchor="ms")
+    lineas = pie(t, placa)
+    tp = tam_pie(placa, lineas)
+    f = ImageFont.truetype(FUENTE, round(tp*PX_MM))
+    for k, linea in enumerate(lineas):
+        dib.text((placa.mx*PX_MM, (placa.my + placa.h + 8 + k*tp*1.6)*PX_MM), linea, fill=VIOLETA, font=f, anchor="ls")
+    _registro(dib, placa, VIOLETA)
+    return im
+
+
+def _discontinua(dib, pts, paso, largo):
+    """Puntos (largo 0) o trazos a lo largo de una polilínea, con el paso medido sobre la curva."""
+    resto = 0.0
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, y1 - y0)
+        s = resto
+        while s < L:
+            ax, ay = x0 + (x1 - x0)*s/L, y0 + (y1 - y0)*s/L
+            if largo:
+                s2 = min(s + largo, L)
+                dib.line([(ax, ay), (x0 + (x1 - x0)*s2/L, y0 + (y1 - y0)*s2/L)], fill=VIOLETA, width=3)
+            else:
+                dib.ellipse([ax - 2.4, ay - 2.4, ax + 2.4, ay + 2.4], fill=VIOLETA)
+            s += paso
+        resto = s - L
+
+
+def png_abajo(placa, valores=None, escaneo=None, negativo=False):
+    """La capa de abajo: los doce valores del ojo, un escaneo del negativo de plata, o papel sin exponer."""
+    im = _lienzo(placa, (247, 245, 240))
+    dib = ImageDraw.Draw(im)
+    x0, y0 = placa.mx*PX_MM, placa.my*PX_MM
+    W, H = round(placa.w*PX_MM), round(placa.h*PX_MM)
+    if valores is not None:
+        nx, ny = placa.g["rejilla"]
+        v = np.asarray(valores, float).reshape(ny, nx)
+        for j in range(ny):
+            for i in range(nx):
+                g = int(255*v[j, i]**(1/2.2))
+                dib.rectangle([x0 + i*W/nx, y0 + j*H/ny, x0 + (i+1)*W/nx - 1, y0 + (j+1)*H/ny - 1], fill=(g, g, g))
+    elif escaneo is not None:
+        foto = Image.open(escaneo).convert("L")
+        if negativo:
+            foto = Image.eval(foto, lambda p: 255 - p)
+        im.paste(foto.resize((W, H)).convert("RGB"), (round(x0), round(y0)))
+    else:
+        f = ImageFont.truetype(FUENTE, 3*PX_MM)
+        dib.rectangle([x0, y0, x0 + W, y0 + H], outline=(200, 196, 188), width=2)
+        dib.text((x0 + W/2, y0 + H/2), "aquí va la copia de plata", fill=(170, 166, 158), font=f, anchor="mm")
+    _registro(dib, placa, (120, 120, 120))
+    return im
+
+
+# --- Un ojo de doce píxeles, simulado ------------------------------------------------------------
+def simular_doce(placa, t, terreno, ruido=.02, semilla=0):
+    """Lo que leerían doce fotodiodos detrás de un estenopo: cielo, terreno, sol y luna, promediados.
+
+    Es un modelo grueso de luminancia (no una foto). Sirve para probar el flujo hasta tener el ojo.
+    """
+    nx, ny = placa.g["rejilla"]
+    a, b = placa.g["ancho"], placa.g["alto"]
+    hs = t["sol"]["altura"]
+    dia = max(0.0, math.sin(math.radians(hs)))**.6 + max(0.0, (hs + 12)/12)*.03
+    cielo = 0.002 + dia + t["luna"]["iluminacion_pct"]/100*max(0, math.sin(math.radians(t["luna"]["altura"])))*.004
+    suelo = .3*cielo
+    medio = math.degrees(math.atan(math.hypot(a, b)/2/placa.g["f"])) + 3
+    acimuts = t["acimut"] + np.arange(-medio, medio, .5)
+    horiz, _ = terreno.horizonte(t["lat"], t["lon"], t["elevacion"] + 1.5, acimuts, t["alcance_km"])
+    valores = np.zeros((ny, nx))
+    for j in range(ny):
+        for i in range(nx):
+            suma = 0.0
+            for u in np.linspace(.05, .95, 8):
+                for w in np.linspace(.05, .95, 8):
+                    x = -a/2 + (i + u)*a/nx
+                    y = b/2 - (j + w)*b/ny
+                    az, al = placa.direccion(x, y)
+                    k = int(round(((az - acimuts[0] + 180) % 360 - 180)/.5))
+                    tierra = al < horiz[min(max(k, 0), len(horiz) - 1)]
+                    suma += suelo if tierra else cielo*(1.15 - .15*min(al, 60)/60)
+            valores[j, i] = suma/64
+            for nombre, brillo in (("sol", 40.0), ("luna", .02*t["luna"]["iluminacion_pct"]/100)):
+                p = placa.proyectar(t[nombre]["acimut"], t[nombre]["altura"])
+                if p and t[nombre]["estado"] == "a la vista":
+                    ci, cj = int((p[0] + a/2)/a*nx), int((b/2 - p[1])/b*ny)
+                    if ci == i and cj == j:
+                        valores[j, i] += brillo
+    rng = np.random.default_rng(semilla)
+    valores = valores*(1 + ruido*rng.standard_normal(valores.shape))
+    return np.clip(valores/valores.max(), 0, 1)
