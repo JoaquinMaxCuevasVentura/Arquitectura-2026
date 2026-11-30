@@ -147,6 +147,13 @@ def texto(t):
         art = "La" if material == "plata" else "El"
         lineas.append(f"{art} {material} ({o['nombre']}) queda a {num(o['km'])} km, al {d.rumbo(o['acimut'])}, "
                       f"{donde}, detrás del horizonte.")
+    if t.get("origen"):
+        lineas.append("Origen de la toma: " + t["origen"] + ".")
+    for fase, medida in t.get("instrumentacion", {}).get("balances", {}).items():
+        if medida.get("mAh") is None:
+            lineas.append(f"{fase}: sin medir.")
+        else:
+            lineas.append(f"{fase}: {medida['mAh']:.3f} mAh, {medida['Wh']:.5f} Wh.")
     return lineas
 
 

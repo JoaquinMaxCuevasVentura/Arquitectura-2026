@@ -27,7 +27,7 @@ La dirección vigente es **una sola cámara de plata y litio**, la P5 de `jayri/
 - **F · portamáscaras** del banco digital.
 - **G · lámina** y **H · papel.**
 
-La altura se elige con el pasador. La excéntrica con pomo pertenece a la versión metálica. Colores: B claro, K gris, el resto negro mate. El camino óptico va siempre en negro mate.
+En la P5-C aditiva de [la revisión compacta](jayri/unica/revision_compacta.md), la altura se elige con un husillo M4 × 0,7 y se lee en la regla del frente. En el núcleo P3 la altura se elige con el pasador. La excéntrica con pomo pertenece a la versión metálica. Colores: B claro, K gris, el resto negro mate. El camino óptico va siempre en negro mate.
 
 ## Geometría y evidencia
 

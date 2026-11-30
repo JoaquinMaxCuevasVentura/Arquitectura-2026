@@ -1,5 +1,7 @@
 # Jayri de litio · la cámara de dos capas
 
+La ruta de adquisición P5-C guarda el intervalo del Hall, el alcance al abrir, la lectura del MLX y la carga por toma. También prepara el calco violeta para la mesa de vidrio. [Uso en la Pi, cableado y límites de la prueba](../unica/revision_compacta.md#de-la-tapa-al-acta).
+
 > **Desde el 30-11-2026 la parte de litio vive dentro de la cámara única [P5](../unica/README.md).** Este software calcula e imprime su tira. Los borradores LA–LD de más abajo quedan como antecedente.
 
 La versión de litio **no es una cámara digital**. Es la propuesta de Joaco, la *cámara de esgrafiado*, una respuesta directa a Paragraphica y al método de los pasteles al óleo de *Cosecha de piedras*. Una cámara o una IA aplanan en una sola superficie lo que registró la luz y lo que impuso el cálculo. Jayri los separa en dos capas que nunca se mezclan solas:

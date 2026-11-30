@@ -72,7 +72,8 @@ def tesela(lat, lon, z=ZOOM):
 class Terreno:
     """Mosaico de las teselas guardadas. Elevación en metros por interpolación bilineal."""
 
-    def __init__(self, carpeta=TERRENO, z=ZOOM):
+    def __init__(self, carpeta=TERRENO, z=ZOOM, exigir_cobertura=False):
+        self.exigir_cobertura = exigir_cobertura
         archivos = sorted((carpeta/str(z)).glob("*/*.png"))
         if not archivos:
             raise FileNotFoundError(f"no hay teselas en {carpeta/str(z)}: python datos.py descargar LAT LON KM")
@@ -105,6 +106,8 @@ class Terreno:
         A, R = np.meshgrid(np.degrees(ang), r)
         la, lo = destino(lat, lon, A, R)
         e = self.elevacion(la, lo)
+        if self.exigir_cobertura and not np.isfinite(e).all():
+            raise ValueError("DEM incompleto al localizar la cumbre")
         i = np.nanargmax(e)
         return float(la.flat[i]), float(lo.flat[i]), float(e.flat[i])
 
@@ -117,6 +120,8 @@ class Terreno:
         A, D = np.meshgrid(np.asarray(acimuts, float), d, indexing="ij")
         la, lo = destino(lat, lon, A, D)
         h = self.elevacion(la, lo)
+        if self.exigir_cobertura and not np.isfinite(h).all():
+            raise ValueError("DEM incompleto al calcular el horizonte")
         caida = (D**2)/(2*RADIO_TIERRA)*(1-REFRACCION)*1000
         ang = np.degrees(np.arctan2(h - ojo - caida, D*1000))
         ang = np.where(np.isnan(ang), -90, ang)

@@ -1,5 +1,7 @@
 # Jayri P5 · una sola cámara de plata y litio
 
+La revisión **P5-C** desarrolla el husillo, la carga trasera y la instrumentación de la P5. Incluye una variante térmica y una de calco a mano a escala natural. [Ver comparación, planos, STEP, renders y pruebas](revision_compacta.md).
+
 Es la propuesta de Joaco: en vez de dos cámaras, **una sola que hace las dos capas en la misma toma**.
 
 - **Lo hallado, en plata.** Arriba está el núcleo óptico del [P3](../prototipo/README.md): estenopo a 55 mm de un papel de 60 × 80, *shift* de 0 a +10, bocina cónica y tapa concéntrica.

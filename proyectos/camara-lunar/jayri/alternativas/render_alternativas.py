@@ -3,6 +3,7 @@
     blender --background --python render_alternativas.py -- CARPETA_STL CARPETA_SALIDA
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -24,6 +25,7 @@ MATERIALES = {  # color lineal, metal, rugosidad
     'cera': ((.66, .61, .52), 0.0, .75),
     'violeta': ((.12, .03, .22), 0.0, .5),
     'rojo': ((.55, .02, .02), 0.0, .35),
+    'vidrio': ((.94, .98, .96), 0.0, .04),
     'laton': ((.55, .36, .10), 1.0, .3),
 }
 
@@ -38,6 +40,9 @@ def material(nombre):
     bsdf.inputs['Base Color'].default_value = (*color, 1)
     bsdf.inputs['Metallic'].default_value = metal
     bsdf.inputs['Roughness'].default_value = rugosidad
+    if nombre == "vidrio":
+        bsdf.inputs["Transmission Weight"].default_value = 1.0
+        bsdf.inputs["IOR"].default_value = 1.52
     return mat
 
 
@@ -93,6 +98,8 @@ def escena_para(alternativa):
     cam.location = derecha * um + arriba * vm + direccion * adelante
     escena.camera = cam
     escena.render.engine = 'CYCLES'
+    if os.environ.get("JAYRI_SIN_DENOISE") == "1":
+        escena.cycles.use_denoising = False
     escena.cycles.samples = 40
     escena.cycles.seed = 5
     escena.render.image_settings.file_format = 'JPEG'
