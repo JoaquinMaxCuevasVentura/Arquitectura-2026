@@ -32,6 +32,9 @@ GEOMETRIAS = {
     # Ojo térmico: MLX90640BAB, 32 × 24 píxeles en 55° × 35°. Unidades de imagen = píxeles.
     "termica": dict(f=16/math.tan(math.radians(27.5)), fy=12/math.tan(math.radians(17.5)), ancho=32.0, alto=24.0,
                     shift=0.0, escala=4.0, margen=(10.0, 10.0, 30.0), letra=1.0, rejilla=(32, 24)),
+    # El mismo sensor girado 90° en la cámara única: 24 × 32 en 35° × 55°, vertical como el papel del P3.
+    "termica_vertical": dict(f=12/math.tan(math.radians(17.5)), fy=16/math.tan(math.radians(27.5)), ancho=24.0,
+                             alto=32.0, shift=0.0, escala=4.0, margen=(10.0, 10.0, 30.0), letra=1.0, rejilla=(24, 32)),
 }
 
 
@@ -535,3 +538,121 @@ def pdf_estencil(placa, elementos, t, ruta, espejo=False):
         c.drawString(*P(placa.mx, placa.my + placa.h + 8 + k*tp*1.6), linea)
     c.showPage()
     c.save()
+
+
+# --- La tira de la cámara única (P5): impresora térmica de 80 mm ---------------------------------------
+# 576 puntos útiles a 8 puntos/mm (203 dpi). La propuesta va a escala 1:1; dos agujeros de registro a
+# ±33 mm del eje (dentro de los 72 mm útiles), a la altura del centro de la imagen, entran en los pernos de la bandeja.
+TIRA = dict(puntos=576, por_mm=8.0, registro_x=33.0, agujero=1.5)
+
+
+def tira(placa, elementos, t, hallado=None, litio=None):
+    """La tira que sale por la ranura: arriba la propuesta 1:1 para transferir; abajo, separado por una
+    línea de corte, el colofón (acta, lo que vio el ojo pobre y el litio). Imagen de 1 bit."""
+    k = TIRA["por_mm"]
+    W = TIRA["puntos"]
+    ancho_mm = W/k
+    alto_img = placa.h + 16
+    lineas = pie(t, placa)[:2] + ["-"*10] + __import__("acta").texto(t)
+    f = ImageFont.truetype(FUENTE, round(2.1*k))
+    envueltas = []
+    for linea in lineas:
+        actual = ""
+        for palabra in linea.split(" "):
+            prueba = (actual + " " + palabra).strip()
+            if f.getlength(prueba) > (ancho_mm - 6)*k and actual:
+                envueltas.append(actual); actual = palabra
+            else:
+                actual = prueba
+        envueltas.append(actual)
+    alto_colofon = 8 + len(envueltas)*3.1 + (placa.g["alto"]*1.2 + 6 if hallado is not None else 0) + (6 if litio else 0)
+    im = Image.new("1", (W, round((alto_img + alto_colofon + 10)*k)), 1)
+    d_ = ImageDraw.Draw(im)
+    ox = (ancho_mm - placa.w)/2 - placa.mx            # hoja -> tira: el área de imagen queda centrada
+    oy = 8 - placa.my
+    def T(x, y):
+        return (x + ox)*k, (y + oy)*k
+    puntos, rayas = _segmentos(placa, elementos)
+    for (x, y), _ in puntos:
+        X, Y = T(x, y)
+        d_.ellipse([X - 2.5, Y - 2.5, X + 2.5, Y + 2.5], fill=0)
+    for (x0, y0), (x1, y1) in rayas:
+        d_.line([T(x0, y0), T(x1, y1)], fill=0, width=3)
+    for x, y, txt, tam in textos_en_hoja(placa, elementos):
+        d_.text(T(x, y), txt, fill=0, font=ImageFont.truetype(FUENTE, round(tam*k)), anchor="ms")
+    yc = 8 + placa.h/2
+    for sx in (-1, 1):                                # agujeros de registro para los pernos de la bandeja
+        X, Y = (ancho_mm/2 + sx*TIRA["registro_x"])*k, yc*k
+        r = TIRA["agujero"]*k
+        d_.ellipse([X - r, Y - r, X + r, Y + r], outline=0, width=2)
+        d_.line([(X - 2*r, Y), (X + 2*r, Y)], fill=0, width=1)
+        d_.line([(X, Y - 2*r), (X, Y + 2*r)], fill=0, width=1)
+    for x, y in esquinas(placa):
+        X, Y = T(x, y)
+        d_.line([(X - 24, Y), (X + 24, Y)], fill=0, width=2)
+        d_.line([(X, Y - 24), (X, Y + 24)], fill=0, width=2)
+    y = (alto_img + 2)*k
+    for x in range(0, W, 12):                          # línea de corte: aquí se separa el colofón
+        d_.line([(x, y), (x + 6, y)], fill=0, width=1)
+    y += 4*k
+    for linea in envueltas:
+        d_.text((3*k, y), linea, fill=0, font=f, anchor="la")
+        y += 3.1*k
+    if hallado is not None:                           # lo que vio el ojo pobre, como dato y no como imagen
+        v = np.asarray(hallado, float)
+        ny, nx = v.shape
+        lado = 1.2*k
+        x0 = (ancho_mm/2)*k - nx*lado/2
+        y += 2*k
+        for j in range(ny):
+            for i in range(nx):
+                if v[j, i] > .5:
+                    d_.rectangle([x0 + i*lado, y + j*lado, x0 + (i+1)*lado - 2, y + (j+1)*lado - 2], fill=0)
+                else:
+                    d_.rectangle([x0 + i*lado, y + j*lado, x0 + (i+1)*lado - 2, y + (j+1)*lado - 2], outline=0)
+        y += ny*lado + 2*k
+    if litio:
+        palabras, actual = litio.split(" "), ""
+        for palabra in palabras + [None]:
+            prueba = (actual + " " + palabra).strip() if palabra else None
+            if palabra is None or (f.getlength(prueba) > (ancho_mm - 6)*k and actual):
+                d_.text((3*k, y), actual, fill=0, font=f, anchor="la")
+                y += 3.1*k
+                actual = palabra or ""
+            else:
+                actual = prueba
+    negro = np.where(~np.asarray(im).all(axis=1))[0]
+    return im.crop((0, 0, W, min(im.height, int(negro.max() + 6*k)))) if len(negro) else im
+
+
+def escpos(im, cortar=True):
+    """Bytes ESC/POS para una impresora térmica de 80 mm: GS v 0 en bandas de 255 líneas."""
+    im = im.convert("1")
+    ancho_b = (im.width + 7)//8
+    bits = np.asarray(im, dtype=bool)
+    datos_ = np.packbits(~bits, axis=1)               # 1 = punto negro
+    out = bytearray(b"\x1b@")
+    for y0 in range(0, im.height, 255):
+        banda = datos_[y0:y0 + 255]
+        h = banda.shape[0]
+        out += b"\x1dv0\x00" + bytes([ancho_b % 256, ancho_b // 256, h % 256, h // 256]) + banda.tobytes()
+    out += b"\x1bd\x04"
+    if cortar:
+        out += b"\x1dV\x01"
+    return bytes(out)
+
+
+def leer_escpos(datos_):
+    """Inversa de escpos (para probar): devuelve la imagen de 1 bit."""
+    filas, i = [], 0
+    while True:
+        i = datos_.find(b"\x1dv0", i)
+        if i < 0:
+            break
+        xl, xh, yl, yh = datos_[i+4:i+8]
+        ancho_b, h = xl + 256*xh, yl + 256*yh
+        bloque = np.frombuffer(datos_[i+8:i+8+ancho_b*h], dtype=np.uint8).reshape(h, ancho_b)
+        filas.append(np.unpackbits(bloque, axis=1))
+        i += 8 + ancho_b*h
+    negro = np.vstack(filas).astype(bool)
+    return Image.fromarray(~negro)

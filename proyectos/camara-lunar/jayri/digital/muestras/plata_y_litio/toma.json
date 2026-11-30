@@ -98,6 +98,7 @@
   "temperatura": 14.0,
   "presion": 653
  },
+ "exposicion_s": null,
  "cuando_utc": "2026-12-08T14:00:00+00:00",
  "hora_local": "2026-12-08T10:00:00-04:00",
  "geometria": "doce",

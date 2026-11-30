@@ -32,6 +32,8 @@ La idea inicial era un solo cuerpo con dos respaldos. No funciona, porque sin le
 
 Una cámara y un algoritmo aplanan en una sola superficie lo que registró la luz y lo que impuso el cálculo. Aquí las dos capas se fabrican por separado, en la misma geometría y con marcas de registro, y nunca se mezclan solas.
 
+Después Joaco propuso el paso siguiente: **una sola cámara** ([P5](../jayri/unica/README.md)). La plata y el litio quedan en el mismo cuerpo y hacen sus capas en la misma toma: el estenopo expone el papel y la imprenta de abajo saca la tira violeta. El litio está en la base, a la vista de la cuenta geológica.
+
 Cada prototipo lleva además una **cuenta geológica**: qué material tiene cada pieza, de qué mineral viene y si su origen se conoce. Están el PETG (petróleo), el aluminio del estenopo (bauxita), la plata del papel, el silicio del sensor, el cobre de los cables y el litio de la batería. Mejorar la función también importa minerales. La primera idea para el respaldo del P2 eran imanes de neodimio, una tierra rara refinada casi toda en China. Se descartaron por geometría, pero de haberse usado, la cuenta tendría que haberlo dicho.
 
 ### 2. El soporte muere a la vista

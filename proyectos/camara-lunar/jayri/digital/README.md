@@ -1,5 +1,7 @@
 # Jayri de litio · la cámara de dos capas
 
+> **Desde el 30-11-2026 la parte de litio vive dentro de la cámara única [P5](../unica/README.md).** Este software calcula e imprime su tira. Los borradores LA–LD de más abajo quedan como antecedente.
+
 La versión de litio **no es una cámara digital**. Es la propuesta de Joaco, la *cámara de esgrafiado*, una respuesta directa a Paragraphica y al método de los pasteles al óleo de *Cosecha de piedras*. Una cámara o una IA aplanan en una sola superficie lo que registró la luz y lo que impuso el cálculo. Jayri los separa en dos capas que nunca se mezclan solas:
 
 - **Abajo, lo hallado.** Una huella pobre del lugar, casi ciega. Puede ser el negativo de plata del [P3](../prototipo/README.md), un ojo de **doce píxeles** (un estenopo y 4 × 3 fotodiodos, como los ~12 px del pie de la lámina de *Contenida*) o un ojo **térmico** de 32 × 24 (MLX90640), que ve calor y materia, no caras.

@@ -80,6 +80,18 @@ T = capas.simular_termica(placa_t, t_t, terreno)
 assert T.shape == (24, 32) and T[0].mean() < T[-1].mean() - 15
 print(f"Térmica: cielo {T[0].mean():.0f} °C, terreno {T[-1].mean():.0f} °C (simulado).")
 
+# 8. La tira de la cámara única: 576 puntos de ancho, ESC/POS sin pérdidas, agujeros de registro a ±33 mm.
+placa_p = capas.Placa("plata", 116.0, 0.0, 10.0)
+t_p = acta.tomar_datos(lat, lon, dt.datetime(2027, 6, 18, 22, 30, tzinfo=UTC), 116.0, 0.0, 60.0, terreno)
+im = capas.tira(placa_p, capas.trazos(placa_p, t_p, terreno), t_p)
+assert im.width == capas.TIRA["puntos"]
+vuelta = capas.leer_escpos(capas.escpos(im))
+assert (np.asarray(vuelta)[:, :im.width] == np.asarray(im)).all()
+fila = np.asarray(im)[round((8 + 40)*capas.TIRA["por_mm"])]
+negros = np.where(~fila)[0]/capas.TIRA["por_mm"] - 36
+assert any(abs(abs(x) - 33 - 1.5) < .4 for x in negros), "falta el agujero de registro"
+print(f"Tira: {im.width} × {im.height} puntos ({im.height/8:.0f} mm), ESC/POS idéntico y registro a ±33 mm.")
+
 import shutil  # noqa: E402
 shutil.rmtree(jayri_litio.AQUI / "_prueba")
 print("Jayri de litio: todo en orden.")

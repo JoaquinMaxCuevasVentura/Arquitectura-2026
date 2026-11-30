@@ -98,6 +98,7 @@
   "temperatura": 6.5,
   "presion": 652
  },
+ "exposicion_s": null,
  "cuando_utc": "2027-06-18T22:30:00+00:00",
  "hora_local": "2027-06-18T18:30:00-04:00",
  "geometria": "doce",

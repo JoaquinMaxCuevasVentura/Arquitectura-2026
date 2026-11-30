@@ -24,6 +24,7 @@ MATERIALES = {  # color lineal, metal, rugosidad
     'cera': ((.66, .61, .52), 0.0, .75),
     'violeta': ((.12, .03, .22), 0.0, .5),
     'rojo': ((.55, .02, .02), 0.0, .35),
+    'laton': ((.55, .36, .10), 1.0, .3),
 }
 
 

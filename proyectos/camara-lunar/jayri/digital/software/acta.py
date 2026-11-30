@@ -134,6 +134,9 @@ def texto(t):
     for c in t["cumbres"]:
         if c["dentro"] and not c["visible"]:
             lineas.append(f"Detrás del cerro, sin verse, está el {c['nombre']}, a {num(c['km'])} km.")
+    if t.get("exposicion_s"):
+        m, sg = divmod(round(t["exposicion_s"]), 60)
+        lineas.append(f"Exposición de plata: {m} min {sg} s con la tapa quitada desde las {h:%H:%M}.")
     lu = t["luna"]
     lineas.append(f"Luna: {lu['fase']}, {num(lu['iluminacion_pct'])} % iluminada, {num(lu['edad_dias'], 1)} días.")
     lineas.append(_astro("luna", lu, True))

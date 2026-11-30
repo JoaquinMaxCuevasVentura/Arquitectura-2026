@@ -15,7 +15,7 @@ Jayri debe poder cargarse a oscuras y usarse sobre trípode para obtener dos neg
 
 No agregar elementos visibles que no respondan a una referencia o a una función. Las fotos no están en el repositorio porque es público.
 
-La revisión vigente es P3 (`REVISION` en `parametros.py`), elegida por Joaco el 30-11-2026, en PETG opaco con insertos metálicos. El P4, con la plancha sobre un poste, quedó en `jayri/prototipo/archivo_P4/`.
+La dirección vigente es **una sola cámara de plata y litio**, la P5 de `jayri/unica/`: un estudio de volumen con componentes y su verificación (`verificar_unica.py`). La P5 envuelve el núcleo óptico del P3, que sigue siendo la revisión de taller (`REVISION` en `parametros.py`), elegida por Joaco el 30-11-2026, en PETG opaco con insertos metálicos. El P4, con la plancha sobre un poste, quedó en `jayri/prototipo/archivo_P4/`.
 
 - **A · núcleo:** cámara oscura con marco y muescas de borde, nivel y líneas de mira.
 - **B · frente:** redondeado, con cuatro Allen M3 × 8 a ras.
@@ -40,4 +40,4 @@ La altura se elige con el pasador. La excéntrica con pomo pertenece a la versi�
 - Las tolerancias tienen que ser imprimibles: en FDM, no menos de 0,2–0,3 mm de juego entre piezas que se mueven. P1 tenía 0,05 mm entre D y la corona.
 - Ninguna reconstrucción sin lente se publica sin su PSF, el número de su placa y la fecha de la luna que la calibró.
 - En Jayri de litio, las dos capas de la placa (lo hallado y la propuesta de la máquina) se generan por separado, en la misma geometría y con marcas de registro, y **nunca se mezclan en el software**. Lo que la máquina supone va en línea punteada violeta. Lo que no se pudo calcular no se dibuja.
-- Respetar la estructura: `concepto/`, `nombre/`, `investigacion/`, `ensayos/NN_nombre/` (cada uno con su README y sus scripts) y `jayri/` para la cámara: `jayri/prototipo/` (plata, P3), `jayri/digital/` (litio: la cámara de dos capas, con `software/`, `muestras/` y `borradores/`; L1 archivado en `L1_sin_lente/`) y `jayri/alternativas/` (borradores de forma).
+- Respetar la estructura: `concepto/`, `nombre/`, `investigacion/`, `ensayos/NN_nombre/` (cada uno con su README y sus scripts) y `jayri/` para la cámara: `jayri/unica/` (P5, la cámara única), `jayri/prototipo/` (núcleo de plata, P3), `jayri/digital/` (litio: la cámara de dos capas, con `software/`, `muestras/` y `borradores/`; L1 archivado en `L1_sin_lente/`) y `jayri/alternativas/` (borradores de forma).

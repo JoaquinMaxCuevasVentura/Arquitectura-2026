@@ -47,6 +47,7 @@ ESCENAS = {
                     dict(temperatura=4.0, presion=651)),
 }
 LUGAR = (-16.4957, -68.1336)     # La Paz, centro (aproximado)
+EXPOSICIONES = {"illimani_plata": 250}   # segundos de tapa quitada (en la P5 los mide un sensor Hall)
 
 
 # --- El ojo de doce píxeles y los sensores (en la Pi) ---------------------------------------------
@@ -107,7 +108,7 @@ class Sensores:
 
 # --- Una toma ---------------------------------------------------------------------------------------
 def tomar(nombre, geometria, shift, cuando, acimut, inclinacion, alcance, aire, terreno, lugar=LUGAR,
-          lecturas=None, salida=MUESTRAS):
+          lecturas=None, salida=MUESTRAS, exposicion_s=None):
     if acimut is None:            # "bajo tierra": mirar hacia el sol, que a esa hora está bajo los pies
         c = datos.cielo(*lugar, float(terreno.elevacion(*lugar)), cuando)
         acimut, inclinacion = c["sol"]["acimut"], c["sol"]["altura"]
@@ -119,6 +120,7 @@ def tomar(nombre, geometria, shift, cuando, acimut, inclinacion, alcance, aire, 
     t = acta.tomar_datos(*lugar, cuando, acimut, inc_placa, alcance, terreno, aire, numero=nombre,
                          campo=campo, centro_alt=inc_placa + (arriba + abajo_)/2)
     placa = capas.Placa(geometria, t["acimut"], inc_placa, shift)
+    t["exposicion_s"] = exposicion_s if exposicion_s is not None else EXPOSICIONES.get(nombre)
     elementos = capas.trazos(placa, t, terreno)
     carpeta = salida / nombre
     carpeta.mkdir(parents=True, exist_ok=True)
@@ -127,6 +129,13 @@ def tomar(nombre, geometria, shift, cuando, acimut, inclinacion, alcance, aire, 
     (carpeta / "encima.svg").write_text(capas.svg(placa, elementos, t))
     capas.svg_plotter(placa, elementos, t, carpeta / "encima_plotter.svg")
     capas.pdf_estencil(placa, elementos, t, carpeta / "encima_estencil.pdf")
+    if geometria == "plata":                 # cámara única (P5): la tira de 80 mm que sale por la ranura
+        ojo = capas.Placa("termica_vertical", t["acimut"], inc_placa)
+        T = capas.simular_termica(ojo, t, terreno)
+        litio = "Litio: sin medir (simulación). En la P5 lo mide el INA219 de la base."
+        im_tira = capas.tira(placa, elementos, t, hallado=T > np.median(T), litio=litio)
+        im_tira.save(carpeta / "tira.png", optimize=True)
+        (carpeta / "tira.bin").write_bytes(capas.escpos(im_tira))
     encima = capas.png_encima(placa, elementos, t)
     valores, crudos = None, None
     if geometria == "doce":
