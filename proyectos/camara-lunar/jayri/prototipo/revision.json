@@ -1,0 +1,31 @@
+{
+  "revision": "P1",
+  "unidades": "mm",
+  "elevacion_y": 10.0,
+  "obturador_grados": 90.0,
+  "solidos_step": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "G-estenopo",
+    "H-papel"
+  ],
+  "step_sha256": "6c122c074c3643a19e9b4c4618d371ee00da79af1e5dfd5078e66dea33e877bf",
+  "fuentes": {
+    "parametros.py": "6f1be18de19beeb206708fbc3fb360f932210e481ec60b7d24ac10038583758d",
+    "cad.py": "c2a3e237e72b9e186bdc3e1aa7afda572907742f73c56680a6bce117bc3e96cd",
+    "planos.py": "b862b1a287f83abe4cc6494ae5a08c976e6ce4ce51a8fcac054f4768a2bf7218",
+    "verificar.py": "47e37c87857954c8f2810face0f89cd908f30442d8c87ab12f2cb8efc62dde62",
+    "render.py": "0cffbff360397bbaac6234cc2db07dbad038d7a7e7dcc03bb7a369e1565648fb",
+    "reconstruir.py": "83ce33517c91df6c3a8c0658eb9cb8dfafca4a7ef25d732cdc2e9e387e2e0ee5"
+  },
+  "salidas": {
+    "fabricacion.zip": "0d659cb9b2a8b0294693d8d22593804419bb95d40d8815d8574bb575e511295a",
+    "planos-P1.pdf": "c7e7e66611f9d5f59367c96297bba20a0013aafda95613d1701841c825b2c324",
+    "volumen.jpg": "cc875d13fbe5d8ceab63d8bfdcf9d568ee470cb4dc6a729f0f442cb6f1a1fd70",
+    "P1.jpg": "4b5b1d818e2bc3c80e8033f89e8cb5e6f332c00db333d6a6a43f2aa6271910c6",
+    "P1.blend": "e80383f1935d86bce4c2deb1c29259adcbf84ec18c5246cefabf6fefa7ee8e7e"
+  }
+}
