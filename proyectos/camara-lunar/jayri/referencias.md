@@ -23,7 +23,7 @@ La hoja D de P1 y P2 tenía tres problemas:
 
 La tapa concéntrica resuelve las tres cosas. Es el gesto de la tapa de montura de la segunda referencia. Deja la bocina entera a la vista cuando se expone. Y abraza la bocina con un faldón de 5,5 mm forrado de terciopelo, la misma trampa de luz que usan los chasis de película. El juego, de 0,25 mm, es imprimible.
 
-La pérdida es el gesto de girar una palanca. Joaco pidió conservarlo, así que en **P4** la plancha vuelve con dos cambios. Ahora gira sobre un poste fijo en el frente y no sobre la corredera, y cuando está abierta se estaciona fuera de la bocina, sobre un lugar grabado en el frente. Mantiene el sello de terciopelo de la tapa. Ver [`prototipo/comparacion_P3_P4.jpg`](prototipo/comparacion_P3_P4.jpg).
+La pérdida es el gesto de girar una palanca. Joaco pidió conservarlo, así que en **P4** la plancha vuelve con dos cambios. Ahora gira sobre un poste fijo en el frente y no sobre la corredera, y cuando está abierta se estaciona fuera de la bocina, sobre un lugar grabado en el frente. Mantiene el sello de terciopelo de la tapa. Ver [`comparacion_P3_P4.jpg`](prototipo/archivo_P4/comparacion_P3_P4.jpg). Al final Joaco eligió el **P3 con tapa concéntrica**, que es la revisión vigente; el P4 quedó archivado.
 
 ## Color, material y acabado
 

@@ -1,5 +1,8 @@
 # Jayri P3 · prototipo de taller
 
+> **Revisión vigente: P3**, elegida por Joaco el 30-11-2026. El P4, con la plancha sobre un poste, quedó en [`archivo_P4/`](archivo_P4/). Idea pendiente, tomada de la Millennium Camera ([análogos](../../investigacion/analogos.md)): perforar el estenopo en una lámina de plata de 0,1 mm, rebajada en el centro, en vez de aluminio. Así la luz entra por plata para ennegrecer plata. Un joyero de La Paz puede laminarla, y el ennegrecimiento de la plata ayuda contra los reflejos en el borde del agujero.
+
+
 Jayri es una cámara de papel con *shift*: el estenopo sube 10 mm para encuadrar una fachada sin inclinar la cámara. La revisión P3 conserva la óptica y las mejoras de uso del P2, y retoma la forma desde las cuatro referencias. La lectura de cada referencia está en [`../referencias.md`](../referencias.md) y el historial de P1 a P3 en [`../../revision_codex.md`](../../revision_codex.md).
 
 ![Jayri P3 con la bocina elevada y la tapa del cráter quitada sobre la mesa](P3.jpg)

@@ -1,0 +1,30 @@
+# Proyectos análogos: cámaras que no ven
+
+Fecha: 30-11-2026. Son los proyectos que propuso Joaco para pensar la versión de litio sin rehacer una cámara digital. Cada uno se revisó con fuentes públicas. Lo que no se pudo confirmar se marca "sin verificar".
+
+## Lo que se verificó
+
+| Proyecto | Qué es | Qué toma Jayri |
+|---|---|---|
+| **Paragraphica** (Bjørn Karmann, 2023) | Una "cámara" sin lente ni sensor. Con la ubicación y datos abiertos escribe un párrafo sobre el lugar y el momento, y con él genera una imagen por la API de Stable Diffusion. Se armó con una Raspberry Pi 4, pantalla táctil, carcasa impresa y tres diales. La forma viene del topo de nariz estrellada, que caza bajo tierra sin vista. Karmann la presenta como un proyecto de arte, no como un producto ([proyecto](https://bjoernkarmann.dk/project/paragraphica), [designboom](https://www.designboom.com/technology/paragraphica-lensless-camera-ai-06-08-2023/), [PetaPixel](https://petapixel.com/2023/06/05/this-camera-lacks-a-sensor-or-lens-and-uses-ai-to-capture-images)) | Saber del lugar **sin luz**. Pero Jayri no aplana la suposición en una imagen: la deja como línea punteada sobre una huella real. El topo que ve bajo tierra vuelve como la placa "bajo tierra", que dibuja el sol bajo tus pies |
+| **Poetry Camera** (Kelin Carolyn Zhang y Ryan Mather) | Mira la escena e imprime un poema en papel térmico. Usa una Pi Zero 2 W, una Camera Module 3 y una impresora térmica por UART. El código está en GitHub (`carolynz/poetry-camera-rpi`) ([Raspberry Pi](https://www.raspberrypi.com/news/this-camera-writes-poems/), [guía](https://github.com/bokito-studio/poetry-camera-rpi)) | El **acta**: un texto que sale con la toma. El modelo de lenguaje y la licencia del código hay que revisarlos en el repositorio: las notas de prensa no coinciden |
+| **Descriptive Camera** (Matt Richardson, ITP, 2012) | Saca una foto y la manda a Amazon Mechanical Turk, donde una persona escribe lo que ve por USD 1,25. Imprime el texto en papel térmico en 3 a 6 minutos. Un LED amarillo indica que "se está revelando" ([ITP](https://itp.nyu.edu/shows/spring2012/?p=114), [Engadget](https://www.engadget.com/2012-04-25-diy-descriptive-camera-captures-images-prints-out-prose.html)) | El **trabajo escondido** detrás de la imagen automática, el mismo tema de la *China Girl*. En Jayri ese trabajo queda a la vista: la mano raspa, y la placa dice cuánto dejó y cuánto quitó |
+| **Camera Restricta** (Philipp Schmitt, 2015) | Diseño especulativo. Cuenta las fotos geolocalizadas en Flickr y Panoramio a unos 35 m a la redonda y hace un clic por cada una, como un contador Geiger. Si el lugar está muy fotografiado, retira el obturador y tapa el visor ([PetaPixel](https://petapixel.com/2015/09/09/this-concept-camera-wont-let-you-shoot-unoriginal-photographs/), [Design Milk](https://design-milk.com/camera-restricta-guarantees-original-instagrams/)) | La **negativa** como gesto de diseño. Queda como idea para una regla de Jayri: que la cámara se niegue cuando la luna está a la vista. En La Paz, una cámara llamada luna que no fotografía el Valle de la Luna |
+| **Millennium Camera** (Jonathon Keats) | Estenopeicas para exposiciones de mil años. La de Tempe (ASU, desde 2015) se abre en 3015. La de Tucson, en Tumamoc Hill, tiene un estenopo en una lámina de oro de 24 quilates, un cilindro de cobre y laca de rubia (*rose madder*) que se decolora con la luz. Keats mismo dice que puede no funcionar ([ASU](https://csi.asu.edu/press/news/millennium-camera-project-announcement), [Universidad de Arizona](https://news.arizona.edu/news/looking-through-lens-time-millennium-camera), [Smithsonian](https://www.smithsonianmag.com/smart-news/camera-taking-1000-year-long-exposure-photo-tucson-desert-landscape-180983706/)) | Para la versión de plata: **perforar el estenopo en una lámina de plata**, de modo que la luz pase por plata para ennegrecer plata. Para las latas: un pigmento local que se decolore, como la grana cochinilla, en lugar del papel |
+| **OnnxStream** (Vito Plantamura) | Corre Stable Diffusion en una Raspberry Pi Zero 2 con menos de 300 MB de RAM. SDXL Turbo, a un paso, tarda unos **29 minutos** según el propio autor, y los pesos ocupan unos 8 GB ([repositorio](https://github.com/vitoplantamura/OnnxStream)) | Si alguna vez la propuesta de la máquina fuera una imagen soñada, se haría en la propia cámara y no en la nube. Así se puede medir el litio que gasta cada imagen. Antes hay que revisar la licencia de los pesos del modelo |
+
+## Mencionados, sin verificar todavía
+
+- **Cámaras de eventos** (neuromórficas): cada píxel registra solo los cambios de brillo. Es tecnología conocida, pero aquí no se revisaron fuentes. Se relacionan con el parpadeo de Jacobs ([ensayo 5](../ensayos/05_parpadeo/README.md)).
+- **Imagen sin lente** en laboratorios y la cámara sin lente que habría mostrado Fujifilm en 2025: lo de laboratorio está en el [ensayo 2](../ensayos/02_sin_lente_en_computadora/README.md); lo de Fujifilm no se verificó.
+- **Panono, Lytro, Light L16 y Caira:** no se revisaron. Sirven como referencia de fotografía computacional, no para la tesis de Jayri.
+
+## Coordenadas que usa el software
+
+| Lugar | Coordenadas | Fuente |
+|---|---|---|
+| Cerro Rico de Potosí | 19°37′8″ S, 65°44′59″ W (4.782 m) | [Wikipedia](https://en.wikipedia.org/wiki/Cerro_Rico) |
+| Salar de Uyuni, centro | 20,1338° S, 67,4891° W | [Wikipedia](https://en.wikipedia.org/wiki/Salar_de_Uyuni). La planta de carbonato de litio está en Llipi (Colcha K), en el borde sur; sus coordenadas no se encontraron |
+| Illimani | 16°38′ S, 67°47′ W | Wikipedia y [mountain-forecast](https://mountain-forecast.com/peaks/Illimani). El software lo ajusta a la cota más alta del terreno en 3 km |
+| Huayna Potosí, Chacaltaya, Mururata | Aproximadas | [mountain-forecast](https://www.mountain-forecast.com/peaks/Huayna-Potosi) y una tabla del USGS. También se ajustan al terreno |
+| Terreno | Terrain Tiles (Tilezen, AWS Open Data); en Bolivia, SRTM de la NASA | Dominio público. Hay 12 teselas de nivel 10 alrededor de La Paz, con píxeles de unos 150 m |

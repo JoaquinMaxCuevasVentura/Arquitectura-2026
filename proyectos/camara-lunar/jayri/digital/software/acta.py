@@ -35,10 +35,10 @@ def diferencia_acimut(a, b):
     return (a - b + 180) % 360 - 180
 
 
-def en_el_cuadro(acimut, altura, mira_az, mira_alt):
+def en_el_cuadro(acimut, altura, mira_az, mira_alt, campo=CAMPO):
     dx = diferencia_acimut(acimut, mira_az)*math.cos(math.radians(altura))
     dy = altura - mira_alt
-    return abs(dx) <= CAMPO[0]/2 and abs(dy) <= CAMPO[1]/2, dx, dy
+    return abs(dx) <= campo[0]/2 and abs(dy) <= campo[1]/2, dx, dy
 
 
 def ciudad_cercana(lat, lon):
@@ -47,8 +47,12 @@ def ciudad_cercana(lat, lon):
     return nombre if km < 40 else None
 
 
-def tomar_datos(lat, lon, cuando_utc, acimut, inclinacion, alcance_km, terreno, ambiente=None, numero=None):
-    """Todo lo que la cámara sabe en el momento del disparo, sin luz."""
+def tomar_datos(lat, lon, cuando_utc, acimut, inclinacion, alcance_km, terreno, ambiente=None, numero=None,
+                campo=CAMPO, centro_alt=None):
+    """Todo lo que la cámara sabe en el momento del disparo, sin luz.
+
+    `campo` y `centro_alt` describen el cuadro real (con shift, el centro del cuadro no es la inclinación)."""
+    centro = inclinacion if centro_alt is None else centro_alt
     elev = float(terreno.elevacion(lat, lon))
     ojo = elev + 1.5
     cielo = d.cielo(lat, lon, elev, cuando_utc)
@@ -61,20 +65,20 @@ def tomar_datos(lat, lon, cuando_utc, acimut, inclinacion, alcance_km, terreno, 
             continue
         ang = math.degrees(math.atan2(cel - ojo - km**2/(2*d.RADIO_TIERRA)*(1-d.REFRACCION)*1000, km*1000))
         tapa, _ = terreno.horizonte(lat, lon, ojo, [az], km - .5)
-        dentro, dx, _ = en_el_cuadro(az, ang, acimut, inclinacion)
+        dentro, dx, _ = en_el_cuadro(az, ang, acimut, centro, campo)
         cumbres.append(dict(nombre=nombre, km=km, acimut=az, angulo=ang, cota=cel,
                             visible=bool(ang >= tapa[0]), dentro=dentro, dx=dx))
     astros = {}
     for nombre in ("sol", "luna"):
         a = cielo[nombre]
         horiz, _ = terreno.horizonte(lat, lon, ojo, [a["acimut"]], 60.0)
-        dentro, dx, dy = en_el_cuadro(a["acimut"], a["altura"], acimut, inclinacion)
+        dentro, dx, dy = en_el_cuadro(a["acimut"], a["altura"], acimut, centro, campo)
         estado = "bajo tus pies" if a["altura"] < 0 else ("detrás del cerro" if a["altura"] < horiz[0] else "a la vista")
         astros[nombre] = dict(a, dentro=dentro, dx=dx, dy=dy, horizonte_local=float(horiz[0]), estado=estado)
     origenes = {}
     for material, (nombre, (la, lo)) in d.ORIGENES.items():
         km, az = d.distancia_y_acimut(lat, lon, la, lo)
-        dentro, dx, _ = en_el_cuadro(az, 0, acimut, inclinacion)
+        dentro, dx, _ = en_el_cuadro(az, 0, acimut, centro, campo)
         origenes[material] = dict(nombre=nombre, km=km, acimut=az, dentro=dentro, dx=dx)
     return dict(numero=numero, lat=lat, lon=lon, elevacion=elev, cuando_utc=cuando_utc,
                 hora_local=cuando_utc.astimezone(d.HORA_BOLIVIA), ciudad=ciudad_cercana(lat, lon),

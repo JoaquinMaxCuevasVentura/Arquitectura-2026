@@ -15,12 +15,12 @@ Jayri debe poder cargarse a oscuras y usarse sobre trípode para obtener dos neg
 
 No agregar elementos visibles que no respondan a una referencia o a una función. Las fotos no están en el repositorio porque es público.
 
-La revisión vigente es P4 (`REVISION` en `parametros.py`), en PETG opaco con insertos metálicos:
+La revisión vigente es P3 (`REVISION` en `parametros.py`), elegida por Joaco el 30-11-2026, en PETG opaco con insertos metálicos. El P4, con la plancha sobre un poste, quedó en `jayri/prototipo/archivo_P4/`.
 
 - **A · núcleo:** cámara oscura con marco y muescas de borde, nivel y líneas de mira.
-- **B · frente:** redondeado, con cuatro Allen M3 × 8 a ras, el poste de la plancha y el dibujo grabado de su lugar.
+- **B · frente:** redondeado, con cuatro Allen M3 × 8 a ras.
 - **C · corredera:** lleva la bocina y el estenopo.
-- **D · plancha:** óvalo que gira 90° sobre el poste de B. Cerrada, tapa la bocina en las dos alturas; abierta, se estaciona fuera del haz sobre su lugar grabado. Lleva terciopelo en el dorso.
+- **D · tapa concéntrica** de la bocina: moleteada, con faldón forrado de terciopelo y atada con un cordón.
 - **E · respaldo:** estriado, con lengüeta abajo y pomos hexagonales Q arriba.
 - **K · soporte doblado:** base y brazo a 3 mm del núcleo; lleva la tuerca del trípode.
 - **P · pomo del pasador.**
@@ -39,4 +39,5 @@ La altura se elige con el pasador. La excéntrica con pomo pertenece a la versi�
 - Para la versión metálica, medir radio y recuperación de plegado en una probeta del taller. Acordar amarres, herramienta y acabado de las caras de referencia. Mantener accesibles las fijaciones y negro mate el camino óptico. Una rosca M6 tiene distinta geometría de la fijación imperial 1/4-20 UNC.
 - Las tolerancias tienen que ser imprimibles: en FDM, no menos de 0,2–0,3 mm de juego entre piezas que se mueven. P1 tenía 0,05 mm entre D y la corona.
 - Ninguna reconstrucción sin lente se publica sin su PSF, el número de su placa y la fecha de la luna que la calibró.
-- Respetar la estructura: `concepto/`, `nombre/`, `investigacion/`, `ensayos/NN_nombre/` (cada uno con su README y sus scripts) y `jayri/` para la cámara: `jayri/prototipo/` (plata, P4), `jayri/digital/` (litio, L1, con su propio generador `cad_digital.py` y su verificación) y `jayri/alternativas/` (borradores de forma).
+- En Jayri de litio, las dos capas de la placa (lo hallado y la propuesta de la máquina) se generan por separado, en la misma geometría y con marcas de registro, y **nunca se mezclan en el software**. Lo que la máquina supone va en línea punteada violeta. Lo que no se pudo calcular no se dibuja.
+- Respetar la estructura: `concepto/`, `nombre/`, `investigacion/`, `ensayos/NN_nombre/` (cada uno con su README y sus scripts) y `jayri/` para la cámara: `jayri/prototipo/` (plata, P3), `jayri/digital/` (litio: la cámara de dos capas, con `software/`, `muestras/` y `borradores/`; L1 archivado en `L1_sin_lente/`) y `jayri/alternativas/` (borradores de forma).

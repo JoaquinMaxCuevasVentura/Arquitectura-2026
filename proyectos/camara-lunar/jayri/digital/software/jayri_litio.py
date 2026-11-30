@@ -18,6 +18,7 @@ import base64
 import datetime as dt
 import io
 import json
+import math
 import time
 from pathlib import Path
 
@@ -97,8 +98,14 @@ def tomar(nombre, geometria, shift, cuando, acimut, inclinacion, alcance, aire, 
     if acimut is None:            # "bajo tierra": mirar hacia el sol, que a esa hora está bajo los pies
         c = datos.cielo(*lugar, float(terreno.elevacion(*lugar)), cuando)
         acimut, inclinacion = c["sol"]["acimut"], c["sol"]["altura"]
-    t = acta.tomar_datos(*lugar, cuando, acimut, inclinacion, alcance, terreno, aire, numero=nombre)
-    placa = capas.Placa(geometria, t["acimut"], t["inclinacion"] if geometria == "doce" else 0.0, shift)
+    g = dict(capas.GEOMETRIAS[geometria], shift=shift)
+    inc_placa = inclinacion if geometria == "doce" else 0.0       # la de plata va a nivel: sube con el shift
+    arriba = math.degrees(math.atan((g["alto"]/2 + g["shift"])/g["f"]))
+    abajo_ = math.degrees(math.atan((-g["alto"]/2 + g["shift"])/g["f"]))
+    campo = (2*math.degrees(math.atan(g["ancho"]/2/g["f"])), arriba - abajo_)
+    t = acta.tomar_datos(*lugar, cuando, acimut, inc_placa, alcance, terreno, aire, numero=nombre,
+                         campo=campo, centro_alt=inc_placa + (arriba + abajo_)/2)
+    placa = capas.Placa(geometria, t["acimut"], inc_placa, shift)
     elementos = capas.trazos(placa, t, terreno)
     carpeta = salida / nombre
     carpeta.mkdir(parents=True, exist_ok=True)

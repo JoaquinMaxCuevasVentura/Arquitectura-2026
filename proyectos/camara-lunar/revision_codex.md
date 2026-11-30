@@ -76,7 +76,9 @@ Con las cuatro referencias a la vista ([lectura](jayri/referencias.md)) se vio q
 | **Allen M3 × 8 a ras** en cajeras de Ø5,9 × 3. Los insertos delanteros pasan a ±47 para dejar pared | 2 | Sin interferencias en los 6 estados |
 | **Estrías en el respaldo E, pomo moleteado P y pomos hexagonales Q** | 2 y 4 | Las estrías sirven para encontrar el respaldo a tientas |
 
-## P4: vuelve la plancha, con un lugar propio
+## P4: vuelve la plancha, con un lugar propio (descartado)
+
+> Joaco eligió el P3 con tapa concéntrica el 30-11-2026. El P4 quedó en [`jayri/prototipo/archivo_P4/`](jayri/prototipo/archivo_P4/) y su código, en el commit `9e4867f`.
 
 Joaco pidió conservar la plancha. En P4 vuelve, pero ya no tapa la bocina cuando está abierta:
 
@@ -84,11 +86,11 @@ Joaco pidió conservar la plancha. En P4 vuelve, pero ya no tapa la bocina cuand
 - Cerrada, tapa la boca en las dos alturas del *shift*, con 0,8 mm de juego lleno de terciopelo.
 - Abierta, se estaciona abajo a la derecha, 2,3 mm fuera del haz más cercano. En el frente quedan grabados su contorno y el arco de su recorrido, una idea tomada de la alternativa E.
 
-Reemplaza a la tapa concéntrica del P3. La verificación da 9 estados sin interferencias, 24 rayos que pasan con la plancha abierta y 24 que bloquea cerrada. Ver [`jayri/prototipo/comparacion_P3_P4.jpg`](jayri/prototipo/comparacion_P3_P4.jpg).
+Reemplaza a la tapa concéntrica del P3. La verificación da 9 estados sin interferencias, 24 rayos que pasan con la plancha abierta y 24 que bloquea cerrada. Ver [`comparacion_P3_P4.jpg`](jayri/prototipo/archivo_P4/comparacion_P3_P4.jpg).
 
 ## Lo que queda pendiente
 
-- **La versión de litio pasó a ser un cuerpo aparte**, [L1](jayri/digital/README.md): sin lente, la máscara tiene que estar a 1–2 mm del sensor, y eso no cabe en un respaldo. Falta medir la HQ real.
+- **La versión de litio es la cámara de dos capas** ([Jayri de litio](jayri/digital/README.md)): calcula lo que supone y lo propone en violeta sobre una huella pobre. El cuerpo sin lente L1 quedó archivado porque recreaba una cámara digital.
 - **Chasis con cortina** para llevar varias hojas sin volver al cuarto oscuro.
-- **Imprimir una probeta** de la guía, la lengüeta y la tapa con su terciopelo, y medir el juego real antes de imprimir el cuerpo entero.
+- **Imprimir una probeta** del P3: la guía, la lengüeta y la tapa con su terciopelo, y medir el juego real antes de imprimir el cuerpo entero.
 - **Pomo con excéntrica** en lugar del pasador, más fiel a la referencia 2.

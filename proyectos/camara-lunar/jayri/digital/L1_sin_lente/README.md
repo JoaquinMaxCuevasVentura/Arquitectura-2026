@@ -1,4 +1,6 @@
-# Jayri de litio · L1
+# Jayri de litio · L1 (archivado)
+
+> **Archivado el 30-11-2026.** L1 recreaba una cámara digital, y la versión de litio pasó a ser la [cámara de dos capas](../README.md). Se conserva como ruta de hardware para el [ensayo 2](../../../ensayos/02_sin_lente_en_computadora/README.md): sensor sin lente, máscara a 1–2 mm y calibración con la luna. Las rutas de abajo son relativas a esta carpeta.
 
 Es la versión digital de Jayri. **No usa estenopo ni lente**: delante de un sensor Raspberry Pi HQ va una placa de máscara (aluminio perforado a mano, cinta adhesiva o una placa zonal impresa) a 1–2 mm del vidrio. La foto cruda parece ruido, y la imagen sale después, en la computadora, con la PSF de esa misma placa (ver el [ensayo 2](../../../ensayos/02_sin_lente_en_computadora/README.md)).
 

@@ -20,16 +20,17 @@ La pregunta que la cámara puede responder con objetos, y no con discurso, es co
 
 ## Nueve decisiones
 
-### 1. Plata y litio: dos cuerpos hermanos
+### 1. Plata y litio: dos capas que no se mezclan
 
 *Tesis: geología de los medios (Potosí y Uyuni).*
 
-La idea inicial era un solo cuerpo con dos respaldos. No funciona, porque sin lente la máscara tiene que estar a 1–2 mm del sensor, y detrás de la caja oscura de la versión de papel el sensor solo vería la luz del estenopo. Por eso son **dos cuerpos hermanos**:
+La idea inicial era un solo cuerpo con dos respaldos. No funciona, porque sin lente la máscara tiene que estar a 1–2 mm del sensor. Se probó entonces un cuerpo hermano con sensor ([L1, archivado](../jayri/digital/L1_sin_lente/README.md)), pero eso era rehacer una cámara digital. La forma que quedó viene de una propuesta de Joaco, la **cámara de dos capas** o de esgrafiado ([Jayri de litio](../jayri/digital/README.md)):
 
-- **Jayri de plata (P4):** papel, estenopo y plancha.
-- **Jayri de litio ([L1](../jayri/digital/README.md)):** sensor HQ, máscara en un cartucho roscado, Pi Zero y celda.
+- **Abajo, lo hallado:** una huella pobre del lugar. Puede ser el negativo de plata del P3 o el ojo de doce píxeles de la cámara de litio.
+- **Encima, la propuesta de la máquina:** lo que la máquina supone que hay ahí, calculado sin luz (terreno, cumbres, sol y luna, rumbo de la plata y del litio). Va en línea punteada violeta sobre una capa opaca.
+- **La mano raspa.** La placa sale cubierta, y quien la hizo decide qué deja de la hipótesis y qué destapa de la huella.
 
-Los dos comparten el soporte doblado, la placa clara, los pomos y el respaldo estriado.
+Una cámara y un algoritmo aplanan en una sola superficie lo que registró la luz y lo que impuso el cálculo. Aquí las dos capas se fabrican por separado, en la misma geometría y con marcas de registro, y nunca se mezclan solas.
 
 Cada prototipo lleva además una **cuenta geológica**: qué material tiene cada pieza, de qué mineral viene y si su origen se conoce. Están el PETG (petróleo), el aluminio del estenopo (bauxita), la plata del papel, el silicio del sensor, el cobre de los cables y el litio de la batería. Mejorar la función también importa minerales. La primera idea para el respaldo del P2 eran imanes de neodimio, una tierra rara refinada casi toda en China. Se descartaron por geometría, pero de haberse usado, la cuenta tendría que haberlo dicho.
 
@@ -130,7 +131,7 @@ Así, la batería de Jayri de litio no suma extracción nueva.
 | Paper Print: imprimir y recuperar | `ensayos/04_paper_print/` | Hecho y probado con escaneo simulado |
 | Visor de parpadeo y pliegue | `ensayos/05_parpadeo/` | Hecho |
 | Serie de deterioro y entierro | `ensayos/01_latas_solarigraficas/guia.md` | Protocolo agregado |
-| Cuerpo de litio, hermano del de plata | `jayri/digital/` (L1) | Modelado y verificado; falta medir la HQ real |
+| Plata y litio como dos capas de una placa | `jayri/digital/` y `ensayos/06_esgrafiado/` | Software y visor hechos, cuatro borradores de forma; falta el ojo de doce píxeles real |
 | Riel estéreo | Accesorio | Pendiente |
 | Taller "una placa por persona" | Propuesta | Pendiente |
 
