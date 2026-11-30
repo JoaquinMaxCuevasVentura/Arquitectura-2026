@@ -73,3 +73,18 @@ La referencia [14] de la investigación ("respaldos digitales de gran formato ar
 - **"Sin licencia declarada"** quiere decir que, legalmente, el autor conserva todos los derechos. Se puede estudiar el repositorio y tomar ideas de él, pero para copiar archivos dentro de este proyecto o publicar algo derivado hay que pedir permiso.
 - Las licencias **AGPL-3.0** (LenslessPiCam) y **GPL-3.0** obligan a publicar con la misma licencia cualquier código que se derive de ellas.
 - **CC BY-NC-SA** (Super-67) no permite uso comercial.
+
+## 5. Herramientas para Paper Prints y parpadeo (verificadas el 30-11-2026)
+
+Estas herramientas venían en la investigación sobre el seminario de cine experimental (ver [`../concepto/marco.md`](../concepto/marco.md)).
+
+| Repositorio citado | Qué se encontró | Estado |
+|---|---|---|
+| `jessenelson/paper-to-film` | No existe en GitHub | ✘ no existe |
+| `Film-and-Video-Lab/print-scanner` | No existe en GitHub | ✘ no existe |
+| `kitschpatrol/mov-to-print` | No existe. El usuario `kitschpatrol` existe, pero no tiene ese repositorio | ✘ no existe |
+| `cinely/kinograph` | No existe. El escáner abierto de película cuadro a cuadro es [matthewepler/kinograph](https://github.com/matthewepler/kinograph) | ✘ autor equivocado |
+| [ffd8/P5LIVE](https://github.com/ffd8/P5LIVE) | Entorno colaborativo de *live coding* con p5.js; AGPL-3.0, activo en 2026-09 | ✔ |
+| [hydra-synth/hydra](https://github.com/hydra-synth/hydra) | Síntesis de video en vivo en el navegador; AGPL-3.0, activo en 2026-04 | ✔ |
+
+Como las tres herramientas de impresión y reescaneo no existen, se escribió una propia: [`../ensayos/04_paper_print/`](../ensayos/04_paper_print/README.md). Para el parpadeo se hizo un visor sin dependencias: [`../ensayos/05_parpadeo/`](../ensayos/05_parpadeo/README.md).

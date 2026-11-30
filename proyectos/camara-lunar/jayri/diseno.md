@@ -42,4 +42,4 @@ El paso de luz se resolvió en sección. Para la esquina más exigente, el rayo 
 
 El volumen se puede fabricar en MDF y polímero negro para comprobar el gesto de los mandos y el apoyo sobre la base. La primera prueba fotográfica comprueba tres cosas. La leva debe repetir la altura sin holgura visible. El sector y el respaldo deben sellar la luz. Las esquinas deben recibir luz tanto a 0 como a +10 mm.
 
-La maqueta volumétrica muestra los componentes y su relación espacial. La leva, el sector y las juntas requieren desarrollo mecánico y pruebas físicas antes de fijar sus tolerancias. [Escena editable de Blender](jayri.blend) · [Código del modelo](modelo.py) · [Protocolo de fachada](../ensayo-01.md)
+La maqueta volumétrica muestra los componentes y su relación espacial. La leva, el sector y las juntas requieren desarrollo mecánico y pruebas físicas antes de fijar sus tolerancias. [Escena editable de Blender](jayri.blend) · [Código del modelo](modelo.py) · [Protocolo de fachada](../ensayos/03_fachada_con_shift/README.md)

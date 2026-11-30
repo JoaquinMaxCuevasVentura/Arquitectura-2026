@@ -1,10 +1,10 @@
-# Jayri · Ensayo 01 de fachada
+# Ensayo 3: fachada con *shift*
 
 **Pregunta.** ¿Cuánto encuadre se gana hacia arriba al elevar 10 mm el estenopo, y cuánta luz pierde el borde que queda más lejos de él?
 
 **Estado.** Ensayo propuesto, pendiente de fabricación y prueba de campo.
 
-El [prototipo P1 de Jayri](jayri/prototipo/README.md) integra ambas alturas en una placa deslizante con pasador. Para probar el P1 impreso, seguir su orden de montaje y usar la misma lámina en ambas posiciones. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
+El [prototipo P2 de Jayri](../../jayri/prototipo/README.md) integra ambas alturas en una placa deslizante con pasador. En P2 se suman un nivel de burbuja en la cara superior y líneas de mira grabadas, arriba y a la izquierda, para nivelar y encuadrar sin visor. Para probar el P2 impreso, seguir su orden de montaje y usar la misma lámina en ambas posiciones. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
 
 ## Geometría inicial
 
@@ -41,3 +41,18 @@ El ensayo se considera documentado con el par completo, el control de fugas y un
 | +10 mm | | | |
 | Control de fugas, 0 mm | | | |
 | Control de fugas, +10 mm | | | |
+
+## Lo que el par no es
+
+Las dos tomas, a 0 y a +10 mm, parecen un par estéreo, pero no lo son.
+
+- **Por qué no:** el estenopo sube 10 mm y el papel está a 55 mm, así que una fachada a 10 m se corre 0,055 mm en el papel. Eso es seis veces menos que el desenfoque del estenopo (0,33 mm).
+- **Qué se ve en parpadeo:** en el [visor](../05_parpadeo/visor.html), el par no da volumen. Lo que se ve es el encuadre que sube y baja: un aplanamiento como el de *Disorient Express*, no la profundidad de *Capitalism: Slavery*.
+- **Cómo conseguir volumen:** hacen falta dos tomas separadas en horizontal alrededor de 1/30 de la distancia, unos 30 cm para una fachada a 10 m (ver [`../../concepto/marco.md`](../../concepto/marco.md), decisión 5).
+
+Las muescas de borde de P2 dejan tres marcas en el margen de cada negativo. Con ellas se orienta cada hoja al escanearla, antes de comparar el par. En el positivo bien orientado:
+
+- las **dos marcas** quedan en el borde superior, a la derecha del centro;
+- la **marca suelta** queda en el borde derecho, abajo.
+
+Si la marca suelta aparece a la izquierda, la imagen está espejada.

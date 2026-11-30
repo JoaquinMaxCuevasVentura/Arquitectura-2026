@@ -16,10 +16,10 @@ revision = json.loads((raiz/'revision.json').read_text())
 for grupo in ('fuentes','salidas'):
     for nombre,resumen in revision[grupo].items():
         assert hashlib.sha256((raiz/nombre).read_bytes()).hexdigest()==resumen, nombre
-assert len(PdfReader(raiz/'planos-P1.pdf').pages)==6
+assert len(PdfReader(raiz/f'planos-{p.REVISION}.pdf').pages)==6
 with TemporaryDirectory() as carpeta, ZipFile(raiz/'fabricacion.zip') as z:
     assert z.testzip() is None
-    step = Path(z.extract('Jayri-P1.step',carpeta))
+    step = Path(z.extract(f'Jayri-{p.REVISION}.step',carpeta))
     assert hashlib.sha256(step.read_bytes()).hexdigest()==revision['step_sha256']
     assert len(cq.importers.importStep(str(step)).solids().vals())==7
     for nombre, anillos in [('frontal',p.JUNTA_FRONTAL),('trasera',p.JUNTA_TRASERA)]:

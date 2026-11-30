@@ -1,4 +1,4 @@
-"""Láminas A4 horizontales a partir de secciones del CAD de Jayri P1."""
+"""Láminas A4 horizontales a partir de secciones del CAD de Jayri (revisión en parametros.REVISION)."""
 from math import radians, cos, sin
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.units import mm
@@ -7,8 +7,9 @@ from reportlab.lib.utils import simpleSplit
 import cadquery as cq
 import cad
 
-PDF = Canvas(str(cad.ROOT / 'planos-P1.pdf'), pagesize=(297*mm,210*mm))
-PDF.setTitle('Jayri P1 | Planos del prototipo')
+R = cad.REVISION
+PDF = Canvas(str(cad.ROOT / f'planos-{R}.pdf'), pagesize=(297*mm,210*mm))
+PDF.setTitle(f'Jayri {R} | Planos del prototipo')
 TINTA = '#202c2b'
 VERDE = '#256852'
 COBRE = '#9a4b2d'
@@ -41,8 +42,8 @@ def hoja(n,titulo,sub):
     texto(39,194,titulo,5,TINTA,True); texto(39,186,sub,3.1)
     linea(12,181,285,181,'#9aada5')
     linea(12,13,285,13,'#9aada5')
-    texto(12,7,'P1   /   Desarrollo para prototipo   /   mm   /   Prevalecen las cotas nominales',2.7)
-    texto(258,7,f'JY-P1  ·  {n}/6',2.7)
+    texto(12,7,f'{R}   /   Desarrollo para prototipo   /   mm   /   Prevalecen las cotas nominales',2.7)
+    texto(258,7,f'JY-{R}  ·  {n}/6',2.7)
 
 
 def seccion(pieza,plano,corte,ox,oy,k=1,color=TINTA):
@@ -82,12 +83,13 @@ def planos():
     conjunto = cq.Compound.makeCompound([p.val() for p in (A,B,c,d,E)]).BoundingBox()
     envolvente = " × ".join(f"{v:.2f}".rstrip('0').rstrip('.').replace('.',',') for v in (conjunto.xlen,conjunto.ylen,conjunto.zlen))
     hoja(1,'Conjunto y montaje','Vista de las piezas modeladas con el obturador abierto y la corredera elevada.')
-    PDF.drawImage(str(cad.ROOT/'P1.jpg'),12,47,162,120,preserveAspectRatio=True)
+    PDF.drawImage(str(cad.ROOT/f'{R}.jpg'),12,47,162,120,preserveAspectRatio=True)
     notas(182,164,99,[
         ('Envolvente nominal',f'{envolvente} (ancho × alto × fondo). Añadir las cabezas de tornillo y del pasador.'),
-        ('Orden de montaje','Instalar ocho insertos en A y la tuerca de trípode. Fijar el estenopo a C. Introducir C en B desde atrás, atornillar B a A y montar D desde el exterior. Cargar papel y cerrar E en oscuridad.'),
+        ('Orden de montaje','Instalar seis insertos en A (cuatro delante, dos detrás arriba), la tuerca de trípode y el nivel de burbuja Ø12. Fijar el estenopo a C. Introducir C en B desde atrás, atornillar B a A y montar D desde el exterior. Cargar papel a oscuras, enganchar la lengüeta de E en la base, cerrar y apretar a mano los dos tornillos moleteados.'),
         ('Orientación y datums','X horizontal, Y arriba y Z desde la abertura hacia el papel. Origen en el estenopo centrado. El eje óptico nominal pasa por X=0.'),
         ('Proceso','A–E en PETG opaco. Acabado satinado exterior opcional. Mantener negro mate el interior del cráter. F es una pieza independiente de banco.'),
+        ('Cambios respecto de P1','Respaldo sin herramientas (lengüeta y dos tornillos moleteados en vez de cuatro tornillos). Hoja D con 0,6 de juego y reborde de laberinto en C (P1: 0,05). Macizos de insertos recortados a la caja. Nivel de burbuja, líneas de mira grabadas y muescas de borde en el marco del papel.'),
         ('Intercambio','STEP en mm y STL de cada pieza en fabricacion.zip. Tornillería, juntas y pasador se especifican en el listado de compras.')])
     texto(12,32,'A  núcleo y costilla      B  frente      C  corredera y cráter      D  obturador      E  tapa',3.2,TINTA,True)
     PDF.showPage()
@@ -117,7 +119,8 @@ def planos():
     horizontal(51-40*.77,51+65*.77,64,'105')
     notas(202,168,82,[
         ('Caja central','X=-40…46; Y=-52…52; Z=0,15…58. Boca 26 × 32 centrada en (0,5). Cámara interior 69 × 90 desde Z=3,15.'),
-        ('Insertos M3','Cuatro por cara, centros (±32,5; ±48,8). Piloto Ø4,4 nominal. Macizos Ø10,5. Profundidad 6,65 delante y 8 detrás. Ajustar al inserto real con probeta.'),
+        ('Insertos M3','Cuatro delante y dos detrás arriba, centros (±32,5; ±48,8). Piloto Ø4,4 nominal. Macizos Ø10,5 recortados a la caja. Profundidad 6,65 delante y 8 detrás. Ajustar al inserto real con probeta.'),
+        ('Respaldo y código','Ranura en la base para la lengüeta de E: 38,6 × 2,4, 3,3 de hondo. Muescas de borde en la ventana de 60 × 80: dos en el lado −Y (X −24…−22 y −19…−17) y una en el lado −X (Y 30…32), 1,2 hacia el margen. En el positivo quedan dos arriba y una a la derecha. Nivel Ø12,3 × 4 en la cara superior, centro X=0, Z=42. Surcos de mira 0,8 × 0,5.'),
         ('Costilla','X=57…65. Unión por la base y el puente posterior. Hueco lateral 11. Perfil poligonal acotado abajo.'),
         ('Trípode','Rosca metálica 1/4–20 UNC. Centro X=0, Z=26. Hueco hexagonal 11,45 entre caras × 6 de alto. Paso Ø7. Retener la tuerca en su canal lateral.')])
     texto(13,51,'Perfil de la costilla (Z,Y), en orden de contorno',3.1,TINTA,True)
@@ -151,9 +154,9 @@ def planos():
     notas(170,167,113,[
         ('Hoja D','Disco Ø41 y pestaña de accionamiento, espesor 2. Centro en (0,0) al cerrar. Pivote Ø2,3 en (14,20), cubo Ø18.'),
         ('Sector limitado','Ranura arqueada R6, ancho 2,4 con extremos redondos. Abarca 90° entre los ejes +Y y -X alrededor del pivote. Ajustar M2 × 6 y arandela para giro libre y contacto ligero.'),
-        ('Sello del cráter','Boca útil Ø35 y borde Ø38,5. Ensayar película opaca de baja fricción en la corona. Juego nominal hoja-corona 0,05. Medir el giro y el cierre con luz oblicua.'),
-        ('Tapa E','86 × 104 × 3. Orificios Ø3,4 en el patrón de A. Resalto centrado en el eje óptico 62 × 82 × 1,75. Añadir presor de espuma cortado a 59 × 79.'),
-        ('Par de cierre','Apretar en cruz a mano, verificando que la tapa asiente sobre el cuerpo. Ensayar fuga con una hoja testigo y otra sin exponer.')])
+        ('Sello del cráter','Boca útil Ø35 y reborde de laberinto Ø35–36,6 × 0,4 en C. Juego hoja-corona 0,6 y hoja-reborde 0,2: la luz rasante sube el reborde y vuelve a bajar. Medir el giro y el cierre con luz oblicua.'),
+        ('Tapa E','86 × 104 × 3. Dos orificios Ø3,4 arriba en el patrón de A y lengüeta inferior 38 × 1,8 × 3 que engancha en la base. Resalto centrado en el eje óptico 62 × 82 × 1,75. Añadir presor de espuma cortado a 59 × 79.'),
+        ('Cierre','Enganchar la lengüeta, girar E hasta asentar y apretar a mano los dos tornillos moleteados M3 × 10. Ensayar fuga con una hoja testigo y otra sin exponer.')])
     PDF.showPage()
 
     hoja(6,'F · Portamáscaras de banco','Exploración digital independiente de la cámara de papel. Plano de interfaz para una bancada de calibración.')
@@ -166,7 +169,7 @@ def planos():
         ('Registro en banco','Dos espigas Ø2 a 18 entre ejes. El taladro fija la posición y la ranura absorbe el error de separación. Apoyar la placa sobre tres puntos coplanares y precargarla al mismo lado antes de cada captura.'),
         ('Distancia al sensor','Objetivo de ensayo 2,00 mm entre máscara y fotositos. Medir la distancia real incluida la ventana protectora. Diseñar el soporte para la variante HQ y su montura medida; F es el portador intercambiable.'),
         ('Calibración','Etiquetar placa, cara, orientación y distancia. Registrar RAW oscuro, PSF de punto y escena sin mover el cartucho. Repetir tras tres desmontajes. Comparar con la PSF del dibujo y con la PSF propia de cada montaje.'),
-        ('Criterios de taller','En P1, tolerancia general propuesta ±0,25; dimensiones ópticas y ajustes según hoja. Desbarbar, medir la impresión y ensayar guías y pilotos antes de imprimir todos los cuerpos.')])
+        ('Criterios de taller',f'En {R}, tolerancia general propuesta ±0,25; dimensiones ópticas y ajustes según hoja. Desbarbar, medir la impresión y ensayar guías y pilotos antes de imprimir todos los cuerpos.')])
     PDF.showPage();PDF.save()
 
 

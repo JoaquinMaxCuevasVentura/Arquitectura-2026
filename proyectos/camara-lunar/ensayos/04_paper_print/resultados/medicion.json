@@ -1,0 +1,42 @@
+{
+ "escaner": {
+  "recuperados": 24,
+  "corrimiento_medio_px": 0.06,
+  "corrimiento_max_px": 0.15,
+  "psnr_medio_db": 25.4,
+  "informe": [
+   {
+    "escaneo": "lectura_escaner_pliego_01.jpg",
+    "pliego": 1,
+    "marcadores": 4,
+    "error_reproyeccion_mm": 0.043
+   },
+   {
+    "escaneo": "lectura_escaner_pliego_02.jpg",
+    "pliego": 2,
+    "marcadores": 4,
+    "error_reproyeccion_mm": 0.045
+   }
+  ]
+ },
+ "celular": {
+  "recuperados": 24,
+  "corrimiento_medio_px": 0.34,
+  "corrimiento_max_px": 0.51,
+  "psnr_medio_db": 22.8,
+  "informe": [
+   {
+    "escaneo": "lectura_celular_pliego_01.jpg",
+    "pliego": 1,
+    "marcadores": 4,
+    "error_reproyeccion_mm": 0.081
+   },
+   {
+    "escaneo": "lectura_celular_pliego_02.jpg",
+    "pliego": 2,
+    "marcadores": 4,
+    "error_reproyeccion_mm": 0.094
+   }
+  ]
+ }
+}

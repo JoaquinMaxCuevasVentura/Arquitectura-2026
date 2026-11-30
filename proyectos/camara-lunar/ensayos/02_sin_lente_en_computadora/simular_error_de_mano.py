@@ -155,6 +155,9 @@ def main():
     p_man, r_man = psnr(admm(b, psf_real), x)
     print(f"mano real: con PSF del dibujo {p_dib:5.1f} dB | con PSF medida {p_man:5.1f} dB")
 
+    for nombre, img in (("mano_real_psf_dibujo.png", r_dib), ("mano_real_psf_medida.png", r_man)):
+        Image.fromarray((np.clip(img, 0, 1) * 255).round().astype(np.uint8)).save(os.path.join(SALIDA, nombre))
+
     with open(os.path.join(SALIDA, "error_de_mano.csv"), "w") as f:
         f.write("error_posicion_um,psnr_psf_dibujo_db,psnr_psf_medida_db\n")
         for e, a, c in filas:

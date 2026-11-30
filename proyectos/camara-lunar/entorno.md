@@ -39,3 +39,17 @@ La regeneración comprueba 15 estados de las piezas y el paso de la luz. Exporta
 La configuración local de Codex ejecuta `mcp-for-blender==2.4.0` con `uvx` y tiempo de herramienta de 600 s. La instalación local incluye el complemento de Blender en `.agents/fuentes/ahujasid/mcp-for-blender/addon.py`. En la computadora de trabajo, abrir Blender con interfaz, instalar ese archivo desde las preferencias de complementos, habilitarlo y pulsar **Start MCP Server** en el panel lateral. Abrir la carpeta de Jayri como proyecto de confianza en Codex. En este entorno se abrió el archivo P1.blend con Blender 4.3.2 y se consultó la lista de objetos por MCP 2.4.0. Respondió con las siete piezas A–E, G y H además del estudio. La conexión estándar usa localhost y el puerto 9876 dentro del mismo sistema. Para una configuración Windows/WSL dividida, comprobar primero la conectividad del puerto desde WSL. [Configuración local](.codex/config.toml) · [Documentación del complemento](https://github.com/ahujasid/mcp-for-blender#starting-the-connection)
 
 Los scripts ópticos se ejecutan sin el visor. El análisis de RAW utiliza `numpy`, `scipy` y `rawpy==0.26.1`. La prueba de integración de la rutina RAW se hizo con un mosaico DNG sintético de centro, negro y saturación conocidos.
+
+## Regenerar sin Blender instalado (P2)
+
+En una máquina sin Blender, o sin acceso a blender.org, el mismo Blender 4.3 se instala desde PyPI como módulo de Python. Requiere Python 3.11:
+
+```bash
+python3.11 -m venv .venv311
+```
+
+```bash
+.venv311/bin/pip install "bpy==4.3.0" "numpy<2"
+```
+
+`reconstruir.py` llama al ejecutable `blender`. Basta con poner en el `PATH` un script llamado `blender` que tome el argumento de `--python` y lo ejecute con `.venv311/bin/python script.py -- argumentos`. Así se regeneró la revisión P2 el 30-11-2026: CAD, verificación, STEP y STL, los dos renders, el `.blend` y las seis láminas.

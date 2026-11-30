@@ -85,6 +85,13 @@ En solarigrafía el diámetro exacto del agujero importa menos que en una foto c
    2. En la computadora, invierte los colores, porque el papel es un negativo. Si la imagen sale al revés, gírala 180°; si sale espejada, voltéala.
    3. **El papel no se revela ni se fija, así que sigue siendo sensible:** cada escaneo lo vela un poco más. Fijarlo con fijador lo estabiliza, pero borra buena parte de la imagen y de los colores. Si lo haces, que sea después de escanear.
 
+## Después del escaneo: el papel que se apaga
+
+El papel sin fijar sigue cambiando con la luz. En vez de esconder ese deterioro, se registra (ver [`../../concepto/marco.md`](../../concepto/marco.md), decisión 2).
+
+- **Serie de deterioro.** Se escanea el mismo papel los días 0, 7, 30 y 90, siempre con el mismo escáner, los mismos ajustes y sin correcciones automáticas. Entre escaneo y escaneo, el papel se guarda en un sobre en la oscuridad, con luz de cuarto común solo al sacarlo. Los cuatro escaneos se pueden armar como tira con la herramienta [Paper Print](../04_paper_print/README.md) o mirar en parpadeo con el [visor](../05_parpadeo/visor.html).
+- **Variante enterrada (Reeves).** De una lata expuesta un *phaxsi*, el papel se escanea una vez y después se entierra durante otro ciclo lunar en un frasco de vidrio perforado, con tierra del mismo lugar donde estuvo la lata. Luego se saca, se seca a la sombra y se escanea otra vez. Que sea una sola hoja y que se recupere: la plata y la gelatina no deben quedar en el suelo.
+
 ## Tanda sugerida
 
 | # | Lata | Mira al | Exposición | Qué se prueba |

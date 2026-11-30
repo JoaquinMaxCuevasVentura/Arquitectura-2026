@@ -1,5 +1,5 @@
 {
-  "revision": "P1",
+  "revision": "P2",
   "unidades": "mm",
   "elevacion_y": 10.0,
   "obturador_grados": 90.0,
@@ -12,20 +12,20 @@
     "G-estenopo",
     "H-papel"
   ],
-  "step_sha256": "6c122c074c3643a19e9b4c4618d371ee00da79af1e5dfd5078e66dea33e877bf",
+  "step_sha256": "50477ed8675a36666b7b37db9511e5e3b2a465b973919b2552c34e9c6f589a6b",
   "fuentes": {
-    "parametros.py": "6f1be18de19beeb206708fbc3fb360f932210e481ec60b7d24ac10038583758d",
-    "cad.py": "c2a3e237e72b9e186bdc3e1aa7afda572907742f73c56680a6bce117bc3e96cd",
-    "planos.py": "b862b1a287f83abe4cc6494ae5a08c976e6ce4ce51a8fcac054f4768a2bf7218",
-    "verificar.py": "47e37c87857954c8f2810face0f89cd908f30442d8c87ab12f2cb8efc62dde62",
-    "render.py": "0cffbff360397bbaac6234cc2db07dbad038d7a7e7dcc03bb7a369e1565648fb",
-    "reconstruir.py": "83ce33517c91df6c3a8c0658eb9cb8dfafca4a7ef25d732cdc2e9e387e2e0ee5"
+    "parametros.py": "680908fa44c0d62f20b10b7c5f19064a34040eaeaef9eba785ce6682724d1ab3",
+    "cad.py": "237591a80bc606908dbd8de0922365e993863654a080dc0e6213c5dca771f2b3",
+    "planos.py": "82aa8012335022d9e48609bd2ca222caecf3f16afd9bcfa8abc2e3f673619312",
+    "verificar.py": "b79e11c04b00788cb2e0fb2094e67f139a3f284b6724ba6acffdf00e54ec1378",
+    "render.py": "d3b2a38f8bfdd43b3a1ceed345850d74a3969a9fd45bfff48fb6217be483d1b7",
+    "reconstruir.py": "a1c469999db9884263041a8f6fd014cede06273b618c75fedcb23c370ecef192"
   },
   "salidas": {
-    "fabricacion.zip": "0d659cb9b2a8b0294693d8d22593804419bb95d40d8815d8574bb575e511295a",
-    "planos-P1.pdf": "c7e7e66611f9d5f59367c96297bba20a0013aafda95613d1701841c825b2c324",
-    "volumen.jpg": "cc875d13fbe5d8ceab63d8bfdcf9d568ee470cb4dc6a729f0f442cb6f1a1fd70",
-    "P1.jpg": "4b5b1d818e2bc3c80e8033f89e8cb5e6f332c00db333d6a6a43f2aa6271910c6",
-    "P1.blend": "e80383f1935d86bce4c2deb1c29259adcbf84ec18c5246cefabf6fefa7ee8e7e"
+    "fabricacion.zip": "c6028c910d833d9c8ea3ae1d2c3c7cbd43cc6a9a7d069950f25ec6e70b1a5fa4",
+    "planos-P2.pdf": "d3b6196aaa727c89de44e39ff5f5ca207d3df6c282dd6549de7eb2d630682106",
+    "volumen.jpg": "bf79e7a4635f5ecd61cf821501cf83e1b685a6240e5a89de3b16f066f5a8480a",
+    "P2.jpg": "521b713bd486e83b06a31171854900127845cde8a25f0f844aa915afb3fc87ef",
+    "P2.blend": "7593f393d6597d8ad94e902f914e1ff10e87a0b0ea6fc173064b2ba36bc1229e"
   }
 }

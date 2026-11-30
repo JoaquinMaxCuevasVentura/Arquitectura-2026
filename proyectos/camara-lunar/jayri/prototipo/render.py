@@ -5,7 +5,9 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-entrada, salida = map(Path, sys.argv[sys.argv.index('--') + 1:])
+argumentos = sys.argv[sys.argv.index('--') + 1:]
+entrada, salida = map(Path, argumentos[:2])
+revision = argumentos[2] if len(argumentos) > 2 else 'P1'
 bpy.ops.wm.read_factory_settings(use_empty=True)
 escena = bpy.context.scene
 escena.unit_settings.system = 'METRIC'
@@ -69,8 +71,8 @@ escena.render.filepath = str(salida / 'volumen.jpg')
 bpy.ops.render.render(write_still=True)
 for pieza, acabado in piezas:
     pieza.data.materials[0] = acabado
-escena.render.filepath = '//P1.jpg'
+escena.render.filepath = f'//{revision}.jpg'
 escena.render.image_settings.color_mode = 'RGB'
 bpy.context.preferences.filepaths.save_version = 0
-bpy.ops.wm.save_as_mainfile(filepath=str(salida / 'P1.blend'),compress=True)
+bpy.ops.wm.save_as_mainfile(filepath=str(salida / f'{revision}.blend'),compress=True)
 bpy.ops.render.render(write_still=True)
