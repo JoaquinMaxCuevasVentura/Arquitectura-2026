@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="titulo descripcion">
-  <title id="titulo">Cámara lunar, esquema del primer ensayo</title>
+  <title id="titulo">Jayri, esquema del primer ensayo</title>
   <desc id="descripcion">A la izquierda, el frente de una caja horizontal con el asiento circular del cartucho en dos posiciones alternativas. A la derecha, un corte muestra que el papel queda fijo y vertical a 55 mm de la abertura, mientras el estenopo puede elevarse 10 mm.</desc>
   <defs>
     <linearGradient id="metal" x2="0" y2="1">
@@ -13,7 +13,7 @@
   <rect width="1000" height="520" fill="#f7f6f0"/>
   <g font-family="system-ui, sans-serif" fill="#242e2d">
     <text x="46" y="58" font-size="31" font-weight="650">Dos alturas del estenopo</text>
-    <text x="46" y="87" font-size="16" fill="#465552">Cámara lunar · Ensayo de encuadre arquitectónico</text>
+    <text x="46" y="87" font-size="16" fill="#465552">Estudio previo · Formato horizontal</text>
     <path d="M 46 110 H 954 M 506 132 V 458 M 46 462 H 954" stroke="#c5cdc7"/>
 
     <text x="46" y="150" font-size="18" font-weight="650">Frente</text>

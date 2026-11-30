@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Jayri · Frente y sección óptica</title>
+  <desc id="descripcion">Una placa de aluminio facetada y una costilla lateral envuelven un núcleo negro. El vacío pasa entre la costilla y el núcleo. Un tambor superior eleva el cráter estenopeico. El corte muestra dos haces de luz sobre papel vertical a 55 mm.</desc>
+  <defs>
+    <pattern id="seccion" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M 0 0 V 7" stroke="#8e948b" stroke-width="2"/>
+    </pattern>
+    <linearGradient id="crater" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#626f6d"/>
+      <stop offset=".4" stop-color="#e8e9dc"/>
+      <stop offset=".58" stop-color="#9ba8a1"/>
+      <stop offset="1" stop-color="#f3f1e4"/>
+    </linearGradient>
+    <marker id="punta" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 6 3 L 0 6 Z" fill="#376257"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="680" fill="#f3f0e8"/>
+  <g font-family="system-ui, sans-serif" fill="#222a27">
+    <text x="48" y="67" font-size="44" font-weight="700" letter-spacing="-1.1">Jayri</text>
+    <text x="50" y="98" font-size="17" fill="#4c5650">Frente y sección óptica</text>
+    <text x="1070" y="95" text-anchor="end" font-size="15" fill="#4c5650">Cotas nominales en mm</text>
+    <path d="M 48 119 H 1072 M 547 137 V 575 M 48 603 H 1072" stroke="#bdc5ba"/>
+
+    <text x="48" y="156" font-size="19" font-weight="700">Frente</text>
+    <rect x="80" y="194" width="249" height="312" rx="4" fill="#26312e"/>
+    <path d="M 362 266 H 327 V 248 H 362 V 190 L 376 184 L 401 203 V 533 H 77 V 507 H 362 Z"
+          fill="#aeb8b2" stroke="#596c61" stroke-width="1.5"/>
+    <path d="M 77 512 H 323 L 344 485 V 215 L 314 179 H 95 L 77 197 Z"
+          fill="#e0e4da" stroke="#68766d" stroke-width="1.6"/>
+    <path d="M 165 180 A 27 27 0 0 1 217 180" fill="#394742" stroke="#26312e" stroke-width="1.5"/>
+    <path d="M 171 169 L 166 166 M 180 159 L 177 155 M 191 157 V 153 M 202 159 L 205 155 M 211 168 L 215 165"
+          stroke="#9da89e" stroke-width="2"/>
+    <rect x="119" y="207" width="144" height="255" rx="3" fill="#26312e"/>
+    <rect x="124" y="246.5" width="134" height="207" rx="2" fill="none" stroke="#9da59a" stroke-width="1.3" stroke-dasharray="5 5"/>
+    <rect x="125" y="216.5" width="132" height="207" rx="2" fill="#c3cdc2" stroke="#525f57"/>
+    <circle cx="191" cy="320" r="60" fill="url(#crater)" stroke="#69766e" stroke-width="1.4"/>
+    <circle cx="191" cy="320" r="8" fill="#343d38" stroke="#84968b"/>
+    <circle cx="191" cy="320" r="1.3" fill="#e0decb"/>
+    <circle cx="249.5" cy="256" r="7" fill="#4a5751"/>
+    <path d="M 251 255 L 270 236" stroke="#303a34" stroke-width="7.6" stroke-linecap="round"/>
+    <circle cx="268" cy="238" r="2.7" fill="#ab7743"/>
+    <path d="M 273 320 H 283 M 273 350 H 283" stroke="#59685f"/>
+    <text x="290" y="324" font-size="14" font-weight="650" fill="#376257">+10</text>
+    <text x="290" y="354" font-size="14" fill="#526057">0</text>
+    <path d="M 321 350 V 320" stroke="#376257" stroke-width="1.7" marker-end="url(#punta)"/>
+    <text x="98" y="491" font-size="21" font-weight="600" fill="#4f6057">Jayri</text>
+    <path d="M 380 412 H 415 V 438 H 503" fill="none" stroke="#6d7c70"/>
+    <text x="501" y="463" text-anchor="end" font-size="15" font-weight="650">Costilla lateral</text>
+    <path d="M 353 388 H 452" stroke="#6d7c70"/>
+    <circle cx="353" cy="388" r="2.1" fill="#376257"/>
+    <text x="501" y="410" text-anchor="end" font-size="15" font-weight="650">Vacío pasante</text>
+    <path d="M 77 552 V 573 M 401 552 V 573 M 77 563 H 211 M 268 563 H 401" stroke="#7b887e"/>
+    <text x="239" y="569" text-anchor="middle" font-size="16" font-weight="650">108</text>
+
+    <text x="571" y="156" font-size="19" font-weight="700">Corte óptico</text>
+    <path d="M 687 194 H 863 V 231 H 853 V 215 H 710 V 272 H 687 Z
+             M 687 398 H 710 V 486 H 853 V 470 H 863 V 506 H 687 Z" fill="url(#seccion)" stroke="#56645a"/>
+    <path d="M 869 194 V 506" stroke="#535e56" stroke-width="5"/>
+    <path d="M 680 216 V 264 M 680 372 V 423" stroke="#809187" stroke-width="4.5"/>
+    <path d="M 666 264 Q 677 274 688 311 M 666 376 Q 677 366 688 329"
+          fill="none" stroke="#738479" stroke-width="4"/>
+    <path d="M 604 288 L 689 350 L 854 470 M 604 412 L 689 350 L 854 230"
+          fill="none" stroke="#747d73" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <path d="M 604 243 L 689 320 L 854 470 M 604 366 L 689 320 L 854 230"
+          fill="none" stroke="#376257" stroke-width="2"/>
+    <path d="M 604 305 L 689 320 L 854 350" fill="none" stroke="#376257" stroke-width="1.2" stroke-dasharray="2 4"/>
+    <circle cx="689" cy="320" r="4" fill="#376257"/>
+    <circle cx="689" cy="350" r="3.8" fill="#f3f0e8" stroke="#747d73"/>
+    <path d="M 854 230 V 470" stroke="#28322d" stroke-width="3"/>
+    <path d="M 878 223 H 917 M 859 358 H 912" stroke="#818b81"/>
+    <text x="926" y="221" font-size="15" font-weight="650">Tapa extraíble</text>
+    <text x="926" y="242" font-size="14" fill="#4c5650">Rebaje de luz</text>
+    <text x="921" y="356" font-size="15" font-weight="650">Papel en vertical</text>
+    <text x="921" y="378" font-size="14" fill="#4c5650">Área útil 60 × 80</text>
+    <path d="M 680 406 L 653 448 H 588" fill="none" stroke="#818b81"/>
+    <text x="588" y="471" font-size="15" font-weight="650">Corredera</text>
+    <path d="M 689 518 V 539 M 854 518 V 539 M 689 529 H 749 M 795 529 H 854" stroke="#7b887e"/>
+    <text x="772" y="535" text-anchor="middle" font-size="16" font-weight="650">55</text>
+    <path d="M 903 515 H 928" stroke="#747d73" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <text x="937" y="520" font-size="14" fill="#4c5650">0 mm</text>
+    <path d="M 903 543 H 928" stroke="#376257" stroke-width="2"/>
+    <text x="937" y="548" font-size="14" fill="#4c5650">+10 mm</text>
+
+    <text x="48" y="635" font-size="15" font-weight="650">Tambor superior · media vuelta eleva la corredera 10 mm.</text>
+    <text x="571" y="635" font-size="15" font-weight="650">Palanca junto al cráter · abre y cierra el obturador.</text>
+  </g>
+</svg>
