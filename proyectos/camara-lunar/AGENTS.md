@@ -39,4 +39,4 @@ La altura se elige con el pasador. La excéntrica con pomo pertenece a la versi�
 - Para la versión metálica, medir radio y recuperación de plegado en una probeta del taller. Acordar amarres, herramienta y acabado de las caras de referencia. Mantener accesibles las fijaciones y negro mate el camino óptico. Una rosca M6 tiene distinta geometría de la fijación imperial 1/4-20 UNC.
 - Las tolerancias tienen que ser imprimibles: en FDM, no menos de 0,2–0,3 mm de juego entre piezas que se mueven. P1 tenía 0,05 mm entre D y la corona.
 - Ninguna reconstrucción sin lente se publica sin su PSF, el número de su placa y la fecha de la luna que la calibró.
-- Respetar la estructura: `concepto/`, `nombre/`, `investigacion/`, `ensayos/NN_nombre/` (cada uno con su README y sus scripts) y `jayri/` para la cámara.
+- Respetar la estructura: `concepto/`, `nombre/`, `investigacion/`, `ensayos/NN_nombre/` (cada uno con su README y sus scripts) y `jayri/` para la cámara: `jayri/prototipo/` (plata, P4), `jayri/digital/` (litio, L1, con su propio generador `cad_digital.py` y su verificación) y `jayri/alternativas/` (borradores de forma).

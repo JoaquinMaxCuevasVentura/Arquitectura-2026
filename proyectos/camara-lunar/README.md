@@ -19,6 +19,7 @@ El proyecto tiene dos cuerpos que comparten caja y estenopo:
 | Fabricar el prototipo | [Jayri P4, guía de taller](jayri/prototipo/README.md) · [Planos](jayri/prototipo/planos-P4.pdf) · [STEP, STL y DXF](jayri/prototipo/fabricacion.zip) · [Compras y cuenta geológica](jayri/prototipo/compras.md) |
 | Ver de dónde sale la forma | [Lectura de las cuatro referencias](jayri/referencias.md) · [Seis alternativas en borrador](jayri/alternativas/README.md) · [P2 / P3](jayri/prototipo/comparacion_P2_P3.jpg) · [P3 / P4](jayri/prototipo/comparacion_P3_P4.jpg) |
 | Ver qué se cambió respecto de P1 | [Revisión de la intervención de Codex](revision_codex.md) |
+| La versión digital, sin estenopo | [Jayri de litio · L1](jayri/digital/README.md): Raspberry Pi HQ con máscara en un cartucho roscado, Pi Zero 2 W y celda 18650 |
 | Ver la versión metálica imaginada | [Concepto formal](jayri/diseno.md) |
 | Trabajar con agentes (Codex) | [Criterios del proyecto](AGENTS.md) · [Entorno](entorno.md) |
 
@@ -37,5 +38,5 @@ El proyecto tiene dos cuerpos que comparten caja y estenopo:
 1. **Armar las latas** y exponerlas mirando al sur, de la luna nueva del 8 de diciembre a la del 7 de enero.
 2. **Imprimir una probeta del P4**: la guía, la lengüeta y la plancha con su terciopelo sobre el poste y un trozo de bocina. Medir el juego real antes de imprimir el cuerpo entero.
 3. **Calibrar una placa** con la luna llena del 23 de diciembre (21:28, hora de Bolivia), cuando haya sensor.
-4. **P4: un respaldo intercambiable de plata y litio**, que requiere medir la montura del sensor HQ. Le seguirían un chasis con cortina para varias hojas y un riel estéreo.
+4. **Armar Jayri de litio (L1)**: medir la cámara HQ real, generar la rosca del cartucho y elegir el módulo de carga ([L1](jayri/digital/README.md)). Quedan pendientes un chasis con cortina para varias hojas y un riel estéreo.
 5. **Elegir una dirección entre las [seis alternativas](jayri/alternativas/README.md)** y revisar la forma del P4 contra las referencias ([lectura](jayri/referencias.md)). Quedan abiertos tres puntos: el pomo con excéntrica, el soporte al costado en vez de detrás y la versión metálica.

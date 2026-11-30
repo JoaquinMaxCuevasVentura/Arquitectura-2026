@@ -88,7 +88,7 @@ Reemplaza a la tapa concéntrica del P3. La verificación da 9 estados sin inter
 
 ## Lo que queda pendiente
 
-- **P4: respaldo intercambiable de plata y litio.** Un mismo cuerpo que acepte papel o el sensor HQ, para lo cual hay que medir la montura real del HQ. Con eso F deja de ser una placa suelta.
+- **La versión de litio pasó a ser un cuerpo aparte**, [L1](jayri/digital/README.md): sin lente, la máscara tiene que estar a 1–2 mm del sensor, y eso no cabe en un respaldo. Falta medir la HQ real.
 - **Chasis con cortina** para llevar varias hojas sin volver al cuarto oscuro.
 - **Imprimir una probeta** de la guía, la lengüeta y la tapa con su terciopelo, y medir el juego real antes de imprimir el cuerpo entero.
 - **Pomo con excéntrica** en lugar del pasador, más fiel a la referencia 2.

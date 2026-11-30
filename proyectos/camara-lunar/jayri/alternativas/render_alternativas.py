@@ -16,6 +16,9 @@ MATERIALES = {  # color lineal, metal, rugosidad
     'negro': ((.018, .02, .021), .04, .45),
     'gris': ((.075, .08, .083), .04, .5),
     'oscuro': ((.006, .006, .007), .25, .3),
+    'pcb': ((.02, .12, .05), .1, .4),
+    'celda': ((.03, .06, .16), .1, .35),
+    'modulo': ((.20, .03, .02), .1, .4),
 }
 
 
@@ -64,7 +67,7 @@ def escena_para(alternativa):
         luz.rotation_euler = (centro - luz.location).to_track_quat('-Z', 'Y').to_euler()
     escena.world = bpy.data.worlds.new('Estudio'); escena.world.color = (.27, .27, .27)
     # Cámara ortográfica desde adelante, a la derecha y arriba, encuadrada sobre todas las piezas.
-    direccion = Vector((.42, -.78, .46)).normalized()
+    direccion = Vector(alternativa.get('direccion', (.42, -.78, .46))).normalized()
     bpy.ops.object.camera_add(location=centro + direccion)
     cam = bpy.context.object
     cam.rotation_euler = (-direccion).to_track_quat('-Z', 'Y').to_euler()
