@@ -1,6 +1,6 @@
 # Jayri · diseño industrial y optomecánica
 
-Antes de proponer un cambio, leer [`concepto/marco.md`](concepto/marco.md). Cada decisión de diseño tiene que responder a una de sus nueve decisiones, o declarar que no lo hace. Lo que se cambió de P1 a P2, y por qué, está en [`revision_codex.md`](revision_codex.md).
+Antes de proponer un cambio, leer [`concepto/marco.md`](concepto/marco.md). El encargo vigente está en [`encargo_codex.md`](encargo_codex.md). Cada decisión de diseño tiene que responder a una de sus nueve decisiones, o declarar que no lo hace. Lo que se cambió de P1 a P2, y por qué, está en [`revision_codex.md`](revision_codex.md).
 
 Estas instrucciones se aplican a la carpeta de la cámara. Abrir esta carpeta como proyecto de Codex permite descubrir sus skills en `.agents/skills/`.
 

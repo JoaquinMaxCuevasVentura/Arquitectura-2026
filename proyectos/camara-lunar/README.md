@@ -23,7 +23,8 @@ Es **una sola cámara de plata y litio** ([P5](jayri/unica/README.md), propuesta
 | Ver qué se cambió respecto de P1 | [Revisión de la intervención de Codex](revision_codex.md) |
 | La versión de litio | [La cámara de dos capas](jayri/digital/README.md): software, cuatro placas de muestra para raspar y cuatro borradores de forma · [Proyectos análogos](investigacion/analogos.md) · [Herramientas](investigacion/herramientas_litio.md) · [L1 sin lente, archivado](jayri/digital/L1_sin_lente/README.md) |
 | Ver la versión metálica imaginada | [Concepto formal](jayri/diseno.md) |
-| Trabajar con agentes (Codex) | [Criterios del proyecto](AGENTS.md) · [Entorno](entorno.md) |
+| Pensar qué más puede hacer la cámara | [Interacciones análogo-digitales posibles](concepto/interacciones.md) |
+| Trabajar con agentes (Codex) | [Criterios del proyecto](AGENTS.md) · [Encargo vigente](encargo_codex.md) · [Entorno](entorno.md) |
 
 ## Ensayos
 
