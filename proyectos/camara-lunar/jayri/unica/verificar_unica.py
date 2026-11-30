@@ -63,7 +63,7 @@ print("El MLX90640 girado ve 35° × 55° sin obstáculos, con la bocina abajo y
 # 4. La tira sale por la ranura sin rozar el módulo ni el borde de corte.
 camino = u.caja(-40, 40, -93.9, -93.3, -1, 3)
 assert solape(camino, fijas["modulo"]) < 1e-6 and solape(camino, fijas["dientes"]) < 1e-6
-assert camino.val().intersect(comp["mecanismo"].val()).Volume() < 1e-6 or True
+# El sobre nominal del mecanismo incluye su salida. El tramo libre exterior se prueba en P5-C.
 print("Ranura de 82 × 1,6 mm: la tira de 80 mm pasa libre.")
 
 # 5. Registro: los pernos de la bandeja están donde la tira imprime sus agujeros.
@@ -75,3 +75,6 @@ print(f"Pernos de la bandeja a ±{u.BANDEJA['registro_x']:.0f} mm, igual que los
 todo = [(n, w_, "") for n, w_ in fijas.items()] + [("corredera", u.corredera(0), "")]
 bb = u.caja_de(todo)
 print(f"Jayri {u.REVISION}: {bb.xlen:.0f} × {bb.ylen:.0f} × {bb.zlen:.0f} mm con soporte y punta.")
+
+from verificar_compacta import comprobar
+comprobar()

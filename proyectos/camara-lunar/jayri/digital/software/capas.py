@@ -642,6 +642,22 @@ def escpos(im, cortar=True):
     return bytes(out)
 
 
+def trama_fcl(im):
+    """Bit image ESC * a 24 puntos, columnas MSB primero. Para la FTP-628DSL311."""
+    tinta = ~np.asarray(im.convert("1"), dtype=bool)
+    alto, ancho = tinta.shape
+    salida = bytearray(b"\x1b@\x1b3\x18")  # paso de 24 puntos físicos a comprobar en taller
+    for y in range(0, alto, 24):
+        banda = np.zeros((24, ancho), dtype=bool)
+        filas = min(24, alto-y)
+        banda[:filas] = tinta[y:y+filas]
+        salida.extend(b"\x1b*" + bytes([33, ancho % 256, ancho // 256]))
+        salida.extend(np.packbits(banda.T, axis=1).tobytes())
+        salida.extend(b"\n")
+    salida.extend(b"\x1b2\x1bd\x04")
+    return bytes(salida)
+
+
 def leer_escpos(datos_):
     """Inversa de escpos (para probar): devuelve la imagen de 1 bit."""
     filas, i = [], 0

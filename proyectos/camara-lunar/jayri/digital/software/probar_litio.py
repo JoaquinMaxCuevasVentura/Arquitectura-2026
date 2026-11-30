@@ -94,4 +94,6 @@ print(f"Tira: {im.width} × {im.height} puntos ({im.height/8:.0f} mm), ESC/POS i
 
 import shutil  # noqa: E402
 shutil.rmtree(jayri_litio.AQUI / "_prueba")
+from probar_instrumentacion import comprobar
+comprobar(terreno)
 print("Jayri de litio: todo en orden.")
