@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Accionamiento por excéntrica para la variante metálica de Jayri</title>
+<desc id="descripcion">En tres posiciones, el pin recorre media circunferencia de radio 5 mm. La ranura horizontal de la corredera absorbe el movimiento lateral y transmite 10 mm de elevación.</desc>
+<rect width="900" height="250" fill="#f3f3ed"/>
+<g font-family="sans-serif" fill="#203731">
+<text x="24" y="31" font-size="20" font-weight="bold">Variante metálica · estudio cinemático</text>
+<text x="24" y="53" font-size="14">Eje fijo y pin excéntrico · vista del plano XY</text>
+<g><path d="M130 178 A40 40 0 0 0 130 98" fill="none" stroke="#9aaba6" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M195 83 V190 M202 83 V190" fill="none" stroke="#9aa29d" stroke-width="2"/>
+<rect x="112" y="166.0" width="84" height="24" rx="4" fill="#cfddd6" stroke="#38594d" stroke-width="2"/>
+<rect x="123" y="172.0" width="54" height="12" rx="6" fill="#f3f3ed" stroke="#38594d"/>
+<path d="M130 138 L130.0 178.0" stroke="#9a552c" stroke-width="4"/><circle cx="130" cy="138" r="4" fill="#38594d"/><circle cx="130.0" cy="178.0" r="5" fill="#a95728"/>
+<text x="86" y="218" font-size="16">0° · alzado 0 mm</text></g>
+<g><path d="M420 178 A40 40 0 0 0 420 98" fill="none" stroke="#9aaba6" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M485 83 V190 M492 83 V190" fill="none" stroke="#9aa29d" stroke-width="2"/>
+<rect x="402" y="126.0" width="84" height="24" rx="4" fill="#cfddd6" stroke="#38594d" stroke-width="2"/>
+<rect x="413" y="132.0" width="54" height="12" rx="6" fill="#f3f3ed" stroke="#38594d"/>
+<path d="M420 138 L460.0 138.0" stroke="#9a552c" stroke-width="4"/><circle cx="420" cy="138" r="4" fill="#38594d"/><circle cx="460.0" cy="138.0" r="5" fill="#a95728"/>
+<text x="376" y="218" font-size="16">90° · alzado 5 mm</text></g>
+<g><path d="M710 178 A40 40 0 0 0 710 98" fill="none" stroke="#9aaba6" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M775 83 V190 M782 83 V190" fill="none" stroke="#9aa29d" stroke-width="2"/>
+<rect x="692" y="86.0" width="84" height="24" rx="4" fill="#cfddd6" stroke="#38594d" stroke-width="2"/>
+<rect x="703" y="92.0" width="54" height="12" rx="6" fill="#f3f3ed" stroke="#38594d"/>
+<path d="M710 138 L710.0 98.0" stroke="#9a552c" stroke-width="4"/><circle cx="710" cy="138" r="4" fill="#38594d"/><circle cx="710.0" cy="98.0" r="5" fill="#a95728"/>
+<text x="666" y="218" font-size="16">180° · alzado 10 mm</text></g>
+<text x="24" y="242" font-size="12">Verde: corredera guiada · Cobre: pin y radio excéntrico de 5 mm · Esquema sin escala de fabricación</text></g></svg>

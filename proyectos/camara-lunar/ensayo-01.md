@@ -4,7 +4,7 @@
 
 **Estado.** Ensayo propuesto, pendiente de fabricación y prueba de campo.
 
-La [propuesta de Jayri](jayri/diseno.md) integra ambas alturas en una placa deslizante. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
+El [prototipo P1 de Jayri](jayri/prototipo/README.md) integra ambas alturas en una placa deslizante con pasador. Para probar el P1 impreso, seguir su orden de montaje y usar la misma lámina en ambas posiciones. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
 
 ## Geometría inicial
 

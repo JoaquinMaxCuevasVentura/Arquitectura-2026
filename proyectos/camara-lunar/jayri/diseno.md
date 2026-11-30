@@ -1,4 +1,6 @@
-# Jayri · Diseño formal y funcional
+# Jayri · Concepto formal y funcional de la versión metálica
+
+Este documento conserva la intención de diseño de la primera maqueta. La revisión P1 introduce una corredera por pasador, una hoja exterior y juntas dimensionadas. [Consultar el prototipo de taller vigente](prototipo/README.md)
 
 Jayri se construye visualmente a partir de un frente facetado de aluminio y una costilla lateral que se quiebra hacia delante al subir. Entre la costilla y el núcleo negro queda un **vacío pasante de unos 11 mm**. El núcleo contiene la cámara oscura y el respaldo. La costilla lleva la base y deja un paso para la correa.
 

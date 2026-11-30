@@ -1,0 +1,101 @@
+{
+  "earthtojake/text-to-cad": {
+    "commit": "4099cac3ddc56a5e696138c53fd7bee685e8ad9d",
+    "skills": {
+      "cad": "skills/cad",
+      "dfm": "skills/dfm",
+      "dxf": "skills/dxf",
+      "engineering-drawing": "skills/engineering-drawing",
+      "step-parts": "skills/step-parts"
+    },
+    "apoyo": [
+      "scripts",
+      "packages"
+    ]
+  },
+  "BaratiLab/mechanical-engineering-skills": {
+    "commit": "119b1a946e2ea43784f5d045057b59757a1a7dd1",
+    "skills": {
+      "tolerance-stackup": "skills/tolerance-stackup",
+      "drawing-gdt-review": "skills/drawing-gdt-review",
+      "agentscad-fdm-dfam": "skills/agentscad-fdm-dfam",
+      "dfm-review": "skills/dfm-review",
+      "material-selection": "skills/material-selection",
+      "linkage-synthesis": "skills/linkage-synthesis",
+      "design-review-package": "skills/design-review-package"
+    },
+    "apoyo": [
+      "tools"
+    ]
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+    "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+    "skills": {
+      "lab-hardware-cad": "skills/lab-hardware-cad"
+    },
+    "apoyo": []
+  },
+  "kayaman/skills": {
+    "commit": "bd897e112a8571ffaf65c78283415ae11ee115fc",
+    "skills": {
+      "3d-printing": "3d-printing"
+    },
+    "apoyo": []
+  },
+  "shawnlix/claude-product-designer-skill": {
+    "commit": "76c2b29194674a4dc936d44894dd14045ea6521b",
+    "skills": {
+      "product-designer": "."
+    },
+    "apoyo": []
+  },
+  "beiming183-cloud/industrial-product-design-gbt": {
+    "commit": "3463f40973dc1fae2e84fd80a151b0b262dec5ce",
+    "skills": {
+      "industrial-product-design-gbt": "skills/industrial-product-design-gbt"
+    },
+    "apoyo": [
+      "tools"
+    ]
+  },
+  "RobLe3/cc-blender-skill": {
+    "commit": "a2634b588e80265e796aa53f8ab178d75105c2af",
+    "skills": {
+      "blender-modeling": "plugin/skills/blender-modeling",
+      "blender-materials": "plugin/skills/blender-materials",
+      "blender-lighting": "plugin/skills/blender-lighting",
+      "blender-rendering": "plugin/skills/blender-rendering",
+      "blender-pro-workflow": "plugin/skills/blender-pro-workflow"
+    },
+    "apoyo": [
+      "knowledge",
+      "src"
+    ]
+  },
+  "ProfRino/Blender-MCP-Assembly-Skill": {
+    "commit": "afad3b1874c838c8058218581b34cae301a133cd",
+    "skills": {
+      "blender-assembly": "."
+    },
+    "apoyo": []
+  },
+  "ahujasid/mcp-for-blender": {
+    "commit": "3b8cb5d047408a1cc0d5430deea6d2d85ec67073",
+    "skills": {},
+    "apoyo": [
+      "src",
+      "integrations/codex"
+    ]
+  },
+  "earthtojake/text-to-cad@impresion-render": {
+    "commit": "bc9d27d8b271c797c9d3d3ede56ddbca1eb0cd24",
+    "skills": {
+      "render": "skills/render",
+      "print3d": "skills/print3d"
+    },
+    "apoyo": [
+      "scripts",
+      "packages"
+    ]
+  }
+}

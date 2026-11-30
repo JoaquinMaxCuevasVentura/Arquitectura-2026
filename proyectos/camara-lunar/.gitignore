@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.agents/fuentes/
+.agents/skills/*
+!.agents/skills/jayri-pinhole-optics/
+!.agents/skills/jayri-psf-bench/

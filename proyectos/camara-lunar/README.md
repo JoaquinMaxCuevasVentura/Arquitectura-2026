@@ -1,14 +1,16 @@
 # Jayri
 
-Jayri es una cámara estenopeica para fotografiar arquitectura y paisaje. Su placa frontal sube **10 mm** para incluir más fachada en el encuadre mientras el respaldo permanece vertical.
+Jayri es una cámara de papel para fotografiar arquitectura con el respaldo vertical. La placa que lleva el estenopo sube 10 mm para incluir más fachada. Su costilla lateral quebrada y el cráter cóncavo trasladan las referencias formales a piezas que se pueden fabricar y accionar.
 
-![Jayri con frente facetado, cráter estenopeico y costilla plegada que deja un vacío lateral](jayri/jayri-frente.jpg)
+![Jayri P1 con el cráter elevado y el obturador abierto](jayri/prototipo/P1.jpg)
 
-El frente facetado y la costilla plegada enmarcan un núcleo negro. Un tambor superior eleva el estenopo alojado en un cráter de aluminio, y una palanca corta acciona el obturador junto al cráter. [Ver el diseño formal y funcional](jayri/diseno.md)
-
-## Primer ensayo
-
-El ensayo compara dos fotos de una misma fachada con una hoja de papel por toma. Propone **55 mm** entre lámina y emulsión y **60 × 80 mm** de área útil. Las tomas a 0 y +10 mm permiten evaluar cuánto encuadre se gana y si las esquinas se oscurecen. [Ver el protocolo y la bitácora](ensayo-01.md)
+| Para trabajar en Jayri | Archivo |
+| --- | --- |
+| Comprender el diseño, montar la cámara y probarla | [Auditoría y guía de taller P1](jayri/prototipo/README.md) |
+| Imprimir, cortar juntas o cotizar | [Planos A4](jayri/prototipo/planos-P1.pdf) · [STEP, STL y DXF](jayri/prototipo/fabricacion.zip) · [Materiales y proveedores en La Paz](jayri/prototipo/compras.md) |
+| Revisar forma, proporción y movimiento | [Volumen en gris](jayri/prototipo/volumen.jpg) · [Blender editable derivado del STEP](jayri/prototipo/P1.blend) · [Concepto de la versión metálica](jayri/diseno.md) |
+| Ejecutar el ensayo de fachada | [Protocolo y bitácora](ensayo-01.md) |
+| Configurar Codex y reproducir las salidas | [Entorno de Jayri](entorno.md) · [Criterios del proyecto](AGENTS.md) |
 
 ## Caminos de investigación
 
