@@ -15,12 +15,12 @@ Jayri debe poder cargarse a oscuras y usarse sobre trípode para obtener dos neg
 
 No agregar elementos visibles que no respondan a una referencia o a una función. Las fotos no están en el repositorio porque es público.
 
-La revisión vigente es P3 (`REVISION` en `parametros.py`), en PETG opaco con insertos metálicos:
+La revisión vigente es P4 (`REVISION` en `parametros.py`), en PETG opaco con insertos metálicos:
 
 - **A · núcleo:** cámara oscura con marco y muescas de borde, nivel y líneas de mira.
-- **B · frente:** redondeado, con cuatro Allen M3 × 8 a ras.
+- **B · frente:** redondeado, con cuatro Allen M3 × 8 a ras, el poste de la plancha y el dibujo grabado de su lugar.
 - **C · corredera:** lleva la bocina y el estenopo.
-- **D · tapa del cráter:** concéntrica, con terciopelo y atada al soporte con un cordón.
+- **D · plancha:** óvalo que gira 90° sobre el poste de B. Cerrada, tapa la bocina en las dos alturas; abierta, se estaciona fuera del haz sobre su lugar grabado. Lleva terciopelo en el dorso.
 - **E · respaldo:** estriado, con lengüeta abajo y pomos hexagonales Q arriba.
 - **K · soporte doblado:** base y brazo a 3 mm del núcleo; lleva la tuerca del trípode.
 - **P · pomo del pasador.**

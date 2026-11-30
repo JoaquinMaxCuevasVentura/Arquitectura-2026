@@ -13,7 +13,7 @@ Fecha: 30-11-2026. Las cuatro imágenes las eligió Joaco como referencias forma
 | **Qué hace P3** | Frente con esquinas R6 y chaflán de 0,8. Núcleo con aristas R3. La ventana de la bocina queda como un canal rehundido que muestra la carrera del *shift* | Allen M3 a ras en cajeras. Estrías en el respaldo E, que sirven para encontrarlo a oscuras. Pomo moleteado P en el pasador. **Tapa D concéntrica y moleteada** en lugar de la hoja | **Soporte K como pieza aparte**, gris: base de toda la profundidad y un brazo de 6 mm separado 3 mm del núcleo por una ranura de sombra. Se quiebra a 40° desde Y = 34. Un cordón ata la tapa D al soporte, como eco del cable | La bocina sobresale 9 mm más: boca de Ø30 a 12 mm del estenopo, siempre a la vista. Pomos hexagonales Q sobre los tornillos del respaldo, que asoman por encima de la tapa |
 | **Queda abierto** | La referencia es un solo material y una sola superficie, y Jayri sigue siendo un ensamble de placas. En una versión mecanizada, B y A podrían ser una sola pieza | El cambio de altura sigue siendo un pasador. Un pomo que gire una excéntrica, como en el concepto metálico de Codex ([`prototipo/leva.svg`](prototipo/leva.svg)), sería más fiel | En la referencia, el soporte va **detrás** del bloque. En Jayri va al costado, porque detrás está la puerta del papel | El metal. En PETG, la bocina es negra mate porque así lo pide la óptica: en la referencia brilla, y en Jayri ese brillo daría reflejos dentro del cono |
 
-## Por qué la tapa en lugar de la hoja
+## Por qué la tapa en lugar de la hoja (P3) y cómo volvió la plancha (P4)
 
 La hoja D de P1 y P2 tenía tres problemas:
 
@@ -23,7 +23,7 @@ La hoja D de P1 y P2 tenía tres problemas:
 
 La tapa concéntrica resuelve las tres cosas. Es el gesto de la tapa de montura de la segunda referencia. Deja la bocina entera a la vista cuando se expone. Y abraza la bocina con un faldón de 5,5 mm forrado de terciopelo, la misma trampa de luz que usan los chasis de película. El juego, de 0,25 mm, es imprimible.
 
-La pérdida es el gesto de girar una palanca. A cambio, exponer es quitar la tapa, contar y volver a ponerla, como en casi todas las cámaras estenopeicas.
+La pérdida es el gesto de girar una palanca. Joaco pidió conservarlo, así que en **P4** la plancha vuelve con dos cambios. Ahora gira sobre un poste fijo en el frente y no sobre la corredera, y cuando está abierta se estaciona fuera de la bocina, sobre un lugar grabado en el frente. Mantiene el sello de terciopelo de la tapa. Ver [`prototipo/comparacion_P3_P4.jpg`](prototipo/comparacion_P3_P4.jpg).
 
 ## Color, material y acabado
 

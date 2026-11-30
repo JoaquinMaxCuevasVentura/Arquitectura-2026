@@ -76,6 +76,16 @@ Con las cuatro referencias a la vista ([lectura](jayri/referencias.md)) se vio q
 | **Allen M3 × 8 a ras** en cajeras de Ø5,9 × 3. Los insertos delanteros pasan a ±47 para dejar pared | 2 | Sin interferencias en los 6 estados |
 | **Estrías en el respaldo E, pomo moleteado P y pomos hexagonales Q** | 2 y 4 | Las estrías sirven para encontrar el respaldo a tientas |
 
+## P4: vuelve la plancha, con un lugar propio
+
+Joaco pidió conservar la plancha. En P4 vuelve, pero ya no tapa la bocina cuando está abierta:
+
+- Es un óvalo de 37 × 47 mm que gira 90° sobre un poste fijo en el frente.
+- Cerrada, tapa la boca en las dos alturas del *shift*, con 0,8 mm de juego lleno de terciopelo.
+- Abierta, se estaciona abajo a la derecha, 2,3 mm fuera del haz más cercano. En el frente quedan grabados su contorno y el arco de su recorrido, una idea tomada de la alternativa E.
+
+Reemplaza a la tapa concéntrica del P3. La verificación da 9 estados sin interferencias, 24 rayos que pasan con la plancha abierta y 24 que bloquea cerrada. Ver [`jayri/prototipo/comparacion_P3_P4.jpg`](jayri/prototipo/comparacion_P3_P4.jpg).
+
 ## Lo que queda pendiente
 
 - **P4: respaldo intercambiable de plata y litio.** Un mismo cuerpo que acepte papel o el sensor HQ, para lo cual hay que medir la montura real del HQ. Con eso F deja de ser una placa suelta.

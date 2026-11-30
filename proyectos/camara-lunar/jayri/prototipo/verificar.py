@@ -3,7 +3,7 @@ from math import atan, cos, degrees, hypot
 from itertools import combinations
 import cadquery as cq
 from parametros import (PAPEL_Z, AREA, RECORRIDO, GIRO, REVISION, MUESCAS, NIVEL, BOCA_Z,
-                        TAPA_JUEGO, TAPA_FALDON, SOPORTE)
+                        PLANCHA, SOPORTE)
 from cad import piezas_impresas, movil, ANCLAJES_FONDO, caja
 
 p = piezas_impresas()
@@ -19,10 +19,10 @@ def solape(a, b):
 pomos_q = [p['Q'].translate((x, y, 61)) for x, y in ANCLAJES_FONDO if y > 0]
 fijas = [p['A'], p['B'], p['E'], p['K'], *pomos_q]
 
-# Estados: tres alturas de la corredera, con la tapa del cráter puesta y quitada.
+# Estados: tres alturas de la corredera y la plancha cerrada, a medio giro y abierta.
 estados = 0
 for h in (0, RECORRIDO/2, RECORRIDO):
-    for giro in (0, GIRO):
+    for giro in (0, GIRO/2, GIRO):
         c, d = movil(p, h, giro)
         partes = fijas + [c, d]
         if h in (0, RECORRIDO):   # a media carrera el pasador está afuera
@@ -32,11 +32,11 @@ for h in (0, RECORRIDO/2, RECORRIDO):
             assert v < .001, (h, giro, v)
         estados += 1
 
-# Rayos desde delante de la tapa hasta el papel: pasan con la tapa quitada, chocan con ella puesta.
+# Rayos desde delante de la plancha hasta el papel: pasan con la plancha abierta y chocan cerrada.
 abiertos = cerrados = 0
 for h in (0, RECORRIDO):
     c, d = movil(p, h, GIRO)
-    tapa_puesta = movil(p, h, 0)[1].val()
+    cerrada = movil(p, h, 0)[1].val()
     borde_x, borde_y = (v/2-.01 for v in AREA)
     destinos = [(x, y) for x in (-borde_x, 0, borde_x) for y in (-borde_y, 0, borde_y)]
     destinos += [((x0+x1)/2, (y0+y1)/2) for x0, x1, y0, y1 in MUESCAS]
@@ -45,23 +45,23 @@ for h in (0, RECORRIDO):
         fin = (x, y, PAPEL_Z-.001)
         vector = cq.Vector(*fin).sub(cq.Vector(*inicio))
         rayo = cq.Solid.makeCylinder(.008, vector.Length, cq.Vector(*inicio), vector)
-        for parte in (p['A'], p['B'], c, p['K']):
+        for parte in (p['A'], p['B'], c, d, p['K']):
             assert parte.val().intersect(rayo).Volume() < 1e-7, (h, x, y)
         abiertos += 1
-        assert tapa_puesta.intersect(rayo).Volume() > .0001, (h, 'fuga directa')
+        assert cerrada.intersect(rayo).Volume() > .0001, (h, 'fuga directa')
         cerrados += 1
 print(f'{len(MUESCAS)} muescas de borde iluminadas en ambas alturas.')
 
-# Tapa del cráter: juego, largo del laberinto y distancia al frente.
-c, d = movil(p, 0, 0)
-juego = d.val().distance(c.val())
-assert .2 < juego < .3, juego
-solape_faldon = min(BOCA_Z - TAPA_JUEGO[1] + TAPA_FALDON, -2.9) - BOCA_Z
+# Plancha: juego con la boca en las dos alturas y cubo apoyado en el poste.
+juegos = []
 for h in (0, RECORRIDO):
     c, d = movil(p, h, 0)
-    assert d.val().distance(p['B'].val()) > 1.0
-print(f'Tapa del cráter: {juego:.2f} mm de juego con la bocina y {solape_faldon:.1f} mm de faldón sobre ella; '
-      f'a más de 1 mm del frente en las dos alturas.')
+    juegos.append(d.val().distance(c.val()))
+assert all(PLANCHA['juego'] - .1 < j < PLANCHA['juego'] + .1 for j in juegos), juegos
+apoyo = movil(p, 0, 0)[1].val().distance(p['B'].val())
+assert apoyo < .1, apoyo
+print(f'Plancha cerrada: {juegos[0]:.2f} y {juegos[1]:.2f} mm sobre la boca (las dos alturas), '
+      f'para un terciopelo de 1 mm; el cubo apoya en el poste ({apoyo:.2f} mm).')
 
 # Soporte K: ranura de sombra entre el brazo y el núcleo.
 brazo = p['K'].intersect(caja(40, 90, -50, 60, -10, 70))
