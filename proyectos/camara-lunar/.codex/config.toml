@@ -1,0 +1,9 @@
+# Configuración de proyecto al abrir esta carpeta como raíz de confianza.
+[mcp_servers.blender]
+command = "uvx"
+args = ["--from", "mcp-for-blender==2.4.0", "mcp-for-blender"]
+tool_timeout_sec = 600
+
+[mcp_servers.blender.env]
+DISABLE_TELEMETRY = "1"
+BLENDER_MCP_DISABLE_TELEMETRY = "1"
