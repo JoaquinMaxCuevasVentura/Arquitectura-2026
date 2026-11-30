@@ -30,7 +30,7 @@ assert c["luna"]["iluminacion_pct"] > 99 and abs(c["luna"]["acimut"] - az) < 3
 print(f"Luna del 18-06-2027 a las 18:14: acimut {c['luna']['acimut']:.1f}° (Illimani {az:.1f}°).")
 
 # 3. La proyección y su inversa coinciden en las dos geometrías (las capas registran).
-for nombre, shift in (("plata", 10.0), ("doce", 0.0)):
+for nombre, shift in (("plata", 10.0), ("doce", 0.0), ("termica", 0.0)):
     placa = capas.Placa(nombre, 116.0, 0.0 if nombre == "plata" else 6.0, shift)
     for x, y in ((0, 0), (10, -7), (-8, 5)):
         x2, y2 = placa.proyectar(*placa.direccion(x, y))
@@ -59,6 +59,26 @@ p = jayri_litio.leer_nmea("$GNGGA,223000.00,1629.742,S,06808.016,W,1,08,1.1,3647
 assert abs(p[0] + 16.4957) < 1e-3 and abs(p[1] + 68.1336) < 1e-3 and p[2] == 3647.0
 assert jayri_litio.leer_nmea("$GNGGA,223000.00,,,,,0,00,,,M,,M,,*00") is None
 print("GNSS: lee la posición y no inventa una sin fijación.")
+
+# 6. Para la mano: en el SVG del plotter cada punto es un golpe (un camino diminuto) y el texto es ASCII
+#    de un solo trazo; el PDF del esténcil es un A4 a escala 1:1.
+import vpype as vp  # noqa: E402
+from pypdf import PdfReader  # noqa: E402
+doc = vp.read_multilayer_svg(str(carpeta / "encima_plotter.svg"), .1)
+golpes = doc.layers[1]
+assert len(golpes) > 50 and max(abs(l[-1] - l[0]) for l in golpes) < .5      # < 0,13 mm cada golpe
+assert set(doc.layers) == {1, 2, 3, 4}
+caja = PdfReader(carpeta / "encima_estencil.pdf").pages[0].mediabox
+assert abs(float(caja.width)/72*25.4 - 210) < .1 and abs(float(caja.height)/72*25.4 - 297) < .1
+print(f"Plotter: {len(golpes)} golpes de pluma, rayado, texto Hershey y registro en capas; esténcil A4 1:1.")
+
+# 7. El ojo térmico: el cielo del Altiplano sale más frío que el terreno.
+placa_t = capas.Placa("termica", 116.0, 6.0)
+t_t = acta.tomar_datos(lat, lon, dt.datetime(2027, 6, 18, 22, 30, tzinfo=UTC), 116.0, 6.0, 60.0, terreno,
+                       dict(temperatura=6.5, presion=652))
+T = capas.simular_termica(placa_t, t_t, terreno)
+assert T.shape == (24, 32) and T[0].mean() < T[-1].mean() - 15
+print(f"Térmica: cielo {T[0].mean():.0f} °C, terreno {T[-1].mean():.0f} °C (simulado).")
 
 import shutil  # noqa: E402
 shutil.rmtree(jayri_litio.AQUI / "_prueba")

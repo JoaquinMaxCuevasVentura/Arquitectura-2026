@@ -29,6 +29,9 @@ GEOMETRIAS = {
     "plata": dict(f=55.0, ancho=60.0, alto=80.0, shift=0.0, escala=1.0, margen=(12.0, 12.0, 30.0), letra=.8),
     # Ojo de doce píxeles de Jayri de litio: estenopo a 20 mm de 4 × 3 fotodiodos de 5,5 mm.
     "doce": dict(f=20.0, ancho=22.0, alto=16.5, shift=0.0, escala=5.0, margen=(10.0, 10.0, 30.0), letra=1.0, rejilla=(4, 3)),
+    # Ojo térmico: MLX90640BAB, 32 × 24 píxeles en 55° × 35°. Unidades de imagen = píxeles.
+    "termica": dict(f=16/math.tan(math.radians(27.5)), fy=12/math.tan(math.radians(17.5)), ancho=32.0, alto=24.0,
+                    shift=0.0, escala=4.0, margen=(10.0, 10.0, 30.0), letra=1.0, rejilla=(32, 24)),
 }
 
 
@@ -53,12 +56,12 @@ class Placa:
         c = float(v @ self.F)
         if c < .05:
             return None
-        f = self.g["f"]
-        return f*float(v @ self.R)/c, f*float(v @ self.U)/c - self.g["shift"]
+        f, fy = self.g["f"], self.g.get("fy", self.g["f"])
+        return f*float(v @ self.R)/c, fy*float(v @ self.U)/c - self.g["shift"]
 
     def direccion(self, x, y):
-        f = self.g["f"]
-        v = self.F + (x/f)*self.R + ((y + self.g["shift"])/f)*self.U
+        f, fy = self.g["f"], self.g.get("fy", self.g["f"])
+        v = self.F + (x/f)*self.R + ((y + self.g["shift"])/fy)*self.U
         v = v/np.linalg.norm(v)
         return math.degrees(math.atan2(v[0], v[1])) % 360, math.degrees(math.asin(v[2]))
 
@@ -373,3 +376,162 @@ def simular_doce(placa, t, terreno, ruido=.02, semilla=0):
     rng = np.random.default_rng(semilla)
     valores = valores*(1 + ruido*rng.standard_normal(valores.shape))
     return np.clip(valores/valores.max(), 0, 1)
+
+
+def simular_termica(placa, t, terreno, ruido=.4, semilla=0):
+    """Lo que leería un MLX90640: temperatura aparente por píxel, en °C. Modelo grueso, no una medición.
+
+    Cielo despejado del Altiplano muy frío, terreno a la temperatura del aire (algo más si le da el sol),
+    el sol saturado y la luna casi invisible: ocupa una fracción mínima de un píxel."""
+    nx, ny = placa.g["rejilla"]
+    a, b = placa.g["ancho"], placa.g["alto"]
+    aire = t["ambiente"].get("temperatura", 8.0) if t["ambiente"] else 8.0
+    hs = t["sol"]["altura"]
+    suelo = aire + 12*max(0.0, math.sin(math.radians(hs)))
+    medio = math.degrees(math.atan(a/2/placa.g["f"])) + 3
+    acimuts = t["acimut"] + np.arange(-medio, medio, .5)
+    horiz, _ = terreno.horizonte(t["lat"], t["lon"], t["elevacion"] + 1.5, acimuts, t["alcance_km"])
+    T = np.zeros((ny, nx))
+    for j in range(ny):
+        for i in range(nx):
+            suma = 0.0
+            for u in (.25, .75):
+                for w in (.25, .75):
+                    az, al = placa.direccion(-a/2 + i + u, b/2 - j - w)
+                    k = int(round(((az - acimuts[0] + 180) % 360 - 180)/.5))
+                    if al < horiz[min(max(k, 0), len(horiz) - 1)]:
+                        suma += suelo
+                    else:
+                        suma += aire - 45 + 25*(1 - min(max(al, 0), 60)/60)   # el cielo se entibia hacia el horizonte
+            T[j, i] = suma/4
+    pix = math.radians(55/32)*math.radians(35/24)
+    for nombre, temp, radio in (("sol", 5500.0, .27), ("luna", 100.0*t["luna"]["iluminacion_pct"]/100, .26)):
+        p = placa.proyectar(t[nombre]["acimut"], t[nombre]["altura"])
+        if p and t[nombre]["estado"] == "a la vista":
+            i, j = int(p[0] + a/2), int(b/2 - p[1])
+            if 0 <= i < nx and 0 <= j < ny:
+                fraccion = math.pi*math.radians(radio)**2/pix
+                T[j, i] = min(300.0, T[j, i] + fraccion*(temp - T[j, i]))
+    return T + ruido*np.random.default_rng(semilla).standard_normal(T.shape)
+
+
+# --- Para la mano: plotter y esténcil térmico -------------------------------------------------------
+PASO_PUNTO, TRAZO, HUECO = 1.1, 1.6, 1.2          # mm
+
+
+def discontinuar(pts, paso, largo):
+    """Segmentos (p, q) en mm a lo largo de una polilínea; con largo 0 son puntos (p == q)."""
+    out, resto = [], 0.0
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, y1 - y0)
+        if L == 0:
+            continue
+        s = resto
+        while s < L:
+            s2 = min(s + largo, L)
+            out.append(((x0 + (x1 - x0)*s/L, y0 + (y1 - y0)*s/L), (x0 + (x1 - x0)*s2/L, y0 + (y1 - y0)*s2/L)))
+            s += paso
+        resto = s - L
+    return out
+
+
+def _segmentos(placa, elementos):
+    puntos, rayas = [], []
+    for el in elementos:
+        if el[0] in ("punteada", "rayada"):
+            pts = [placa.hoja(x, y) for x, y in el[1]]
+            if el[0] == "punteada":
+                puntos += discontinuar(pts, PASO_PUNTO, 0)
+            else:
+                rayas += discontinuar(pts, TRAZO + HUECO, TRAZO)
+    return puntos, rayas
+
+
+def _ascii(txt):
+    import unicodedata
+    txt = txt.replace("·", "-").replace("°", "")
+    return "".join(c for c in unicodedata.normalize("NFD", txt) if not unicodedata.combining(c))
+
+
+def svg_plotter(placa, elementos, t, ruta):
+    """SVG para plotter con vpype: cada punto es un golpe de pluma (no un trazo con dasharray, que los
+    plotters ignoran), el texto en letra Hershey de un solo trazo y cuatro capas separadas."""
+    import vpype as vp
+    puntos, rayas = _segmentos(placa, elementos)
+    golpe = .05                                    # mm: la pluma baja y sube
+    capas_v = {1: [], 2: [], 3: [], 4: []}
+    for (x, y), _ in puntos:
+        capas_v[1].append(np.array([x + 1j*y, x + golpe + 1j*y]))
+    for (x0, y0), (x1, y1) in rayas:
+        capas_v[2].append(np.array([x0 + 1j*y0, x1 + 1j*y1]))
+    for x, y, txt, tam in textos_en_hoja(placa, elementos):
+        lc = vp.text_line(_ascii(txt), "futural", size=tam*.95, align="center")
+        lc.translate(x, y)
+        capas_v[3] += list(lc)
+    lineas = pie(t, placa)
+    tp = tam_pie(placa, lineas)
+    for k, linea in enumerate(lineas):
+        lc = vp.text_line(_ascii(linea), "futural", size=tp*.95)
+        lc.translate(placa.mx, placa.my + placa.h + 8 + k*tp*1.6)
+        capas_v[3] += list(lc)
+    for x, y in esquinas(placa):
+        capas_v[4] += [np.array([x - 4 + 1j*y, x + 4 + 1j*y]), np.array([x + 1j*(y - 4), x + 1j*(y + 4)]),
+                       x + 1j*y + 1.6*np.exp(1j*np.linspace(0, 2*np.pi, 25))]
+    k = 96/25.4                                     # vpype trabaja en px CSS
+    doc = vp.Document()
+    for capa, lineas_c in capas_v.items():
+        lc = vp.LineCollection(lineas_c)
+        lc.scale(k, k)
+        doc.add(lc, layer_id=capa)
+    for capa, nombre in ((1, "punteado"), (2, "rayado"), (3, "texto"), (4, "registro")):
+        doc.layers[capa].set_property(vp.METADATA_FIELD_NAME, nombre)
+        doc.layers[capa].set_property(vp.METADATA_FIELD_COLOR, vp.Color(*VIOLETA))
+    with open(ruta, "w") as f:
+        vp.write_svg(f, doc, page_size=(placa.ancho_hoja*k, placa.alto_hoja*k), source_string="Jayri de litio")
+    return {c: len(v) for c, v in capas_v.items()}
+
+
+def pdf_estencil(placa, elementos, t, ruta, espejo=False):
+    """PDF a escala 1:1 en A4 para una impresora térmica de esténcil (M08F, TP88: 203 dpi).
+
+    En papel de esténcil para tatuaje, lo negro sale en tinta hectográfica violeta, que se transfiere
+    por contacto a la capa opaca. Va en negro puro: la impresora no tiene grises."""
+    from reportlab.lib.pagesizes import A4
+    from reportlab.lib.units import mm
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    from reportlab.pdfgen import canvas
+    pdfmetrics.registerFont(TTFont("DejaVu", FUENTE))
+    W, H = A4
+    c = canvas.Canvas(str(ruta), pagesize=A4)
+    if espejo:
+        c.translate(W, 0)
+        c.scale(-1, 1)
+    m = 10.0
+    def P(x, y):
+        return (m + x)*mm, H - (m + y)*mm
+    puntos, rayas = _segmentos(placa, elementos)
+    c.setFillGray(0)
+    c.setStrokeGray(0)
+    for (x, y), _ in puntos:
+        X, Y = P(x, y)
+        c.circle(X, Y, .32*mm, stroke=0, fill=1)
+    c.setLineWidth(.35*mm)
+    c.setLineCap(1)
+    for (x0, y0), (x1, y1) in rayas:
+        c.line(*P(x0, y0), *P(x1, y1))
+    c.setLineWidth(.25*mm)
+    for x, y in esquinas(placa):
+        c.line(*P(x - 4, y), *P(x + 4, y))
+        c.line(*P(x, y - 4), *P(x, y + 4))
+        c.circle(*P(x, y), 1.6*mm, stroke=1, fill=0)
+    for x, y, txt, tam in textos_en_hoja(placa, elementos):
+        c.setFont("DejaVu", tam/0.3528)          # mm a puntos
+        c.drawCentredString(*P(x, y), txt)
+    lineas = pie(t, placa)
+    tp = tam_pie(placa, lineas)
+    c.setFont("DejaVu", tp/0.3528)
+    for k, linea in enumerate(lineas):
+        c.drawString(*P(placa.mx, placa.my + placa.h + 8 + k*tp*1.6), linea)
+    c.showPage()
+    c.save()

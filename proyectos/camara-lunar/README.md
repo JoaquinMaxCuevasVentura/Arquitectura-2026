@@ -19,7 +19,7 @@ El proyecto tiene dos partes que se encuentran en una misma placa:
 | Fabricar el prototipo de plata | [Jayri P3, guía de taller](jayri/prototipo/README.md) · [Planos](jayri/prototipo/planos-P3.pdf) · [STEP, STL y DXF](jayri/prototipo/fabricacion.zip) · [Compras y cuenta geológica](jayri/prototipo/compras.md) |
 | Ver de dónde sale la forma | [Lectura de las cuatro referencias](jayri/referencias.md) · [Seis alternativas en borrador](jayri/alternativas/README.md) · [P2 / P3](jayri/prototipo/comparacion_P2_P3.jpg) · [P4 con plancha, descartado](jayri/prototipo/archivo_P4/comparacion_P3_P4.jpg) |
 | Ver qué se cambió respecto de P1 | [Revisión de la intervención de Codex](revision_codex.md) |
-| La versión de litio | [La cámara de dos capas](jayri/digital/README.md): software, cuatro placas de muestra para raspar y cuatro borradores de forma · [Proyectos análogos](investigacion/analogos.md) · [L1 sin lente, archivado](jayri/digital/L1_sin_lente/README.md) |
+| La versión de litio | [La cámara de dos capas](jayri/digital/README.md): software, cuatro placas de muestra para raspar y cuatro borradores de forma · [Proyectos análogos](investigacion/analogos.md) · [Herramientas](investigacion/herramientas_litio.md) · [L1 sin lente, archivado](jayri/digital/L1_sin_lente/README.md) |
 | Ver la versión metálica imaginada | [Concepto formal](jayri/diseno.md) |
 | Trabajar con agentes (Codex) | [Criterios del proyecto](AGENTS.md) · [Entorno](entorno.md) |
 

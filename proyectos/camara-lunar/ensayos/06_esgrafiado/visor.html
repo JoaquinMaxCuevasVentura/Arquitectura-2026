@@ -59,6 +59,12 @@
         <label class="boton">Encima…<input id="cargarEncima" type="file" accept="image/*"></label>
         <button id="guardar">Guardar PNG</button>
       </div>
+      <div class="fila" style="margin-top:8px">
+        <button id="guardarRegistro">Guardar registro</button>
+        <button id="reproducir">Reproducir</button>
+        <label class="boton">Cargar registro…<input id="cargarRegistro" type="file" accept="application/json"></label>
+      </div>
+      <p class="nota" style="margin:8px 0 0">El registro guarda cada incisión de la mano (herramienta, grosor, puntos y tiempos) y la repite igual.</p>
     </fieldset>
     <fieldset><legend>Acta</legend><pre id="acta">Sin acta: carga las capas que generó jayri_litio.py.</pre></fieldset>
   </aside>
@@ -69,6 +75,13 @@ const VIOLETA = [94, 42, 132];
 const lienzo = document.getElementById('lienzo'), ctx = lienzo.getContext('2d');
 const encima = document.createElement('canvas'), ectx = encima.getContext('2d', { willReadFrequently: true });
 let abajo = null, original = null, muestrasVioleta = [], herramienta = 'raspar', previo = null;
+let registro = [], actual = null, reloj = 0, estado = 1;
+function sembrar(n) { estado = n >>> 0 || 1; }
+function azar() {                      // mulberry32: la misma semilla raspa igual al reproducir
+  estado = (estado + 0x6D2B79F5) >>> 0; let t = estado;
+  t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+}
 
 function cargar(src) {
   return new Promise((ok, mal) => { const im = new Image(); im.onload = () => ok(im); im.onerror = mal; im.src = src; });
@@ -105,28 +118,28 @@ function contar() {
 }
 function punto(e) {
   const r = lienzo.getBoundingClientRect();
-  return { x: (e.clientX - r.left) * lienzo.width / r.width, y: (e.clientY - r.top) * lienzo.height / r.height };
+  const d = v => Math.round(v * 10) / 10;           // lo que se dibuja es exactamente lo que se registra
+  return { x: d((e.clientX - r.left) * lienzo.width / r.width), y: d((e.clientY - r.top) * lienzo.height / r.height) };
 }
-function grosor() { return +document.getElementById('grosor').value * lienzo.width / 900; }
-function trazo(a, b) {
+function trazo(a, b, herr = herramienta, valor = +document.getElementById('grosor').value) {
   ectx.globalCompositeOperation = 'destination-out';
-  const g = grosor(), largo = Math.hypot(b.x - a.x, b.y - a.y), pasos = Math.max(1, largo / (g * .25));
+  const g = valor * lienzo.width / 900, largo = Math.hypot(b.x - a.x, b.y - a.y), pasos = Math.max(1, largo / (g * .25));
   const ang = Math.atan2(b.y - a.y, b.x - a.x);
   for (let k = 0; k <= pasos; k++) {
     const x = a.x + (b.x - a.x) * k / pasos, y = a.y + (b.y - a.y) * k / pasos;
-    if (herramienta === 'raspar') {
+    if (herr === 'raspar') {
       for (let j = 0; j < 7; j++) {            // borde irregular de una punta que raspa
-        const rr = g * (.15 + Math.random() * .35), dx = (Math.random() - .5) * g, dy = (Math.random() - .5) * g;
-        ectx.globalAlpha = .55 + Math.random() * .45;
+        const rr = g * (.15 + azar() * .35), dx = (azar() - .5) * g, dy = (azar() - .5) * g;
+        ectx.globalAlpha = .55 + azar() * .45;
         ectx.beginPath(); ectx.arc(x + dx, y + dy, rr, 0, 7); ectx.fill();
       }
     } else {                                   // despegar: una tira ancha de borde rasgado
       ectx.globalAlpha = 1; ectx.beginPath();
       const w = g * 1.6, n = 9;
       for (let j = 0; j <= n; j++) {
-        const s = -w + 2 * w * j / n + (Math.random() - .5) * g * .4;
+        const s = -w + 2 * w * j / n + (azar() - .5) * g * .4;
         const px = x + Math.cos(ang + Math.PI / 2) * s, py = y + Math.sin(ang + Math.PI / 2) * s;
-        const salto = (Math.random() - .3) * g * .5;
+        const salto = (azar() - .3) * g * .5;
         j ? ectx.lineTo(px + Math.cos(ang) * salto, py + Math.sin(ang) * salto) : ectx.moveTo(px, py);
       }
       for (let j = n; j >= 0; j--) {
@@ -138,16 +151,49 @@ function trazo(a, b) {
   }
   ectx.globalAlpha = 1; ectx.globalCompositeOperation = 'source-over';
 }
-lienzo.addEventListener('pointerdown', e => { lienzo.setPointerCapture(e.pointerId); previo = punto(e); trazo(previo, previo); dibujar(); });
-lienzo.addEventListener('pointermove', e => { if (!previo) return; const p = punto(e); trazo(previo, p); previo = p; dibujar(); });
-const soltar = () => { if (previo) { previo = null; contar(); } };
+const ms = () => Math.round(performance.now() - reloj);
+lienzo.addEventListener('pointerdown', e => {
+  if (!registro.length && !actual) reloj = performance.now();
+  lienzo.setPointerCapture(e.pointerId); previo = punto(e);
+  actual = { herramienta, grosor: +document.getElementById('grosor').value, semilla: (Math.random() * 4294967296) >>> 0,
+             puntos: [[previo.x, previo.y, ms()]] };
+  sembrar(actual.semilla); trazo(previo, previo); dibujar();
+});
+lienzo.addEventListener('pointermove', e => {
+  if (!previo) return; const p = punto(e); trazo(previo, p); previo = p;
+  actual.puntos.push([p.x, p.y, ms()]); dibujar();
+});
+const soltar = () => { if (previo) { previo = null; registro.push(actual); actual = null; contar(); } };
 lienzo.addEventListener('pointerup', soltar); lienzo.addEventListener('pointercancel', soltar);
 
 for (const id of ['raspar', 'despegar']) document.getElementById(id).onclick = () => {
   herramienta = id;
   for (const b of ['raspar', 'despegar']) document.getElementById(b).setAttribute('aria-pressed', b === id);
 };
-document.getElementById('reiniciar').onclick = () => original && prepararEncima(original);
+document.getElementById('reiniciar').onclick = () => { registro = []; if (original) prepararEncima(original); };
+function bajar(nombre, texto, tipo) {
+  const a = document.createElement('a'); a.download = nombre;
+  a.href = URL.createObjectURL(new Blob([texto], { type: tipo })); a.click();
+}
+document.getElementById('guardarRegistro').onclick = () => bajar('registro-de-la-mano.json', JSON.stringify({
+  placa: DATOS ? DATOS.nombre : null, lienzo: [lienzo.width, lienzo.height],
+  hipotesis_en_pie: document.getElementById('hipotesis').textContent,
+  hallado_a_la_vista: document.getElementById('hallado').textContent,
+  fecha: new Date().toISOString(), incisiones: registro }, null, 1), 'application/json');
+async function reproducir(incisiones) {
+  if (!original) return; prepararEncima(original);
+  for (const inc of incisiones) {
+    sembrar(inc.semilla); let ant = { x: inc.puntos[0][0], y: inc.puntos[0][1] };
+    trazo(ant, ant, inc.herramienta, inc.grosor);
+    for (const [x, y] of inc.puntos.slice(1)) { const p = { x, y }; trazo(ant, p, inc.herramienta, inc.grosor); ant = p; }
+    dibujar(); await new Promise(r => setTimeout(r, 120));
+  }
+  registro = incisiones.slice(); contar();
+}
+document.getElementById('reproducir').onclick = () => reproducir(registro.slice());
+document.getElementById('cargarRegistro').onchange = async e => {
+  if (!e.target.files[0]) return; reproducir(JSON.parse(await e.target.files[0].text()).incisiones || []);
+};
 const gv = () => document.getElementById('grosorv').textContent = document.getElementById('grosor').value;
 document.getElementById('grosor').oninput = gv; gv();
 document.getElementById('cargarAbajo').onchange = async e => {

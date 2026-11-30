@@ -12,6 +12,7 @@ Es el ensayo de la [cámara de dos capas](../../jayri/digital/README.md), la pro
 - **Despegar:** una tira ancha de borde rasgado, como un *décollage*.
 - **Volver a cubrir:** empieza de nuevo.
 - **Guardar PNG:** guarda la placa raspada.
+- **Guardar registro, Reproducir y Cargar registro:** cada incisión queda en un JSON con su herramienta, grosor, semilla, puntos y tiempos. Al reproducirla, la placa queda igual al píxel. Es el colofón de la mano: dice qué se raspó, en qué orden y a qué ritmo.
 
 Mientras se raspa, el visor lleva dos cuentas: **cuánto de la hipótesis sigue en pie** (la tinta violeta que queda) y **cuánto de lo hallado está a la vista**. Son el registro de lo que decidió la mano y conviene anotarlas junto al acta.
 
@@ -32,8 +33,9 @@ La placa se arma en cuatro pasos, siempre en este orden.
 - pastel al óleo;
 - témpera con unas gotas de jabón, como en el esgrafiado escolar, para que la tinta no se corra.
 
-**3. La propuesta, en violeta.** Se toma `encima.svg`, en milímetros y a escala 1:1. Hay tres maneras de ponerla:
-- **Plotter** con una pluma violeta. Si la pluma golpea en vez de arrastrar, la línea sale punteada por el mecanismo y no por un estilo de dibujo. Así trabajaría la tornamesa LD.
+**3. La propuesta, en violeta.** Todas las salidas van en milímetros y a escala 1:1. Hay cuatro maneras de ponerla:
+- **Esténcil térmico** (`encima_estencil.pdf`): una impresora A4 de esténcil para tatuaje (M08F o TP88, 203 dpi) lo imprime en papel hectográfico, que da la línea violeta, y se transfiere por contacto a la capa opaca. Es la manera más directa. Hay que probar la transferencia sobre cera, pastel y grafito, y si hace falta espejo (opción `espejo` de `capas.pdf_estencil`).
+- **Plotter** con una pluma violeta (`encima_plotter.svg`, hecho con vpype). Cada punto es un golpe de pluma, así que la línea sale punteada por el mecanismo y no por un estilo de dibujo. Así trabajaría la tornamesa LD. Para un plotter de G-code, el SVG entra en vpype (`linesort` ordena los golpes) y el plugin `vpype-gscrib` lo pasa a G-code; el comando exacto está en su README.
 - **Estarcido** (*spolvero*): imprimir el dibujo, perforar los puntos con una aguja y pasar pigmento violeta por los agujeros. El punteado queda hecho de agujeros.
 - **Papel carbónico violeta:** calcar el dibujo a mano. La mano copia la hipótesis de la máquina con el papel de las copias de oficina.
 

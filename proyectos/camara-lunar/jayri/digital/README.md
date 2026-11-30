@@ -2,7 +2,7 @@
 
 La versión de litio **no es una cámara digital**. Es la propuesta de Joaco, la *cámara de esgrafiado*, una respuesta directa a Paragraphica y al método de los pasteles al óleo de *Cosecha de piedras*. Una cámara o una IA aplanan en una sola superficie lo que registró la luz y lo que impuso el cálculo. Jayri los separa en dos capas que nunca se mezclan solas:
 
-- **Abajo, lo hallado.** Una huella pobre del lugar, casi ciega. Puede ser el negativo de plata del [P3](../prototipo/README.md) o un ojo de **doce píxeles**: un estenopo y 4 × 3 fotodiodos, como los ~12 px del pie de la lámina de *Contenida*.
+- **Abajo, lo hallado.** Una huella pobre del lugar, casi ciega. Puede ser el negativo de plata del [P3](../prototipo/README.md), un ojo de **doce píxeles** (un estenopo y 4 × 3 fotodiodos, como los ~12 px del pie de la lámina de *Contenida*) o un ojo **térmico** de 32 × 24 (MLX90640), que ve calor y materia, no caras.
 - **Encima, la propuesta de la máquina.** Lo que la máquina supone que hay ahí, calculado sin luz: el terreno, las cumbres, el sol y la luna aunque estén detrás de un cerro o bajo tus pies, y hacia dónde quedan la plata (Cerro Rico) y el litio (Salar de Uyuni). Va en **línea punteada violeta** sobre una capa opaca de cera, grafito o pastel.
 - **El gesto.** La placa no sale terminada: sale cubierta. La mano **raspa** (esgrafía) o **despega** (*décollage*) la capa de la máquina y decide qué le cree a la hipótesis y qué destapa de la huella.
 
@@ -18,10 +18,11 @@ El software corre sin red y sin hardware. Los proyectos de los que se tomó cada
 |---|---|
 | [`software/datos.py`](software/datos.py) | Lo que la cámara sabe sin luz: horizonte calculado con el terreno (SRTM, teselas de La Paz en `software/terreno/`) y la curvatura de la Tierra; sol y luna con su fase, en aymara cuando es *jayri* o *urt'a*; distancia y rumbo al Cerro Rico y al Salar de Uyuni |
 | [`software/acta.py`](software/acta.py) | Escribe el **acta** de la toma en castellano. Si algún día se sueña una imagen con un modelo, prepara también la indicación en inglés, que se imprime junto al acta |
-| [`software/capas.py`](software/capas.py) | Arma las dos capas **en la misma geometría**, con cruces de registro: la del ojo de doce píxeles o la del P3 (55 mm, 60 × 80, *shift* 0 o +10). La capa de encima sale en SVG, para plotter o estarcido, y en PNG |
+| [`software/capas.py`](software/capas.py) | Arma las dos capas **en la misma geometría**, con cruces de registro: la del ojo de doce píxeles, la del ojo térmico o la del P3 (55 mm, 60 × 80, *shift* 0 o +10). La capa de encima sale de cuatro maneras: PNG para el visor; `encima_plotter.svg` hecho con vpype, donde cada punto es un golpe de pluma y el texto va en letra Hershey; `encima_estencil.pdf` en A4 a escala 1:1 para una impresora de esténcil (M08F o TP88), que en papel de tatuaje sale violeta; y `encima.svg` para ver o estarcir |
 | [`software/jayri_litio.py`](software/jayri_litio.py) | La toma: con `--simular` usa escenas de prueba; en la Pi lee GNSS, orientación, aire y los doce fotodiodos. **La parte de la Pi no se probó en hardware** |
-| [`software/probar_litio.py`](software/probar_litio.py) | Pruebas: terreno, luna, ida y vuelta de la proyección, separación de capas y GNSS |
-| [`../../ensayos/06_esgrafiado/`](../../ensayos/06_esgrafiado/README.md) | Visor para raspar o despegar en la pantalla, y cómo hacer la placa a mano |
+| [`software/probar_litio.py`](software/probar_litio.py) | Pruebas: terreno, luna, ida y vuelta de la proyección en las tres geometrías, separación de capas, GNSS, plotter, esténcil y ojo térmico |
+| [`../../ensayos/06_esgrafiado/`](../../ensayos/06_esgrafiado/README.md) | Visor para raspar o despegar en la pantalla. **Registra cada incisión de la mano** en JSON y la reproduce igual al píxel. Incluye cómo hacer la placa a mano |
+| [Herramientas](../../investigacion/herramientas_litio.md) | Los repositorios que reunió Joaco, verificados, y qué se hizo con cada uno |
 
 ```bash
 python software/jayri_litio.py --simular todas
@@ -41,6 +42,7 @@ Cada carpeta tiene el acta, las dos capas y un `esgrafiado.html` que se abre con
 |---|---|---|
 | [Illimani](muestras/illimani/esgrafiado.html) | 18-06-2027, 18:30 | La luna llena sale junto al Illimani, tres días antes del Willkakuti. El Mururata queda detrás de un cerro y el sol bajo tus pies |
 | [Illimani, en plata](muestras/illimani_plata/esgrafiado.html) | El mismo momento | La misma propuesta en la geometría del P3 con *shift* +10, para registrarla sobre la copia del negativo. Abajo queda el lugar de la copia de plata: se carga el escaneo con el botón "Abajo…" |
+| [Illimani, térmica](muestras/illimani_termica/esgrafiado.html) | El mismo momento | Abajo, el ojo térmico simulado: cielo a unos −20 °C, terreno a la temperatura del aire y la luna como un píxel apenas más tibio |
 | [Plata y litio](muestras/plata_y_litio/esgrafiado.html) | 08-12-2026, 10:00 (*jayri*) | Mirando al sur-sudeste, el Cerro Rico a 429 km y el Salar de Uyuni a 410 km, los dos dentro del cuadro y detrás del horizonte |
 | [Bajo tierra](muestras/bajo_tierra/esgrafiado.html) | 09-12-2026, 00:00 (*jayri*) | Mirando al suelo: la luna nueva y el sol a 46° y 50° bajo tus pies. Los doce píxeles casi no ven nada y la máquina los dibuja igual |
 
@@ -61,7 +63,9 @@ El litio (el Salar de Uyuni) queda a 410 km, al sur, 55° a la derecha, detrás 
 
 El acta dice "6.371 m en el terreno" porque el modelo de elevación, con píxeles de unos 150 m, redondea la cumbre del Illimani (6.438 m). La máquina declara lo que supone con los datos que tiene.
 
-Los doce píxeles de las muestras son **simulados**: salen de un modelo grueso de luminancia (cielo, terreno, sol y luna), no de una foto. Hasta tener el ojo, la capa de abajo es una prueba del flujo, no un hallazgo.
+Los doce píxeles y las temperaturas de las muestras son **simulados**: salen de un modelo grueso de cielo, terreno, sol y luna, no de una medición. Hasta tener el ojo, la capa de abajo es una prueba del flujo, no un hallazgo.
+
+**Por qué ojos pobres y no una cámara degradada.** Una cámara buena reducida por software vio todo antes de olvidarlo. Doce fotodiodos o un MLX90640 no pueden ver más: a 3 m una cara cubre poco más de 2 píxeles térmicos. La renuncia a mirar está en el sensor y no en un filtro ([herramientas](../../investigacion/herramientas_litio.md)).
 
 ## Borradores de forma
 
@@ -87,6 +91,8 @@ Cuatro volumetrías a partir de las referencias de diseño nuevas: el círculo s
 | Hacia dónde | BNO055 (rumbo e inclinación con fusión a bordo) | Más simple que calibrar un magnetómetro suelto; hay que calibrarlo lejos de hierro |
 | Aire | BME280 | Temperatura y presión para el acta |
 | El ojo | Estenopo de 0,2 mm a 20 mm (óptimo de Mielenz: 0,19) y 12 fotodiodos (BPW34) en 4 × 3, leídos con tres ADS1115 | Da un campo de unos 58° × 45° con píxeles de unos 15°. Hay que medir la sensibilidad en penumbra |
+| El ojo térmico | MLX90640BAB (32 × 24, 55° × 35°) por I²C | Alternativa al de doce: ve de noche. `Sensores.termica()` lo lee; sin probar |
+| La salida violeta | Impresora térmica A4 de esténcil (Phomemo M08F o TP88) y papel hectográfico de tatuaje | Driver `M-Wham/m08f-printer`: `m08f print encima_estencil.pdf` |
 | Litio | Celda 18650 recuperada, cargador y elevador, e INA219 | El INA219 mide la carga que gasta cada toma. **Falta escribirla en el acta** |
 | El acta | Tinta electrónica de 2,9" (LC) o el visor del taller | Pendiente |
 | El taller (LD) | Dos motores paso a paso (plato y brazo), un micro servo que hace golpear la pluma y una pluma violeta | Pendiente de diseño |
@@ -101,4 +107,5 @@ La capa de encima es casi gratis en litio: calcular el horizonte y la luna lleva
 - Escribir en el acta la carga de cada toma (INA219) y los gramos de litio que movió.
 - Decidir entre LC + LD, LA o LB y modelarla de verdad, con verificación.
 - Probar a mano las capas opacas (cera, grafito, pastel al óleo, témpera con jabón) y las tres maneras de poner el violeta (plotter, estarcido, papel carbónico violeta). Ver el [ensayo 6](../../ensayos/06_esgrafiado/README.md).
-- Convertir el texto del SVG a trazo simple (fuentes Hershey) para el plotter.
+- Traer calles, ríos y topónimos de OpenStreetMap (con `overpy`, desde una computadora con red) y proyectarlos. Por ejemplo, el Choqueyapu embovedado bajo el centro ([herramientas](../../investigacion/herramientas_litio.md)).
+- Probar si la tinta hectográfica del esténcil se transfiere a cera, pastel o grafito.

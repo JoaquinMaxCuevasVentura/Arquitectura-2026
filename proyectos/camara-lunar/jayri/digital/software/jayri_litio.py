@@ -22,6 +22,8 @@ import math
 import time
 from pathlib import Path
 
+import numpy as np
+
 import acta
 import capas
 import datos
@@ -37,6 +39,8 @@ ESCENAS = {
                  dict(temperatura=6.5, presion=652)),
     "illimani_plata": ("plata", 10, dt.datetime(2027, 6, 18, 22, 30, tzinfo=UTC), 116.0, 0.0, 60.0,
                        dict(temperatura=6.5, presion=652)),
+    "illimani_termica": ("termica", 0, dt.datetime(2027, 6, 18, 22, 30, tzinfo=UTC), 116.0, 6.0, 60.0,
+                         dict(temperatura=6.5, presion=652)),
     "plata_y_litio": ("doce", 0, dt.datetime(2026, 12, 8, 14, 0, tzinfo=UTC), 157.0, 3.0, 60.0,
                       dict(temperatura=14.0, presion=653)),
     "bajo_tierra": ("doce", 0, dt.datetime(2026, 12, 9, 4, 0, tzinfo=UTC), None, None, 60.0,
@@ -88,6 +92,15 @@ class Sensores:
     def doce(self):
         return [canal.voltage for canal in self.ojo]
 
+    def termica(self):
+        """32 × 24 temperaturas del MLX90640 (adafruit-circuitpython-mlx90640), en °C."""
+        import board, busio, adafruit_mlx90640                    # noqa: E401
+        mlx = adafruit_mlx90640.MLX90640(busio.I2C(board.SCL, board.SDA, frequency=800000))
+        mlx.refresh_rate = adafruit_mlx90640.RefreshRate.REFRESH_2_HZ
+        cuadro = [0.0]*768
+        mlx.getFrame(cuadro)
+        return np.array(cuadro).reshape(24, 32)
+
     def ambiente(self):
         return dict(temperatura=self.aire.temperature, presion=self.aire.pressure)
 
@@ -99,7 +112,7 @@ def tomar(nombre, geometria, shift, cuando, acimut, inclinacion, alcance, aire, 
         c = datos.cielo(*lugar, float(terreno.elevacion(*lugar)), cuando)
         acimut, inclinacion = c["sol"]["acimut"], c["sol"]["altura"]
     g = dict(capas.GEOMETRIAS[geometria], shift=shift)
-    inc_placa = inclinacion if geometria == "doce" else 0.0       # la de plata va a nivel: sube con el shift
+    inc_placa = 0.0 if geometria == "plata" else inclinacion     # la de plata va a nivel: sube con el shift
     arriba = math.degrees(math.atan((g["alto"]/2 + g["shift"])/g["f"]))
     abajo_ = math.degrees(math.atan((-g["alto"]/2 + g["shift"])/g["f"]))
     campo = (2*math.degrees(math.atan(g["ancho"]/2/g["f"])), arriba - abajo_)
@@ -112,18 +125,26 @@ def tomar(nombre, geometria, shift, cuando, acimut, inclinacion, alcance, aire, 
     texto = acta.texto(t)
     (carpeta / "acta.txt").write_text("\n".join(texto) + "\n")
     (carpeta / "encima.svg").write_text(capas.svg(placa, elementos, t))
+    capas.svg_plotter(placa, elementos, t, carpeta / "encima_plotter.svg")
+    capas.pdf_estencil(placa, elementos, t, carpeta / "encima_estencil.pdf")
     encima = capas.png_encima(placa, elementos, t)
-    valores = None
+    valores, crudos = None, None
     if geometria == "doce":
         valores = lecturas if lecturas is not None else capas.simular_doce(placa, t, terreno).ravel().tolist()
+        crudos = valores
+    elif geometria == "termica":
+        temperaturas = np.asarray(lecturas if lecturas is not None else capas.simular_termica(placa, t, terreno))
+        crudos = np.round(temperaturas, 1).ravel().tolist()
+        bajo, alto = np.percentile(temperaturas, 1), np.percentile(temperaturas, 99)
+        valores = np.clip((temperaturas - bajo)/max(alto - bajo, 1e-6), 0, 1).ravel().tolist()   # blanco es tibio
     abajo = capas.png_abajo(placa, valores)
     encima.save(carpeta / "encima.png", optimize=True)
     abajo.save(carpeta / "abajo.png", optimize=True)
     registro = {k: v for k, v in t.items() if k not in ("cuando_utc", "hora_local")}
     registro.update(cuando_utc=t["cuando_utc"].isoformat(), hora_local=t["hora_local"].isoformat(),
                     geometria=geometria, shift=placa.g["shift"],
-                    hallado={"doce_pixeles": valores, "simulado": lecturas is None} if valores else
-                            {"negativo_de_plata": "lo pone Jayri P3"})
+                    hallado={geometria: crudos, "unidad": "°C" if geometria == "termica" else "relativa",
+                             "simulado": lecturas is None} if crudos else {"negativo_de_plata": "lo pone Jayri P3"})
     registro["luna"] = {k: (v.isoformat() if isinstance(v, dt.datetime) else v) for k, v in t["luna"].items()}
     (carpeta / "toma.json").write_text(json.dumps(registro, indent=1, ensure_ascii=False, default=float))
     if VISOR.exists():
@@ -168,8 +189,8 @@ def main():
         pomo.wait_for_press()
         lat, lon, _ = s.posicion()
         az, inc = s.mirada()
-        lecturas = s.doce() if a.placa == "doce" else None
-        if lecturas:
+        lecturas = s.doce() if a.placa == "doce" else (s.termica() if a.placa == "termica" else None)
+        if a.placa == "doce":
             m = max(lecturas) or 1
             lecturas = [v/m for v in lecturas]
         nombre = dt.datetime.now(UTC).strftime("%Y%m%d-%H%M%S")

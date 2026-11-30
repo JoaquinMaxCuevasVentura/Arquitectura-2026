@@ -103,7 +103,7 @@
  "geometria": "doce",
  "shift": 0,
  "hallado": {
-  "doce_pixeles": [
+  "doce": [
    0.9923823928103663,
    0.9847448446655523,
    1.0,
@@ -117,6 +117,7 @@
    0.2647616903935153,
    0.2683253276034421
   ],
+  "unidad": "relativa",
   "simulado": true
  }
 }
