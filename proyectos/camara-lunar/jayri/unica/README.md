@@ -1,5 +1,7 @@
 # Jayri P5 · una sola cámara de plata y litio
 
+> **Antecedente.** Joaco eligió el 01-12-2026 la [P6](../p6/README.md), sin impresora ni electrónica. Sus imágenes, como todas las anteriores a esa fecha, muestran el espejo del sólido (ver `AGENTS.md`).
+
 Es la propuesta de Joaco: en vez de dos cámaras, **una sola que hace las dos capas en la misma toma**.
 
 - **Lo hallado, en plata.** Arriba está el núcleo óptico del [P3](../prototipo/README.md): estenopo a 55 mm de un papel de 60 × 80, *shift* de 0 a +10, bocina cónica y tapa concéntrica.

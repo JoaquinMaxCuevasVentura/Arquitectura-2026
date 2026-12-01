@@ -34,6 +34,8 @@ Una cámara y un algoritmo aplanan en una sola superficie lo que registró la lu
 
 Después Joaco propuso el paso siguiente: **una sola cámara** ([P5](../jayri/unica/README.md)). La plata y el litio quedan en el mismo cuerpo y hacen sus capas en la misma toma: el estenopo expone el papel y la imprenta de abajo saca la tira violeta. El litio está en la base, a la vista de la cuenta geológica.
 
+Al final Joaco eligió la [P6](../jayri/p6/README.md): la cámara es solo de plata, sin impresora ni electrónica. El cálculo de la máquina se hace después, con los datos anotados de la toma, y la mano lo pasa a la placa y lo raspa. El litio queda fuera de la cámara.
+
 Cada prototipo lleva además una **cuenta geológica**: qué material tiene cada pieza, de qué mineral viene y si su origen se conoce. Están el PETG (petróleo), el aluminio del estenopo (bauxita), la plata del papel, el silicio del sensor, el cobre de los cables y el litio de la batería. Mejorar la función también importa minerales. La primera idea para el respaldo del P2 eran imanes de neodimio, una tierra rara refinada casi toda en China. Se descartaron por geometría, pero de haberse usado, la cuenta tendría que haberlo dicho.
 
 ### 2. El soporte muere a la vista

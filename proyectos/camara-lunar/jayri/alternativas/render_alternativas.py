@@ -48,10 +48,9 @@ def escena_para(alternativa):
     for pieza in alternativa['piezas']:
         bpy.ops.wm.stl_import(filepath=str(entrada / pieza['archivo']))
         obj = bpy.context.object
-        for v in obj.data.vertices:              # CAD: Y arriba, Z hacia atrás (mm) -> Blender (m)
-            x, y, z = v.co
-            v.co = (x/1000, z/1000, y/1000)
-        obj.data.flip_normals()
+        for v in obj.data.vertices:              # CAD: Y arriba, Z hacia atrás (mm) -> Blender (m), sin espejo
+            x, y, z = v.co                       # (hasta el 01-12-2026 era (x, z, y): las imágenes salían espejadas)
+            v.co = (-x/1000, z/1000, y/1000)
         obj.data.materials.append(material(pieza['material']))
         objetos.append(obj)
     # Extremos desde los vértices: el bound_box de Blender no se actualiza tras editar la malla.

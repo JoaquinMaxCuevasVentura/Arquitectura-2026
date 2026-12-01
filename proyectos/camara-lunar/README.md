@@ -2,12 +2,12 @@
 
 *Jayri* es la luna nueva en aymara: la luna que está pero no se ve, y que solo recibe la luz del sol. Es una cámara sucesora de MUNA, con un punto de partida: **una imagen no es una ventana**. Está hecha de plata o de litio, de una mano, de un tiempo y de un cálculo, y la cámara muestra todo eso en vez de esconderlo.
 
-![Jayri P5: una sola cámara; frente blanco con la bocina, ojo térmico, dos pomos de aluminio, imprenta abajo y la tira sobre la base del soporte](jayri/unica/img/P5-cerca.jpg)
+![Jayri P6: de frente con la tapa en la mesa, con la puerta abierta para cargar y desde arriba](jayri/p6/P6.jpg)
 
-Es **una sola cámara de plata y litio** ([P5](jayri/unica/README.md), propuesta de Joaco). En la misma toma hace dos capas que no se mezclan:
+Es **una sola cámara de plata, sin impresora ni electrónica** ([P6](jayri/p6/README.md), elegida por Joaco el 01-12-2026). Antes pasó por la [P5](jayri/unica/README.md), que imprimía la propuesta en la misma toma. La placa sigue teniendo dos capas que no se mezclan:
 
 - **Lo hallado, en plata.** Un negativo de papel por estenopo, con el núcleo óptico del [P3](jayri/prototipo/README.md): la imagen es plata que se ennegrece.
-- **La propuesta de la máquina, en litio.** No ve: calcula lo que supone que hay ahí (terreno, cumbres, sol, luna y el rumbo de la plata y del litio) y lo imprime en una tira punteada violeta, a escala 1:1 con el negativo.
+- **La propuesta de la máquina, en litio.** No ve: calcula después de la toma lo que supone que hay ahí (terreno, cumbres, sol, luna y el rumbo de la plata y del litio) y lo propone en punteado violeta, a escala 1:1 con el negativo. La mano lo pasa a la placa.
 - **La mano.** Raspa lo que no quiere creerle.
 
 ## Mapa
@@ -17,7 +17,7 @@ Es **una sola cámara de plata y litio** ([P5](jayri/unica/README.md), propuesta
 | Entender por qué la cámara es así | [Marco conceptual: Jayri no es una ventana](concepto/marco.md), con nueve decisiones que salen del seminario de cine experimental |
 | El nombre y sus alternativas | [Propuestas de nombre](nombre/propuestas.md) |
 | Las rutas técnicas y sus fuentes | [Tres rutas](investigacion/rutas.md) · [Referencias verificadas](investigacion/referencias_verificadas.md) |
-| La cámara única | [Jayri P5](jayri/unica/README.md): estudio de volumen con componentes, verificado |
+| La cámara | [Jayri P6](jayri/p6/README.md): de plata, sin impresora ni electrónica, verificada · antes: [P5 con imprenta](jayri/unica/README.md) |
 | Fabricar el núcleo de plata | [Jayri P3, guía de taller](jayri/prototipo/README.md) · [Planos](jayri/prototipo/planos-P3.pdf) · [STEP, STL y DXF](jayri/prototipo/fabricacion.zip) · [Compras y cuenta geológica](jayri/prototipo/compras.md) |
 | Ver de dónde sale la forma | [Lectura de las cuatro referencias](jayri/referencias.md) · [Seis alternativas en borrador](jayri/alternativas/README.md) · [P2 / P3](jayri/prototipo/comparacion_P2_P3.jpg) · [P4 con plancha, descartado](jayri/prototipo/archivo_P4/comparacion_P3_P4.jpg) |
 | Ver qué se cambió respecto de P1 | [Revisión de la intervención de Codex](revision_codex.md) |
