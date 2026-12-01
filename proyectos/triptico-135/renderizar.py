@@ -38,11 +38,10 @@ for vista in json.loads((origen / "indice.json").read_text()):
     for parte in vista["piezas"]:
         bpy.ops.wm.stl_import(filepath=str(origen / parte["archivo"]))
         ob = bpy.context.object
-        for v in ob.data.vertices:
+        for v in ob.data.vertices:          # CAD (X, Y arriba, Z hacia la película) -> Blender, sin espejo
             x, y, z = v.co
-            v.co = (x / 1000, z / 1000, y / 1000)
+            v.co = (-x / 1000, z / 1000, y / 1000)
             vertices.append(v.co.copy())
-        ob.data.flip_normals()
         ob.data.materials.append(paleta[parte["material"]])
     suelo = min(v.z for v in vertices) - 0.0004
     bpy.ops.mesh.primitive_plane_add(size=15, location=(0, 0, suelo))

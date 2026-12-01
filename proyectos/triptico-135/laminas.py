@@ -48,7 +48,7 @@ def pagina(c, n, titulo, bajada):
     txt(c, 12, 184, bajada, 10, color=SEC)
     linea(c, 12, 178, 285, 178)
     linea(c, 12, 16, 285, 16)
-    txt(c, 12, 9, "TRÍPTICO 135   /   T0       Diseño nominal en milímetros", 8, color=SEC)
+    txt(c, 12, 9, "TRÍPTICO 135   /   T1       Diseño nominal en milímetros", 8, color=SEC)
     txt(c, 270, 9, f"{n} / 4", 8, color=SEC)
 
 
@@ -206,10 +206,10 @@ def generar(destino):
         197,
         93,
         [
-            "La rueda negra mueve las tres tiras.",
-            "Su índice de latón vuelve a la marca",
-            "al avanzar 142,5 mm. Un embrague",
-            "por bobina absorbe el exceso de tiro.",
+            "El mando mueve las tres tiras y cae en",
+            "un retén cada 142,5 mm. Un engranaje",
+            "de 39:10 recoge; un embrague por bobina",
+            "absorbe el exceso de tiro.",
         ],
     )
     txt(c, 12, 31, "133 × 106 mm", 17, "DejaB")
@@ -226,7 +226,7 @@ def generar(destino):
         c,
         2,
         "Cargar el respaldo",
-        "Vista desde la puerta  ·  los tres cartuchos de alimentación quedan a la derecha en esta vista.",
+        "Vista desde la puerta  ·  los tres cartuchos quedan a la izquierda y los mandos de rebobinado encima.",
     )
     c.drawImage(str(RAIZ / "vistas/transporte.jpg"), 12 * mm, 50 * mm, 174 * mm, 108.75 * mm)
     txt(
@@ -242,9 +242,9 @@ def generar(destino):
             155,
             "1   Asentar",
             [
-                "Cargar en bolsa de cambio. Apoyar los",
-                "tres chasis en sus cunas y orientar la",
-                "emulsión hacia el frente de la cámara.",
+                "Con luz tenue, bajar el respaldo sobre",
+                "su bisagra y apoyar los tres chasis con",
+                "el carrete hacia arriba y la emulsión al frente.",
             ],
         ),
         (
@@ -260,9 +260,9 @@ def generar(destino):
             75,
             "3   Comprobar",
             [
-                "Quitar la holgura y cerrar el respaldo.",
-                "Los tres presores apoyan por separado.",
-                "Ensayar el giro con película de descarte.",
+                "Quitar la holgura y cerrar con los dos pomos.",
+                "Cada presor flota sobre dos flejes.",
+                "Avanzar dos vueltas: las colas veladas pasan.",
             ],
         ),
     ]:
@@ -272,7 +272,7 @@ def generar(destino):
         c,
         12,
         27,
-        "Al descargar, liberar las tres tiras del medidor dentro de la bolsa y rebobinar cada una en su chasis marcado.",
+        "Al terminar, tirar del mando de avance y rebobinar cada tira con su mando de la izquierda. Se abre a la luz.",
         9,
         color=SEC,
     )
@@ -287,14 +287,16 @@ def generar(destino):
     corte(
         c,
         [
-            (p[n][0], TINTA if n in ("cuerpo", "respaldo") else SEC)
+            (p[n][0], TINTA if n.startswith(("cuerpo", "respaldo")) else SEC)
             for n in (
-                "cuerpo",
+                "cuerpo_izquierdo",
+                "cuerpo_central",
+                "cuerpo_derecho",
                 "respaldo",
                 "frente",
                 "portalamina",
                 "cartucho_2",
-                "rodillo_medidor",
+                "corona_2",
                 "eje_receptor",
                 "bobina_2",
                 "presor_2",
@@ -320,9 +322,9 @@ def generar(destino):
         108,
         39,
         [
-            "Un eje común lleva tres aros dentados.",
+            "Un eje con tres pernos arrastra tres coronas.",
             "Cada vuelta cuenta 30 perforaciones.",
-            "El mando acciona el rodillo medidor.",
+            "Al tirar del mando, las coronas quedan libres.",
         ],
         8.5,
         5,
@@ -333,9 +335,9 @@ def generar(destino):
         204,
         39,
         [
-            "Dos ruedas tangentes multiplican el giro",
-            "por 3,9 e invierten el sentido. La curva",
-            "dibujada supone una bobina de radio 10.",
+            "Dos engranajes de módulo 1,6 (39 y 10)",
+            "multiplican el giro por 3,9 e invierten el",
+            "sentido. La curva supone una bobina de r 10.",
         ],
         8.5,
         5,
