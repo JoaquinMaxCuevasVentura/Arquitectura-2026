@@ -8,7 +8,7 @@ componente electrónico, con la óptica del P3 y los acabados que eligió Joaco:
   - la puerta se cierra con un pestillo de corredera embutido en su canto superior, que se traba bajo un
     alero fino del núcleo; el alero es además una ranura de sombra que tapa la luz sobre la puerta;
   - la altura del shift se lee desde atrás por una ventanilla en el costado, con su regla;
-  - nivel y líneas de mira arriba; soporte gris doblado con la tuerca del trípode; punta al costado.
+  - nivel y líneas de mira arriba; soporte gris doblado con la tuerca del trípode y un ojal para colgarla.
 
 Ejes del proyecto: X horizontal, Y arriba, Z desde el estenopo (origen, posición baja) hacia el papel.
 Los renders anteriores del proyecto mostraban el espejo del sólido. Para que la pieza impresa sea la
@@ -38,8 +38,8 @@ PESTILLO = dict(x=-17.0, carrera=10.0)                # corredera embutida en el
 BISAGRA = (-49.5, 63.0)                              # Y, Z del pasador de la puerta
 ALLEN = ((-37, -47), (-37, 47), (43, -47), (43, 47))
 NIVEL = (8.0, 40.0)
-SOPORTE = dict(ranura=3.0, espesor=6.0, angulo=20.0, quiebre=0.68, brazo_z=(14.0, 44.0), base_y=(-60.0, -52.0),
-               alto=56.0, ojal=(16.0, 4.5))   # ala más cerrada (P3: 40°) y con un ojal para colgar
+SOPORTE = dict(ranura=3.0, espesor=6.0, angulo=25.0, quiebre_y=36.0, brazo_z=(11.0, 53.0), base_y=(-60.0, -52.0),
+               alto=56.0, ojal=(16.0, 4.5))   # como el P3: ancho (42 mm) y doblado alto, con un ala corta; ojal para colgar
 TRIPODE = (0.0, 25.0)                                # X, Z de la tuerca 1/4-20, bajo el estenopo
 
 
@@ -198,7 +198,7 @@ def soporte():
     for xs in (-30.0, 30.0):
         base = base.cut(cil_y(xs, 30, 1.7, yb0 - 1, yb1 + 1)).cut(cil_y(xs, 30, 2.95, yb0 - 1, yb0 + 3))
     y1 = s["alto"]
-    yq = yb1 + (NUCLEO["y"][1] - yb1) * s["quiebre"]
+    yq = s["quiebre_y"]
     t = tan(radians(s["angulo"]))
     dx = (y1 - yq) * t
     perfil = [(x_in, yb1), (x_out, yb1), (x_out, yq), (x_out + dx, y1), (x_in + dx, y1), (x_in, yq)]
@@ -217,25 +217,13 @@ def nivel():
     return cil_y(*NIVEL, 6.0, 48.2, 52.6)
 
 
-def punta():
-    """Punta para raspar y perforar, en dos grapas sobre el costado izquierdo."""
-    x, z = NUCLEO["x"][0] - 4.5, 30.0
-    cuerpo = cil_y(x, z, 2.4, -40, 22).union(
-        cq.Workplane("XY").newObject([cq.Solid.makeCone(2.4, .2, 14, cq.Vector(x, 22, z), cq.Vector(0, 1, 0))]))
-    for i in range(10):
-        cuerpo = cuerpo.cut(cil_y(x, z, 2.6, -36 + i*2.2, -35.2 + i*2.2).cut(cil_y(x, z, 2.1, -40, 40)))
-    grapas = caja(x - 3, NUCLEO["x"][0], -30, -24, z - 3.5, z + 3.5).union(caja(x - 3, NUCLEO["x"][0], 6, 12, z - 3.5, z + 3.5))
-    return cuerpo, grapas.cut(cil_y(x, z, 2.45, -40, 40))
-
-
 # --- Conjunto --------------------------------------------------------------------------------------
 def piezas(h=0.0, puerta_abierta=False, tapa_puesta=True, cerrado=True):
     if not 0 <= h <= CARRERA:
         raise ValueError("shift fuera de los topes")
     base, brazo = soporte()
-    estilete, grapas = punta()
     p = {
-        "nucleo": (nucleo().union(bisagra()).union(grapas), "negro"),   # orejas y grapas se imprimen con él
+        "nucleo": (nucleo().union(bisagra()), "negro"),                 # las orejas de la bisagra se imprimen con él
         "frente": (frente(), "blanco"), "carro": (carro(h), "negro"),
         "lamina": (lamina(h), "laton"), "tuerca": (tuerca(h), "laton"), "husillo": (husillo(), "aluminio"),
         "pomo_shift": (pomo_shift(), "aluminio"),
@@ -243,7 +231,6 @@ def piezas(h=0.0, puerta_abierta=False, tapa_puesta=True, cerrado=True):
         "pestillo": (pestillo(not cerrado, 90 if puerta_abierta else 0), "aluminio"),
         "pasador": (cil_x(*BISAGRA, 1, -29, 29), "aluminio"), "nivel": (nivel(), "cera"),
         "soporte_base": (base, "gris"), "soporte_brazo": (brazo, "gris"),
-        "punta": (estilete, "aluminio"),
     }
     p["tapa"] = (tapa(h, en_la_mesa=not tapa_puesta), "negro")
     return p

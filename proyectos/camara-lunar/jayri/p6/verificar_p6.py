@@ -69,14 +69,14 @@ for n in ("nucleo", "frente", "puerta", "soporte_base", "soporte_brazo", "carro"
     lados = sorted((bb.xlen, bb.ylen, bb.zlen))
     assert lados[2] <= 250 and lados[1] <= 210, (n, lados)
 bb = cq.Compound.makeCompound([s.val() for s, _ in esp.values() if True]).BoundingBox()
-print(f"Jayri {p6.REVISION}: {bb.xlen:.0f} × {bb.ylen:.0f} × {bb.zlen:.0f} mm con soporte, pomos, punta y tapa.")
+print(f"Jayri {p6.REVISION}: {bb.xlen:.0f} × {bb.ylen:.0f} × {bb.zlen:.0f} mm con soporte, pomo y tapa.")
 
 # 7. El ojal del ala atraviesa la placa (dragonera y cordón de la tapa) y el ala queda a 20°.
 from math import cos, sin, radians, tan
 s = p6.SOPORTE
 _, brazo = p6.soporte()
 x_in = p6.NUCLEO["x"][1] + s["ranura"]
-yq = s["base_y"][1] + (p6.NUCLEO["y"][1] - s["base_y"][1]) * s["quiebre"]
+yq = s["quiebre_y"]
 yo = s["alto"] - 6.5
 xo = x_in + s["espesor"] / 2 + (yo - yq) * tan(radians(s["angulo"]))
 n = (cos(radians(s["angulo"])), -sin(radians(s["angulo"])), 0)
@@ -84,4 +84,5 @@ for dz in (-6, 0, 6):
     zc = sum(s["brazo_z"]) / 2 + dz
     r = rayo((xo - 8 * n[0], yo - 8 * n[1], zc), (xo + 8 * n[0], yo + 8 * n[1], zc))
     assert brazo.val().intersect(r).Volume() < 1e-7, dz
-print(f"Ala a {s['angulo']:.0f}° con un ojal pasante de {s['ojal'][0]:.0f} × {s['ojal'][1]} mm para colgar la cámara.")
+print(f"Ala de {s['alto'] - s['quiebre_y']:.0f} mm a {s['angulo']:.0f}° sobre un brazo de {s['brazo_z'][1] - s['brazo_z'][0]:.0f} mm, "
+      f"con un ojal pasante de {s['ojal'][0]:.0f} × {s['ojal'][1]} mm para colgar la cámara.")
