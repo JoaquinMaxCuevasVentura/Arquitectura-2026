@@ -21,13 +21,12 @@
           ],
           "accion": "buscar",
           "queries": [
-            "landscape painting mountains clouds figure",
-            "desert landscape painting hills"
+            "landscape painting mountains clouds",
+            "desert landscape painting"
           ],
           "fuentes": [
             "aic",
-            "cleveland",
-            "openverse"
+            "cleveland"
           ]
         },
         {
@@ -41,8 +40,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "woman red evening gown full length",
-            "red ball gown"
+            "woman red gown standing",
+            "red evening dress"
           ],
           "fuentes": [
             "openverse",
@@ -60,8 +59,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "woman long red cape standing",
-            "woman red coat full length side view"
+            "woman long red coat standing",
+            "woman red cloak"
           ],
           "fuentes": [
             "openverse",
@@ -79,7 +78,7 @@
           ],
           "accion": "buscar",
           "queries": [
-            "red dress woman dancer",
+            "red dress woman",
             "red silk dress"
           ],
           "fuentes": [
@@ -97,8 +96,9 @@
           ],
           "accion": "buscar",
           "queries": [
-            "colonial street red tile roof whitewashed houses",
-            "andean town street adobe houses"
+            "colonial street whitewashed houses tile roof Bolivia",
+            "Potosi street colonial architecture",
+            "adobe houses street Andes"
           ],
           "fuentes": [
             "wikimedia",
@@ -116,9 +116,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "women washing clothes street basins",
-            "women washing laundry Bolivia",
-            "women laundry buckets Peru"
+            "women washing clothes street Bolivia",
+            "laundry washing basins street Peru"
           ],
           "fuentes": [
             "wikimedia",
@@ -136,8 +135,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "plastic washbasin colorful",
-            "plastic basin market"
+            "plastic washbasin",
+            "plastic basins market"
           ],
           "fuentes": [
             "openverse",
@@ -155,8 +154,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "corner shop refrigerators storefront",
-            "small grocery shop front"
+            "shop front facade refrigerators",
+            "small shop storefront night"
           ],
           "fuentes": [
             "openverse",
@@ -174,12 +173,14 @@
           ],
           "accion": "buscar",
           "queries": [
-            "man standing on rooftop construction",
-            "bamboo scaffolding roof"
+            "rooftop construction rebar man",
+            "roof terrace unfinished house rebar Bolivia",
+            "scaffolding roof structure"
           ],
           "fuentes": [
+            "wikimedia",
             "openverse",
-            "wikimedia"
+            "loc"
           ]
         },
         {
@@ -193,8 +194,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "market stall vendor Bolivia",
-            "street food stall Peru"
+            "market stall interior La Paz",
+            "covered market stall Bolivia"
           ],
           "fuentes": [
             "wikimedia",
@@ -212,10 +213,11 @@
           ],
           "accion": "buscar",
           "queries": [
-            "exterior concrete staircase",
-            "concrete steps building"
+            "exterior concrete stair",
+            "stair perspective building exterior"
           ],
           "fuentes": [
+            "loc",
             "openverse"
           ]
         },
@@ -230,8 +232,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "rock study drawing graphite",
-            "boulder drawing"
+            "rock outcrop drawing",
+            "boulders study drawing"
           ],
           "fuentes": [
             "aic",
@@ -249,8 +251,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "empty swimming pool turquoise",
-            "turquoise painted interior wall"
+            "empty swimming pool interior",
+            "turquoise tiled pool"
           ],
           "fuentes": [
             "openverse",
@@ -268,8 +270,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "colorful textiles pile market",
-            "aguayo andean textile"
+            "aguayo textile",
+            "andean textiles market pile"
           ],
           "fuentes": [
             "wikimedia",
@@ -292,6 +294,7 @@
           ],
           "fuentes": [
             "wikimedia",
+            "loc",
             "openverse"
           ]
         },
@@ -306,10 +309,11 @@
           ],
           "accion": "buscar",
           "queries": [
-            "concrete ramp",
-            "grey concrete wall perspective"
+            "concrete ramp perspective",
+            "ramp wall concrete building"
           ],
           "fuentes": [
+            "loc",
             "openverse"
           ]
         },
@@ -324,8 +328,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "person red hooded cloak",
-            "red hood cloak back view"
+            "red hooded cloak",
+            "person red cloak back"
           ],
           "fuentes": [
             "openverse"
@@ -342,8 +346,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "woman conical hat washing basin",
-            "woman washing clothes basin"
+            "woman washing clothes basin",
+            "woman hat washing laundry basin"
           ],
           "fuentes": [
             "wikimedia",
@@ -372,7 +376,17 @@
             545
           ],
           "accion": "fabricar",
-          "material": "dibujo a lápiz directamente sobre el soporte"
+          "material": "dibujo a lápiz directamente sobre el soporte",
+          "alternativa": {
+            "accion": "buscar",
+            "queries": [
+              "section drawing house",
+              "measured drawing elevation"
+            ],
+            "fuentes": [
+              "loc"
+            ]
+          }
         }
       ]
     },
@@ -391,12 +405,13 @@
           ],
           "accion": "buscar",
           "queries": [
-            "warehouse interior steel trusses",
-            "empty warehouse interior black and white"
+            "warehouse interior steel roof trusses",
+            "hangar interior trusses",
+            "industrial building interior trusses"
           ],
           "fuentes": [
-            "wikimedia",
-            "openverse"
+            "loc",
+            "wikimedia"
           ],
           "nota": "imprimir en escala de grises"
         },
@@ -413,12 +428,12 @@
           "queries": [
             "Recuay stone head",
             "Pucara stone sculpture",
-            "pre-columbian stone head sculpture"
+            "stone head sculpture pre-Columbian"
           ],
           "fuentes": [
+            "wikimedia",
             "cleveland",
-            "aic",
-            "wikimedia"
+            "aic"
           ]
         },
         {
@@ -432,12 +447,13 @@
           ],
           "accion": "buscar",
           "queries": [
-            "rusted steel plate texture",
-            "weathering steel wall"
+            "corten steel wall",
+            "rusted steel plate wall",
+            "weathering steel facade"
           ],
           "fuentes": [
-            "openverse",
-            "wikimedia"
+            "wikimedia",
+            "openverse"
           ],
           "nota": "imprimir la textura y recortar el arco a mano"
         },
@@ -494,8 +510,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "watercolor landscape hills buildings",
-            "landscape sketch watercolor"
+            "watercolor landscape buildings",
+            "landscape sketch watercolor town"
           ],
           "fuentes": [
             "aic",
@@ -513,8 +529,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "abstract ink wash grey",
-            "ink wash study"
+            "ink wash abstract",
+            "ink wash study trees"
           ],
           "fuentes": [
             "aic",
@@ -533,7 +549,7 @@
           "accion": "buscar",
           "queries": [
             "abstract grey painting",
-            "grey wash abstract"
+            "grey wash study"
           ],
           "fuentes": [
             "aic",
@@ -618,8 +634,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "overcast sky hazy sun",
-            "sun through clouds haze"
+            "overcast sky sun haze",
+            "sun behind clouds"
           ],
           "fuentes": [
             "wikimedia",
@@ -637,11 +653,13 @@
           ],
           "accion": "buscar",
           "queries": [
-            "greenhouse glass facade",
-            "industrial glass curtain wall"
+            "greenhouse facade glass",
+            "glass curtain wall industrial facade",
+            "greenhouse exterior glazing"
           ],
           "fuentes": [
             "wikimedia",
+            "loc",
             "openverse"
           ]
         },
@@ -656,7 +674,7 @@
           ],
           "accion": "buscar",
           "queries": [
-            "green lichen texture",
+            "lichen texture green",
             "moss covered wall"
           ],
           "fuentes": [
@@ -676,10 +694,11 @@
           ],
           "accion": "buscar",
           "queries": [
-            "concrete block texture",
-            "weathered concrete"
+            "concrete pier foundation",
+            "concrete block weathered"
           ],
           "fuentes": [
+            "loc",
             "openverse"
           ]
         },
@@ -694,7 +713,7 @@
           ],
           "accion": "buscar",
           "queries": [
-            "moss heath ground vegetation",
+            "moss heath vegetation",
             "lichen ground cover"
           ],
           "fuentes": [
@@ -713,8 +732,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "figures wrapped in cloaks seated back view",
-            "monks seated back view"
+            "figures cloaks seated back view",
+            "monks seated back"
           ],
           "fuentes": [
             "openverse",
@@ -732,11 +751,12 @@
           ],
           "accion": "buscar",
           "queries": [
-            "man in long coat walking",
-            "figure dark coat"
+            "man long coat walking",
+            "figure overcoat walking"
           ],
           "fuentes": [
-            "openverse"
+            "openverse",
+            "wikimedia"
           ]
         },
         {
@@ -768,8 +788,8 @@
           ],
           "accion": "buscar",
           "queries": [
-            "storm clouds pink sunset",
-            "purple stormy sky dusk"
+            "storm clouds pink dusk",
+            "purple stormy sky"
           ],
           "fuentes": [
             "wikimedia",
@@ -788,7 +808,7 @@
           "accion": "buscar",
           "queries": [
             "rocky mountain ridge",
-            "scree slope rock"
+            "scree slope rock face"
           ],
           "fuentes": [
             "wikimedia",
@@ -806,11 +826,13 @@
           ],
           "accion": "buscar",
           "queries": [
-            "white concrete facade horizontal windows",
-            "white marble wall weathered"
+            "brutalist concrete facade horizontal windows",
+            "white concrete building long facade",
+            "modernist facade ribbon windows"
           ],
           "fuentes": [
             "wikimedia",
+            "loc",
             "openverse"
           ]
         },
@@ -826,7 +848,7 @@
           "accion": "buscar",
           "queries": [
             "asphalt texture",
-            "dark asphalt road surface"
+            "asphalt parking lot"
           ],
           "fuentes": [
             "openverse",
@@ -844,7 +866,7 @@
           ],
           "accion": "buscar",
           "queries": [
-            "distant mountains blue haze"
+            "distant mountains haze"
           ],
           "fuentes": [
             "openverse"

@@ -1,7 +1,7 @@
 """Busca candidatos con licencia abierta para cada elemento 'buscar' del manifest.
 Uso: python3 tools/buscar.py [collage_id ...] [--faltantes]  (--faltantes: solo elementos con < 3 candidatos)
 Salida: candidatos/<collage>/<elemento>/*.jpg (vistas previas) + candidatos/candidatos.json
-Fuentes: Wikimedia Commons, Openverse, Art Institute of Chicago, Cleveland Museum of Art.
+Fuentes: Library of Congress (HABS/HAER), Wikimedia Commons, Openverse, Art Institute of Chicago, Cleveland Museum of Art.
 """
 import json, sys, time, urllib.parse, urllib.request
 from pathlib import Path
@@ -81,7 +81,22 @@ def cleveland(q, n):
     return res
 
 SOLO_FALTANTES = False
-FUENTES = {"wikimedia": wikimedia, "openverse": openverse, "aic": aic, "cleveland": cleveland}
+def loc(q, n):
+    """Library of Congress, colección HABS/HAER/HALS: fotos y planos de arquitectura, dominio público."""
+    p = {"q": q, "co": "hh", "fo": "json", "c": n}
+    d = get("https://www.loc.gov/pictures/search/?" + urllib.parse.urlencode(p))
+    res = []
+    for r in d.get("results", []):
+        im = r.get("image") or {}
+        full = im.get("full")
+        if not full: continue
+        grande = full[:-5] + "v.jpg" if full.endswith("r.jpg") else full
+        res.append({"fuente": "loc-habs", "titulo": r.get("title", ""), "preview": full, "original": grande,
+                    "ancho": None, "alto": None, "licencia": "Public domain (HABS/HAER)",
+                    "autor": "Historic American Buildings Survey", "pagina": (r.get("links") or {}).get("item")})
+    return res
+
+FUENTES = {"loc": loc, "wikimedia": wikimedia, "openverse": openverse, "aic": aic, "cleveland": cleveland}
 
 def licencia_ok(lic):
     l = lic.lower()
