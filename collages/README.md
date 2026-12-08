@@ -13,7 +13,7 @@ El material base es arquitectura y arte de Bolivia; se complementa con elementos
 | Collage | Retórica |
 |---|---|
 | 01 | **Corte de la casa popular andina**: la vivienda autoconstruida de El Alto / La Paz en sección: tienda, patio de lavado, azotea con fierros en espera, mercado |
-| 02 | **El monolito en la nave**: una pieza de Tiwanaku en una nave industrial; el arco de acero oxidado cita la Puerta del Sol con material minero |
+| 02 | **La illa en el depósito**: la Illa del Ekeko (Tiwanaku), llevada a Berna en 1858 y devuelta en 2014, sola en una nave-depósito; el arco oxidado cita la Puerta del Sol |
 | 03 | **La máscara**: el rostro con cuernos como máscara de Diablada (Oruro) sobre pintura colonial y paisaje altiplánico |
 | 04 | **La carpa solar**: invernadero altiplánico, casa de adobe vestida de yareta, Salar con agua, mujeres con manta |
 | 05 | **El cerro que se come la arquitectura**: el Cerro Rico de Potosí avanzando sobre un edificio moderno |

@@ -134,6 +134,13 @@ def main():
             key = f'{col["id"]}/{e["id"]}'
             n = sel.get(key)
             cand = next((r for r in db.get(key, []) if r["n"] == n), None)
+            if n == "ref" and e.get("referencia"):
+                # imagen aportada por el autor (ver nota de licencia en el manifest)
+                cand = {"n": "ref", "fuente": "referencia del autor", "titulo": e["nombre"],
+                        "licencia": "por confirmar", "autor": "", "pagina": e["referencia"],
+                        "original": "", "preview": ""}
+                (CACHE).mkdir(parents=True, exist_ok=True)
+                Image.open(ROOT / e["referencia"]).convert("RGB").save(CACHE / (key.replace("/", "_") + "_ref.jpg"))
             if not cand:
                 faltan.append(e); continue
             _, _, w, h = caja(e)

@@ -404,8 +404,8 @@
       "id": "02_hangar_prisma",
       "archivo": "originales/02_hangar_prisma.jpg",
       "retorica": {
-        "titulo": "El monolito en la nave",
-        "texto": "Una pieza de Tiwanaku en el interior de una nave industrial: el patrimonio como objeto almacenado, trasladado y exhibido (el Monolito Bennett estuvo décadas en una plaza de La Paz antes de volver a Tiwanaku). El arco de acero oxidado cita la Puerta del Sol como umbral, hecho con material de la minería. Base boliviana: Tiwanaku, ingenios y chatarra minera (cementerio de trenes de Uyuni, Pulacayo). Complemento: interiores de naves industriales (HABS/HAER)."
+        "titulo": "La illa en el depósito",
+        "texto": "La Illa del Ekeko, pieza de piedra de Tiwanaku sacada de Bolivia en 1858 por J. J. von Tschudi y guardada en el Museo Histórico de Berna hasta su devolución en 2014, aparece sola en una nave industrial que se lee como depósito: el patrimonio como objeto almacenado, trasladado y reclamado. El arco de acero oxidado cita la Puerta del Sol como umbral de regreso, hecho con material de la minería. Base boliviana: la Illa del Ekeko y Tiwanaku, chatarra minera (cementerio de trenes de Uyuni). Complemento: interiores de naves y depósitos (HABS/HAER)."
       },
       "elementos": [
         {
@@ -419,19 +419,19 @@
           ],
           "accion": "buscar",
           "queries": [
-            "ingenio minero Bolivia interior",
-            "Pulacayo mine building",
-            "warehouse interior steel roof trusses"
+            "museum storage warehouse interior",
+            "warehouse interior steel roof trusses",
+            "ingenio minero Bolivia interior"
           ],
           "fuentes": [
-            "wikimedia",
-            "loc"
+            "loc",
+            "wikimedia"
           ],
           "nota": "imprimir en escala de grises"
         },
         {
           "id": "b",
-          "nombre": "monolito / cabeza lítica de Tiwanaku",
+          "nombre": "Illa del Ekeko (Tiwanaku)",
           "bbox": [
             635,
             560,
@@ -440,16 +440,16 @@
           ],
           "accion": "buscar",
           "queries": [
-            "Tiwanaku monolith",
-            "Bennett monolith Tiwanaku",
-            "Ponce monolith Kalasasaya",
-            "Tiwanaku stone head"
+            "Ekeko Tiwanaku",
+            "Illa del Ekeko",
+            "Ekeko stone sculpture Tiwanaku"
           ],
           "fuentes": [
             "wikimedia",
-            "cleveland",
-            "aic"
-          ]
+            "openverse"
+          ],
+          "referencia": "referencias/02_illa_ekeko_referencia.jpg",
+          "nota": "Foto de referencia aportada por el autor (origen y licencia por confirmar). Si no aparece una versión con licencia abierta, se puede usar la referencia para uso personal o pedir permiso al MUNARQ."
         },
         {
           "id": "c",
