@@ -1,0 +1,880 @@
+{
+  "_nota": "Despiece de cada collage. bbox = [x0, y0, x1, y1] en píxeles del original (2000 px de ancho), aproximado a ojo. accion: 'buscar' = buscar una imagen real en repositorios; 'fabricar' = hacerlo a mano (papel de color, pintura, dibujo). Las queries van en inglés porque los repositorios indexan mayormente en inglés.",
+  "formato_final": {
+    "papel": "A4",
+    "margen_mm": 8,
+    "orientacion": "auto"
+  },
+  "collages": [
+    {
+      "id": "01_seccion_rojo",
+      "archivo": "originales/01_seccion_rojo.jpg",
+      "elementos": [
+        {
+          "id": "a",
+          "nombre": "pintura paisaje con figura de sombrero",
+          "bbox": [
+            275,
+            430,
+            730,
+            805
+          ],
+          "accion": "buscar",
+          "queries": [
+            "landscape painting mountains clouds figure",
+            "desert landscape painting hills"
+          ],
+          "fuentes": [
+            "aic",
+            "cleveland",
+            "openverse"
+          ]
+        },
+        {
+          "id": "b",
+          "nombre": "mujer con vestido rojo largo (arriba izq.)",
+          "bbox": [
+            190,
+            735,
+            445,
+            1025
+          ],
+          "accion": "buscar",
+          "queries": [
+            "woman red evening gown full length",
+            "red ball gown"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "c",
+          "nombre": "mujer con capa roja (abajo izq.)",
+          "bbox": [
+            140,
+            1205,
+            330,
+            1710
+          ],
+          "accion": "buscar",
+          "queries": [
+            "woman long red cape standing",
+            "woman red coat full length side view"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "d",
+          "nombre": "figura roja suspendida",
+          "bbox": [
+            405,
+            1020,
+            505,
+            1250
+          ],
+          "accion": "buscar",
+          "queries": [
+            "red dress woman dancer",
+            "red silk dress"
+          ],
+          "fuentes": [
+            "openverse"
+          ]
+        },
+        {
+          "id": "e",
+          "nombre": "calle colonial con techos de teja y figura roja",
+          "bbox": [
+            885,
+            530,
+            1335,
+            985
+          ],
+          "accion": "buscar",
+          "queries": [
+            "colonial street red tile roof whitewashed houses",
+            "andean town street adobe houses"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "f",
+          "nombre": "mujeres lavando ropa con baldes en la calle",
+          "bbox": [
+            1020,
+            990,
+            1365,
+            1170
+          ],
+          "accion": "buscar",
+          "queries": [
+            "women washing clothes street basins",
+            "women washing laundry Bolivia",
+            "women laundry buckets Peru"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "g",
+          "nombre": "palanganas plásticas",
+          "bbox": [
+            1050,
+            1125,
+            1230,
+            1270
+          ],
+          "accion": "buscar",
+          "queries": [
+            "plastic washbasin colorful",
+            "plastic basin market"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "h",
+          "nombre": "tienda / refrigeradores (planta alta rosada)",
+          "bbox": [
+            965,
+            335,
+            1360,
+            525
+          ],
+          "accion": "buscar",
+          "queries": [
+            "corner shop refrigerators storefront",
+            "small grocery shop front"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "i",
+          "nombre": "hombre en azotea con estructura de cañas",
+          "bbox": [
+            1560,
+            240,
+            1955,
+            495
+          ],
+          "accion": "buscar",
+          "queries": [
+            "man standing on rooftop construction",
+            "bamboo scaffolding roof"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "j",
+          "nombre": "puesto de mercado / cocina (derecha)",
+          "bbox": [
+            1340,
+            500,
+            1745,
+            990
+          ],
+          "accion": "buscar",
+          "queries": [
+            "market stall vendor Bolivia",
+            "street food stall Peru"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "k",
+          "nombre": "escalera de concreto",
+          "bbox": [
+            1375,
+            895,
+            1525,
+            1035
+          ],
+          "accion": "buscar",
+          "queries": [
+            "exterior concrete staircase",
+            "concrete steps building"
+          ],
+          "fuentes": [
+            "openverse"
+          ]
+        },
+        {
+          "id": "l",
+          "nombre": "masas grises dibujadas (rocas / tela)",
+          "bbox": [
+            1280,
+            1005,
+            1760,
+            1300
+          ],
+          "accion": "buscar",
+          "queries": [
+            "rock study drawing graphite",
+            "boulder drawing"
+          ],
+          "fuentes": [
+            "aic",
+            "cleveland"
+          ]
+        },
+        {
+          "id": "m",
+          "nombre": "interior turquesa (piscina / cueva)",
+          "bbox": [
+            125,
+            1040,
+            745,
+            1300
+          ],
+          "accion": "buscar",
+          "queries": [
+            "empty swimming pool turquoise",
+            "turquoise painted interior wall"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "n",
+          "nombre": "montón de telas de colores",
+          "bbox": [
+            370,
+            1270,
+            705,
+            1520
+          ],
+          "accion": "buscar",
+          "queries": [
+            "colorful textiles pile market",
+            "aguayo andean textile"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "o",
+          "nombre": "muro de tierra / adobe (centro)",
+          "bbox": [
+            590,
+            900,
+            870,
+            1525
+          ],
+          "accion": "buscar",
+          "queries": [
+            "adobe wall texture",
+            "rammed earth wall"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "p",
+          "nombre": "rampa gris",
+          "bbox": [
+            855,
+            1255,
+            1370,
+            1535
+          ],
+          "accion": "buscar",
+          "queries": [
+            "concrete ramp",
+            "grey concrete wall perspective"
+          ],
+          "fuentes": [
+            "openverse"
+          ]
+        },
+        {
+          "id": "q",
+          "nombre": "figura con capucha roja (abajo)",
+          "bbox": [
+            930,
+            1420,
+            1065,
+            1615
+          ],
+          "accion": "buscar",
+          "queries": [
+            "person red hooded cloak",
+            "red hood cloak back view"
+          ],
+          "fuentes": [
+            "openverse"
+          ]
+        },
+        {
+          "id": "r",
+          "nombre": "mujer con sombrero cónico y palangana",
+          "bbox": [
+            1455,
+            1375,
+            1765,
+            1630
+          ],
+          "accion": "buscar",
+          "queries": [
+            "woman conical hat washing basin",
+            "woman washing clothes basin"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "s",
+          "nombre": "planos rosados",
+          "bbox": [
+            0,
+            590,
+            870,
+            970
+          ],
+          "accion": "fabricar",
+          "material": "cartulina o papel rosa salmón"
+        },
+        {
+          "id": "t",
+          "nombre": "trazos a lápiz (árbol, cables, techumbre)",
+          "bbox": [
+            740,
+            155,
+            1960,
+            545
+          ],
+          "accion": "fabricar",
+          "material": "dibujo a lápiz directamente sobre el soporte"
+        }
+      ]
+    },
+    {
+      "id": "02_hangar_prisma",
+      "archivo": "originales/02_hangar_prisma.jpg",
+      "elementos": [
+        {
+          "id": "a",
+          "nombre": "fondo: interior de bodega / hangar con cerchas (B/N)",
+          "bbox": [
+            0,
+            0,
+            2000,
+            936
+          ],
+          "accion": "buscar",
+          "queries": [
+            "warehouse interior steel trusses",
+            "empty warehouse interior black and white"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ],
+          "nota": "imprimir en escala de grises"
+        },
+        {
+          "id": "b",
+          "nombre": "cabeza lítica andina",
+          "bbox": [
+            635,
+            560,
+            780,
+            772
+          ],
+          "accion": "buscar",
+          "queries": [
+            "Recuay stone head",
+            "Pucara stone sculpture",
+            "pre-columbian stone head sculpture"
+          ],
+          "fuentes": [
+            "cleveland",
+            "aic",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "c",
+          "nombre": "muro de acero oxidado con arco",
+          "bbox": [
+            895,
+            365,
+            2000,
+            630
+          ],
+          "accion": "buscar",
+          "queries": [
+            "rusted steel plate texture",
+            "weathering steel wall"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ],
+          "nota": "imprimir la textura y recortar el arco a mano"
+        },
+        {
+          "id": "d",
+          "nombre": "prisma amarillo",
+          "bbox": [
+            0,
+            25,
+            1265,
+            555
+          ],
+          "accion": "fabricar",
+          "material": "cartulina amarilla mostaza; dos caras en tonos distintos"
+        },
+        {
+          "id": "e",
+          "nombre": "plano de piso beige",
+          "bbox": [
+            0,
+            630,
+            1280,
+            936
+          ],
+          "accion": "fabricar",
+          "material": "papel kraft claro o cartulina beige con textura"
+        },
+        {
+          "id": "f",
+          "nombre": "masa oscura superior derecha",
+          "bbox": [
+            1000,
+            140,
+            2000,
+            370
+          ],
+          "accion": "fabricar",
+          "material": "papel negro o carbón difuminado"
+        }
+      ]
+    },
+    {
+      "id": "03_rostro_abstracto",
+      "archivo": "originales/03_rostro_abstracto.jpg",
+      "elementos": [
+        {
+          "id": "a",
+          "nombre": "paisaje con edificios (inserto derecho)",
+          "bbox": [
+            1250,
+            590,
+            1870,
+            1000
+          ],
+          "accion": "buscar",
+          "queries": [
+            "watercolor landscape hills buildings",
+            "landscape sketch watercolor"
+          ],
+          "fuentes": [
+            "aic",
+            "cleveland"
+          ]
+        },
+        {
+          "id": "b",
+          "nombre": "ventana con trazos grises (arriba der.)",
+          "bbox": [
+            1320,
+            135,
+            1595,
+            495
+          ],
+          "accion": "buscar",
+          "queries": [
+            "abstract ink wash grey",
+            "ink wash study"
+          ],
+          "fuentes": [
+            "aic",
+            "cleveland"
+          ]
+        },
+        {
+          "id": "c",
+          "nombre": "mancha gris abstracta (izq.)",
+          "bbox": [
+            140,
+            580,
+            585,
+            990
+          ],
+          "accion": "buscar",
+          "queries": [
+            "abstract grey painting",
+            "grey wash abstract"
+          ],
+          "fuentes": [
+            "aic",
+            "cleveland",
+            "openverse"
+          ]
+        },
+        {
+          "id": "d",
+          "nombre": "rostro / figura blanca con contorno negro",
+          "bbox": [
+            575,
+            25,
+            1240,
+            1215
+          ],
+          "accion": "fabricar",
+          "material": "papel blanco, contorno con tinta china o pincel; usar el original impreso como plantilla"
+        },
+        {
+          "id": "e",
+          "nombre": "sol rojo",
+          "bbox": [
+            1715,
+            270,
+            1910,
+            470
+          ],
+          "accion": "fabricar",
+          "material": "círculo de papel rojo"
+        },
+        {
+          "id": "f",
+          "nombre": "campo rojo texturado (abajo)",
+          "bbox": [
+            610,
+            975,
+            1800,
+            1320
+          ],
+          "accion": "fabricar",
+          "material": "papel pintado con acrílico rojo, raspado"
+        },
+        {
+          "id": "g",
+          "nombre": "bloques de color (rojo, naranja, amarillo, negro)",
+          "bbox": [
+            30,
+            25,
+            2000,
+            1330
+          ],
+          "accion": "fabricar",
+          "material": "papeles pintados o de color, rasgados"
+        },
+        {
+          "id": "h",
+          "nombre": "formas negras alargadas (peces)",
+          "bbox": [
+            1350,
+            1060,
+            1800,
+            1300
+          ],
+          "accion": "fabricar",
+          "material": "papel negro recortado"
+        }
+      ]
+    },
+    {
+      "id": "04_casa_verde",
+      "archivo": "originales/04_casa_verde.jpg",
+      "elementos": [
+        {
+          "id": "a",
+          "nombre": "cielo nublado con sol velado",
+          "bbox": [
+            0,
+            0,
+            2000,
+            400
+          ],
+          "accion": "buscar",
+          "queries": [
+            "overcast sky hazy sun",
+            "sun through clouds haze"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "b",
+          "nombre": "fachada de invernadero / muro de vidrio",
+          "bbox": [
+            20,
+            385,
+            1985,
+            790
+          ],
+          "accion": "buscar",
+          "queries": [
+            "greenhouse glass facade",
+            "industrial glass curtain wall"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "c",
+          "nombre": "textura verde para la casa (musgo / pátina)",
+          "bbox": [
+            985,
+            230,
+            1510,
+            795
+          ],
+          "accion": "buscar",
+          "queries": [
+            "green lichen texture",
+            "moss covered wall"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ],
+          "nota": "imprimir la textura y recortar con forma de casa"
+        },
+        {
+          "id": "d",
+          "nombre": "bloque de concreto bajo la casa",
+          "bbox": [
+            1180,
+            690,
+            1600,
+            1030
+          ],
+          "accion": "buscar",
+          "queries": [
+            "concrete block texture",
+            "weathered concrete"
+          ],
+          "fuentes": [
+            "openverse"
+          ]
+        },
+        {
+          "id": "e",
+          "nombre": "suelo con vegetación",
+          "bbox": [
+            1175,
+            790,
+            1985,
+            1385
+          ],
+          "accion": "buscar",
+          "queries": [
+            "moss heath ground vegetation",
+            "lichen ground cover"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "f",
+          "nombre": "dos figuras sentadas con mantos",
+          "bbox": [
+            365,
+            765,
+            735,
+            1060
+          ],
+          "accion": "buscar",
+          "queries": [
+            "figures wrapped in cloaks seated back view",
+            "monks seated back view"
+          ],
+          "fuentes": [
+            "openverse",
+            "aic"
+          ]
+        },
+        {
+          "id": "g",
+          "nombre": "figura de pie con abrigo oscuro",
+          "bbox": [
+            1770,
+            640,
+            1905,
+            935
+          ],
+          "accion": "buscar",
+          "queries": [
+            "man in long coat walking",
+            "figure dark coat"
+          ],
+          "fuentes": [
+            "openverse"
+          ]
+        },
+        {
+          "id": "h",
+          "nombre": "plataforma / piscina (bandas azul-gris y blanca)",
+          "bbox": [
+            0,
+            770,
+            1180,
+            1360
+          ],
+          "accion": "fabricar",
+          "material": "papel azul grisáceo y papel blanco texturado"
+        }
+      ]
+    },
+    {
+      "id": "05_montana_muro",
+      "archivo": "originales/05_montana_muro.jpg",
+      "elementos": [
+        {
+          "id": "a",
+          "nombre": "cielo tormentoso violeta y rosado",
+          "bbox": [
+            0,
+            0,
+            2000,
+            900
+          ],
+          "accion": "buscar",
+          "queries": [
+            "storm clouds pink sunset",
+            "purple stormy sky dusk"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "b",
+          "nombre": "cerro rocoso",
+          "bbox": [
+            430,
+            430,
+            1995,
+            880
+          ],
+          "accion": "buscar",
+          "queries": [
+            "rocky mountain ridge",
+            "scree slope rock"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "c",
+          "nombre": "muro / fachada blanca con vanos negros",
+          "bbox": [
+            100,
+            820,
+            2000,
+            1135
+          ],
+          "accion": "buscar",
+          "queries": [
+            "white concrete facade horizontal windows",
+            "white marble wall weathered"
+          ],
+          "fuentes": [
+            "wikimedia",
+            "openverse"
+          ]
+        },
+        {
+          "id": "d",
+          "nombre": "piso de asfalto",
+          "bbox": [
+            0,
+            1120,
+            2000,
+            1530
+          ],
+          "accion": "buscar",
+          "queries": [
+            "asphalt texture",
+            "dark asphalt road surface"
+          ],
+          "fuentes": [
+            "openverse",
+            "wikimedia"
+          ]
+        },
+        {
+          "id": "e",
+          "nombre": "cerros lejanos (izq.)",
+          "bbox": [
+            0,
+            955,
+            215,
+            1100
+          ],
+          "accion": "buscar",
+          "queries": [
+            "distant mountains blue haze"
+          ],
+          "fuentes": [
+            "openverse"
+          ]
+        },
+        {
+          "id": "f",
+          "nombre": "placa blanca en V",
+          "bbox": [
+            1160,
+            155,
+            1700,
+            710
+          ],
+          "accion": "fabricar",
+          "material": "cartulina blanca o recorte del mármol de (c)"
+        },
+        {
+          "id": "g",
+          "nombre": "vanos negros",
+          "bbox": [
+            815,
+            905,
+            2000,
+            1130
+          ],
+          "accion": "fabricar",
+          "material": "papel negro mate"
+        }
+      ]
+    }
+  ]
+}
