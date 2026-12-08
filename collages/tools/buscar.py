@@ -13,8 +13,27 @@ POR_FUENTE = 4
 MINIMO = 6
 LICENCIAS_OK = ("cc0", "pdm", "public domain", "by", "cc by", "cc-by", "by-sa", "cc by-sa")
 
-def get(url, binary=False, tries=4):
+_ultimo = {}
+
+def _espera_429(e):
+    """Segundos a esperar según el servidor (Retry-After o el texto de Openverse)."""
+    import re
+    ra = e.headers.get("Retry-After") if e.headers else None
+    if ra and ra.isdigit():
+        return int(ra) + 1
+    try:
+        m = re.search(r"available in (\d+) seconds", e.read().decode("utf8", "ignore"))
+        if m: return int(m.group(1)) + 1
+    except Exception:
+        pass
+    return 30
+
+def get(url, binary=False, tries=10):
+    host = urllib.parse.urlparse(url).netloc
     for i in range(tries):
+        espera = 1.5 - (time.time() - _ultimo.get(host, 0))   # ritmo mínimo por servidor
+        if espera > 0: time.sleep(espera)
+        _ultimo[host] = time.time()
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=40) as r:
@@ -22,10 +41,12 @@ def get(url, binary=False, tries=4):
             return data if binary else json.loads(data)
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and i < tries - 1:
-                time.sleep(15 * (i + 1)); continue
+                t = min(_espera_429(e), 180)
+                print(f"   (esperando {t}s: {host} pide pausa)", flush=True)
+                time.sleep(t); continue
             raise
         except Exception:
-            if i < tries - 1: time.sleep(2); continue
+            if i < tries - 1: time.sleep(3); continue
             raise
 
 def wikimedia(q, n):
@@ -132,12 +153,12 @@ def main():
                 fn = d / f'{i:02d}_{r["fuente"].split("/")[0]}.jpg'
                 for u in (r["preview"], r["original"]):
                     try:
-                        fn.write_bytes(get(u, binary=True, tries=2)); time.sleep(0.5)
+                        fn.write_bytes(get(u, binary=True, tries=6)); time.sleep(0.5)
                         r["archivo"] = str(fn.relative_to(ROOT)); r["n"] = i; ok.append(r); break
                     except Exception as ex:
                         print(f"  ! preview {u[:80]}: {ex}")
             db[key] = ok
-            print(f"{key:28s} {e['nombre'][:45]:45s} {len(ok)} candidatos")
+            print(flush=True, *[f"{key:28s} {e['nombre'][:45]:45s} {len(ok)} candidatos"])
             db_path.write_text(json.dumps(db, ensure_ascii=False, indent=1))
 
 if __name__ == "__main__":
