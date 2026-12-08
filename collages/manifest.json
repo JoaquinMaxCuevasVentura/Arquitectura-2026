@@ -44,7 +44,7 @@
             445,
             1025
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "cholita pollera red",
             "Bolivian woman red manta"
@@ -52,7 +52,8 @@
           "fuentes": [
             "wikimedia",
             "openverse"
-          ]
+          ],
+          "material": "silueta recortada en papel rojo (como el original: la figura es una mancha plana)"
         },
         {
           "id": "c",
@@ -63,7 +64,7 @@
             330,
             1710
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "red manta Bolivian woman standing",
             "cholita red shawl"
@@ -71,7 +72,8 @@
           "fuentes": [
             "wikimedia",
             "openverse"
-          ]
+          ],
+          "material": "silueta recortada en papel rojo"
         },
         {
           "id": "d",
@@ -82,7 +84,7 @@
             505,
             1250
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "morenada red costume",
             "Bolivian dancer red"
@@ -90,7 +92,8 @@
           "fuentes": [
             "wikimedia",
             "openverse"
-          ]
+          ],
+          "material": "silueta recortada en papel rojo/rosado"
         },
         {
           "id": "e",
@@ -141,7 +144,7 @@
             1230,
             1270
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "plastic basins market Bolivia",
             "Mercado La Paz plastic"
@@ -149,7 +152,8 @@
           "fuentes": [
             "wikimedia",
             "openverse"
-          ]
+          ],
+          "material": "dos palanganas: recorte de papel o foto propia de un mercado"
         },
         {
           "id": "h",
@@ -238,7 +242,7 @@
             1760,
             1300
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "rock drawing graphite",
             "boulder study drawing"
@@ -246,7 +250,8 @@
           "fuentes": [
             "aic",
             "cleveland"
-          ]
+          ],
+          "material": "dibujo a grafito de masas de roca sobre papel blanco"
         },
         {
           "id": "m",
@@ -257,7 +262,7 @@
             745,
             1300
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "turquoise painted wall Bolivia",
             "El Alto cholet interior"
@@ -265,7 +270,8 @@
           "fuentes": [
             "wikimedia",
             "openverse"
-          ]
+          ],
+          "material": "papel pintado turquesa (acrílico o acuarela)"
         },
         {
           "id": "n",
@@ -316,7 +322,7 @@
             1370,
             1535
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "concrete wall La Paz street",
             "El Alto street wall"
@@ -324,7 +330,8 @@
           "fuentes": [
             "wikimedia",
             "openverse"
-          ]
+          ],
+          "material": "cartulina gris, con plegado para dar la rampa"
         },
         {
           "id": "q",
@@ -335,7 +342,7 @@
             1065,
             1615
           ],
-          "accion": "buscar",
+          "accion": "fabricar",
           "queries": [
             "red hood Bolivia festival",
             "pollera red back view"
@@ -343,7 +350,8 @@
           "fuentes": [
             "wikimedia",
             "openverse"
-          ]
+          ],
+          "material": "silueta recortada en papel rojo"
         },
         {
           "id": "r",
