@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "candidatos"
 UA = "CollageResearch/0.1 (educational art project; python-urllib)"
-POR_FUENTE = 4
+POR_FUENTE = 6
 MINIMO = 6
 LICENCIAS_OK = ("cc0", "pdm", "public domain", "by", "cc by", "cc-by", "by-sa", "cc by-sa")
 
@@ -145,7 +145,7 @@ def main():
                             vistos.add(r["original"]); r["query"] = q; cands.append(r)
                     except Exception as ex:
                         print(f"  ! {f} '{q}': {ex}")
-                    time.sleep(2)
+                    if len(cands) >= MINIMO: break
                 if len(cands) >= MINIMO: break
             d = OUT / c["id"] / e["id"]; d.mkdir(parents=True, exist_ok=True)
             ok = []
