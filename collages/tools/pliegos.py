@@ -30,12 +30,15 @@ GAP = 6 * mm
 
 def descargar(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for i in range(4):
+    for i in range(8):
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=120) as r:
                 return r.read()
+        except urllib.error.HTTPError as e:
+            ra = e.headers.get("Retry-After") if e.headers else None
+            time.sleep(int(ra) + 1 if ra and ra.isdigit() else 15 * (i + 1))
         except Exception:
-            time.sleep(4 * (i + 1))
+            time.sleep(5 * (i + 1))
     raise RuntimeError(url)
 
 def wikimedia_ancho(url_original, ancho):

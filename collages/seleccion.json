@@ -6,5 +6,8 @@
  "01_seccion_rojo/j": 3,
  "01_seccion_rojo/k": 6,
  "01_seccion_rojo/n": 2,
- "01_seccion_rojo/o": 2
+ "01_seccion_rojo/o": 2,
+ "02_hangar_prisma/a": 6,
+ "02_hangar_prisma/b": "ref",
+ "02_hangar_prisma/c": 4
 }
