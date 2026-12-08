@@ -270,5 +270,92 @@
    "archivo": "candidatos/01_seccion_rojo/c/05_wikimedia.jpg",
    "n": 5
   }
- ]
+ ],
+ "01_seccion_rojo/d": [
+  {
+   "fuente": "openverse/flickr",
+   "titulo": "Flamenco summer",
+   "preview": "https://api.openverse.org/v1/images/0a47d3a8-a241-40a2-b2ad-1cf34484b17a/thumb/",
+   "original": "https://live.staticflickr.com/4154/5415039990_c77b825a91_b.jpg",
+   "ancho": 1024,
+   "alto": 906,
+   "licencia": "by 2.0",
+   "autor": "katmary",
+   "pagina": "https://www.flickr.com/photos/25387126@N06/5415039990",
+   "query": "red dress woman dancer",
+   "archivo": "candidatos/01_seccion_rojo/d/01_openverse.jpg",
+   "n": 1
+  },
+  {
+   "fuente": "openverse/flickr",
+   "titulo": "Indian dancer clothing",
+   "preview": "https://api.openverse.org/v1/images/678637e1-d74d-4cf2-a1a9-df4533edece9/thumb/",
+   "original": "https://live.staticflickr.com/7352/10225262993_f56c8ea044_b.jpg",
+   "ancho": 1024,
+   "alto": 683,
+   "licencia": "by 2.0",
+   "autor": "kevin dooley",
+   "pagina": "https://www.flickr.com/photos/12836528@N00/10225262993",
+   "query": "red dress woman dancer",
+   "archivo": "candidatos/01_seccion_rojo/d/02_openverse.jpg",
+   "n": 2
+  },
+  {
+   "fuente": "openverse/flickr",
+   "titulo": "Tango Dance Passion",
+   "preview": "https://api.openverse.org/v1/images/7fefaf1c-785e-43f4-880d-4b24ede05346/thumb/",
+   "original": "https://live.staticflickr.com/3837/15227654762_ff88fb47d9_b.jpg",
+   "ancho": 713,
+   "alto": 1024,
+   "licencia": "pdm 1.0",
+   "autor": "moonjazz",
+   "pagina": "https://www.flickr.com/photos/8398907@N02/15227654762",
+   "query": "red dress woman dancer",
+   "archivo": "candidatos/01_seccion_rojo/d/03_openverse.jpg",
+   "n": 3
+  },
+  {
+   "fuente": "openverse/flickr",
+   "titulo": "Hot Spanish Blood",
+   "preview": "https://api.openverse.org/v1/images/dae795b1-2d9a-4a2e-bf9d-ae3b94b46153/thumb/",
+   "original": "https://live.staticflickr.com/3175/2631197019_9109a96dd7.jpg",
+   "ancho": 334,
+   "alto": 500,
+   "licencia": "by 2.0",
+   "autor": "Yuliya Libkina",
+   "pagina": "https://www.flickr.com/photos/11423417@N03/2631197019",
+   "query": "red dress woman dancer",
+   "archivo": "candidatos/01_seccion_rojo/d/04_openverse.jpg",
+   "n": 4
+  },
+  {
+   "fuente": "openverse/flickr",
+   "titulo": "Tibetan Woman wearing a red silk dress, white mala, khata, sunglasses, with offerings, Tharlam Monastery Courtyard, Boudha, Kathmandu, Nepal",
+   "preview": "https://api.openverse.org/v1/images/30c516eb-bd28-4d29-96fe-b9a37c7e3123/thumb/",
+   "original": "https://live.staticflickr.com/3210/3123897042_c522f5b926_b.jpg",
+   "ancho": 681,
+   "alto": 1024,
+   "licencia": "by 2.0",
+   "autor": "Wonderlane",
+   "pagina": "https://www.flickr.com/photos/71401718@N00/3123897042",
+   "query": "red silk dress",
+   "archivo": "candidatos/01_seccion_rojo/d/05_openverse.jpg",
+   "n": 5
+  },
+  {
+   "fuente": "openverse/flickr",
+   "titulo": "Red Silk Dress",
+   "preview": "https://api.openverse.org/v1/images/ff158469-3a88-4de8-98ae-3d3c29ca4266/thumb/",
+   "original": "https://live.staticflickr.com/5086/29440731564_9745090a09_b.jpg",
+   "ancho": 1024,
+   "alto": 576,
+   "licencia": "by 2.0",
+   "autor": "Tom Hilton",
+   "pagina": "https://www.flickr.com/photos/54259492@N00/29440731564",
+   "query": "red silk dress",
+   "archivo": "candidatos/01_seccion_rojo/d/07_openverse.jpg",
+   "n": 7
+  }
+ ],
+ "01_seccion_rojo/e": []
 }

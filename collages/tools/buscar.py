@@ -1,5 +1,5 @@
 """Busca candidatos con licencia abierta para cada elemento 'buscar' del manifest.
-Uso: python3 tools/buscar.py [collage_id ...]
+Uso: python3 tools/buscar.py [collage_id ...] [--faltantes]  (--faltantes: solo elementos con < 3 candidatos)
 Salida: candidatos/<collage>/<elemento>/*.jpg (vistas previas) + candidatos/candidatos.json
 Fuentes: Wikimedia Commons, Openverse, Art Institute of Chicago, Cleveland Museum of Art.
 """
@@ -22,7 +22,7 @@ def get(url, binary=False, tries=4):
             return data if binary else json.loads(data)
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and i < tries - 1:
-                time.sleep(5 * (i + 1)); continue
+                time.sleep(15 * (i + 1)); continue
             raise
         except Exception:
             if i < tries - 1: time.sleep(2); continue
@@ -80,6 +80,7 @@ def cleveland(q, n):
                     "pagina": r.get("url")})
     return res
 
+SOLO_FALTANTES = False
 FUENTES = {"wikimedia": wikimedia, "openverse": openverse, "aic": aic, "cleveland": cleveland}
 
 def licencia_ok(lic):
@@ -88,7 +89,9 @@ def licencia_ok(lic):
 
 def main():
     m = json.loads((ROOT / "manifest.json").read_text())
-    filtro = set(sys.argv[1:])
+    global SOLO_FALTANTES
+    SOLO_FALTANTES = "--faltantes" in sys.argv
+    filtro = {a for a in sys.argv[1:] if not a.startswith("--")}
     db_path = OUT / "candidatos.json"
     db = json.loads(db_path.read_text()) if db_path.exists() else {}
     for c in m["collages"]:
@@ -96,6 +99,7 @@ def main():
         for e in c["elementos"]:
             if e["accion"] != "buscar": continue
             key = f'{c["id"]}/{e["id"]}'
+            if SOLO_FALTANTES and len(db.get(key, [])) >= 3: continue
             cands, vistos = [], set()
             for q in e["queries"]:
                 for f in e["fuentes"]:
@@ -111,11 +115,12 @@ def main():
             ok = []
             for i, r in enumerate(cands, 1):
                 fn = d / f'{i:02d}_{r["fuente"].split("/")[0]}.jpg'
-                try:
-                    fn.write_bytes(get(r["preview"], binary=True)); time.sleep(0.5); r["archivo"] = str(fn.relative_to(ROOT)); r["n"] = i
-                    ok.append(r)
-                except Exception as ex:
-                    print(f"  ! preview {r['preview'][:80]}: {ex}")
+                for u in (r["preview"], r["original"]):
+                    try:
+                        fn.write_bytes(get(u, binary=True, tries=2)); time.sleep(0.5)
+                        r["archivo"] = str(fn.relative_to(ROOT)); r["n"] = i; ok.append(r); break
+                    except Exception as ex:
+                        print(f"  ! preview {u[:80]}: {ex}")
             db[key] = ok
             print(f"{key:28s} {e['nombre'][:45]:45s} {len(ok)} candidatos")
             db_path.write_text(json.dumps(db, ensure_ascii=False, indent=1))
