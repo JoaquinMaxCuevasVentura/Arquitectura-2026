@@ -6,6 +6,18 @@ imágenes reales con licencia abierta, impresas en A4 y recortadas.
 > Las imágenes generadas por IA no tienen "originales": sus elementos se sintetizaron.
 > Lo que se busca aquí son **sustitutos equivalentes** en repositorios abiertos.
 
+## Retórica de cada collage (propuesta, editable en `manifest.json`)
+
+El material base es arquitectura y arte de Bolivia; se complementa con elementos compatibles.
+
+| Collage | Retórica |
+|---|---|
+| 01 | **Corte de la casa popular andina**: la vivienda autoconstruida de El Alto / La Paz en sección: tienda, patio de lavado, azotea con fierros en espera, mercado |
+| 02 | **El monolito en la nave**: una pieza de Tiwanaku en una nave industrial; el arco de acero oxidado cita la Puerta del Sol con material minero |
+| 03 | **La máscara**: el rostro con cuernos como máscara de Diablada (Oruro) sobre pintura colonial y paisaje altiplánico |
+| 04 | **La carpa solar**: invernadero altiplánico, casa de adobe vestida de yareta, Salar con agua, mujeres con manta |
+| 05 | **El cerro que se come la arquitectura**: el Cerro Rico de Potosí avanzando sobre un edificio moderno |
+
 ## Estructura
 
 | Carpeta / archivo | Qué es |
@@ -47,7 +59,18 @@ Solo se aceptan CC0, dominio público, CC BY y CC BY-SA (se excluyen NC y ND).
 Las obras CC BY / BY-SA requieren citar al autor si el collage se expone o publica;
 la última página de cada PDF reúne esas atribuciones.
 
-- Wikimedia Commons — https://commons.wikimedia.org
+- Wikimedia Commons — https://commons.wikimedia.org — la fuente principal de material boliviano
+  (p. ej. *Cultural heritage monuments in Bolivia*, ~14.600 fotos de Wiki Loves Monuments; *Tiwanaku*; *Masks of Bolivia*; *Markets in Bolivia*)
+- Library of Congress, HABS/HAER — https://www.loc.gov/pictures/collection/hh/ — fotos y planos de arquitectura, dominio público
 - Openverse — https://openverse.org
 - Art Institute of Chicago (dominio público) — https://www.artic.edu/open-access
 - Cleveland Museum of Art (CC0) — https://www.clevelandart.org/open-access
+
+### Archivos bolivianos para consulta manual
+
+No tienen API ni licencias abiertas declaradas. Sirven como referencia; para imprimir y exponer
+conviene pedir permiso o verificar los términos de uso.
+
+- Archivo Histórico Digital de La Paz (GAMLP) — https://archivohistorico.lapaz.bo — fotos de Julio Cordero (1825–1950) y Gastón Velasco
+- Archivo y Biblioteca Nacionales de Bolivia (Sucre) — https://www.archivoybibliotecanacionales.org.bo
+- Fundación Cultural del Banco Central de Bolivia — archivos fotográficos en digitalización

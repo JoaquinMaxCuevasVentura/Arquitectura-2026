@@ -124,7 +124,7 @@ def main():
                             vistos.add(r["original"]); r["query"] = q; cands.append(r)
                     except Exception as ex:
                         print(f"  ! {f} '{q}': {ex}")
-                    time.sleep(1)
+                    time.sleep(2)
                 if len(cands) >= MINIMO: break
             d = OUT / c["id"] / e["id"]; d.mkdir(parents=True, exist_ok=True)
             ok = []
