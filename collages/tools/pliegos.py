@@ -191,7 +191,8 @@ def main():
                 lineas.append(f'[{e["id"]}] {e["nombre"]} - {w / mm:.0f} x {h / mm:.0f} mm')
         lineas += ["", "FUENTES Y LICENCIAS"]
         for e, r in fuentes:
-            autor = "".join(ch for ch in (r.get("autor") or "")[:60] if ch not in "<>")
+            import re, html
+            autor = html.unescape(re.sub(r"<[^>]+>", "", r.get("autor") or "")).strip()[:60]
             lineas.append(f'[{e["id"]}] {r["titulo"][:70]} - {autor} - {r["licencia"]} - {r["fuente"]}')
             lineas.append(f'      {r.get("pagina") or r["original"]}')
         y = A4[1] - MARGEN
