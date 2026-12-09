@@ -28,6 +28,16 @@ SANGRADO = 0.12      # 12 % extra por lado, para tener margen al recortar
 MARGEN = 8 * mm
 GAP = 6 * mm
 
+
+def cargar_candidatos():
+    """candidatos.json (buscar.py) + libros.json (libros_ia.py, candidatos n >= 101)."""
+    db = json.loads((ROOT / "candidatos" / "candidatos.json").read_text())
+    lib = ROOT / "candidatos" / "libros.json"
+    if lib.exists():
+        for k, v in json.loads(lib.read_text()).items():
+            db.setdefault(k, []).extend(v)
+    return db
+
 def descargar(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for i in range(8):
@@ -91,7 +101,7 @@ def etiqueta(c, x, y, txt, size=7):
 
 def main():
     m = json.loads((ROOT / "manifest.json").read_text())
-    db = json.loads((ROOT / "candidatos" / "candidatos.json").read_text())
+    db = cargar_candidatos()
     sel_path = ROOT / "seleccion.json"
     sel = json.loads(sel_path.read_text()) if sel_path.exists() else {}
     OUT.mkdir(exist_ok=True)

@@ -13,6 +13,16 @@ CELDA, ALTO_TXT, FILAS_POR_HOJA, MAX_CAND = 300, 44, 6, 8
 f_big = ImageFont.load_default(size=22)
 f_small = ImageFont.load_default(size=15)
 
+
+def cargar_candidatos():
+    """candidatos.json (buscar.py) + libros.json (libros_ia.py, candidatos n >= 101)."""
+    db = json.loads((ROOT / "candidatos" / "candidatos.json").read_text())
+    lib = ROOT / "candidatos" / "libros.json"
+    if lib.exists():
+        for k, v in json.loads(lib.read_text()).items():
+            db.setdefault(k, []).extend(v)
+    return db
+
 def miniatura(path_or_img, size=CELDA):
     im = path_or_img if isinstance(path_or_img, Image.Image) else Image.open(path_or_img)
     im = ImageOps.exif_transpose(im).convert("RGB")
@@ -23,7 +33,7 @@ def miniatura(path_or_img, size=CELDA):
 
 def main():
     m = json.loads((ROOT / "manifest.json").read_text())
-    db = json.loads((ROOT / "candidatos" / "candidatos.json").read_text())
+    db = cargar_candidatos()
     filtro = set(sys.argv[1:])
     for c in m["collages"]:
         if filtro and c["id"] not in filtro: continue

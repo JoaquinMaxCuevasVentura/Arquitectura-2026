@@ -1,2 +1,3 @@
-candidatos/
+candidatos/*
+!candidatos/libros.json
 __pycache__/
