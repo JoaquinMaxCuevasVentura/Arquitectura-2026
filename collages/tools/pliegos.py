@@ -46,22 +46,18 @@ def descargar(url):
                 return r.read()
         except urllib.error.HTTPError as e:
             ra = e.headers.get("Retry-After") if e.headers else None
-            if e.code in (403, 404) or i >= 4: raise
+            if e.code in (403, 404) or i >= 2: raise
             time.sleep(min(int(ra) + 1 if ra and ra.isdigit() else 15 * (i + 1), 120))
         except Exception:
             time.sleep(5 * (i + 1))
     raise RuntimeError(url)
 
 def wikimedia_ancho(url_original, ancho):
-    """URL de miniatura estándar de Commons (anchos permitidos por Wikimedia)."""
+    """URL de miniatura estándar de Commons, armada sin llamar a la API (anchos permitidos por Wikimedia)."""
     estandar = [1280, 1920, 2560, 3840]
     w = next((s for s in estandar if s >= ancho), estandar[-1])
-    titulo = urllib.parse.unquote(url_original.rsplit("/", 1)[1])
-    p = {"action": "query", "format": "json", "titles": "File:" + titulo, "prop": "imageinfo",
-         "iiprop": "url", "iiurlwidth": w}
-    d = json.loads(descargar("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
-    pg = next(iter(d["query"]["pages"].values()))
-    return pg["imageinfo"][0].get("thumburl") or url_original
+    base, nombre = url_original.split("?")[0].rsplit("/", 1)
+    return base.replace("/commons/", "/commons/thumb/", 1) + f"/{nombre}/{w}px-{nombre}"
 
 def imagen_alta(cand, px_necesarios, key, caja_px=None):
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -78,7 +74,7 @@ def imagen_alta(cand, px_necesarios, key, caja_px=None):
     if cand["fuente"] == "wikimedia" and (cand.get("ancho") or 0) > px_necesarios:
         try: urls.append(wikimedia_ancho(cand["original"], px_necesarios))
         except Exception: pass
-    urls += [cand["original"], cand["preview"]]
+    urls.append(cand["original"])
     for u in urls:
         try:
             im = Image.open(io.BytesIO(descargar(u)))
