@@ -63,7 +63,7 @@ def wikimedia_ancho(url_original, ancho):
     pg = next(iter(d["query"]["pages"].values()))
     return pg["imageinfo"][0].get("thumburl") or url_original
 
-def imagen_alta(cand, px_necesarios, key):
+def imagen_alta(cand, px_necesarios, key, caja_px=None):
     CACHE.mkdir(parents=True, exist_ok=True)
     fn = CACHE / (key.replace("/", "_") + f'_{cand["n"]}.jpg')
     if fn.exists():
@@ -71,7 +71,8 @@ def imagen_alta(cand, px_necesarios, key):
     local = ROOT / cand.get("archivo", "_")
     if local.is_file():
         im = ImageOps.exif_transpose(Image.open(local)).convert("RGB")
-        if max(im.size) * 1.5 >= px_necesarios:   # la vista previa ya da >= 200 dpi
+        cw, ch = caja_px or (px_necesarios, px_necesarios)
+        if min(im.width / cw, im.height / ch) * 1.5 >= 1:   # la vista previa ya da >= 200 dpi
             im.save(fn, quality=92); return im
     urls = []
     if cand["fuente"] == "wikimedia" and (cand.get("ancho") or 0) > px_necesarios:
@@ -172,7 +173,7 @@ def main():
             bw, bh = max(bw * k, w), max(bh * k, h)
             px = max(bw, bh) / 72 * DPI
             print(f'  {key}: {w / mm:.0f}x{h / mm:.0f} mm, candidato {n} ({cand["fuente"]})')
-            im = imagen_alta(cand, int(px), key)
+            im = imagen_alta(cand, int(px), key, (bw / 72 * DPI, bh / 72 * DPI))
             res = min(im.width / (bw / 72), im.height / (bh / 72))
             img = cubrir(im, bw / 72 * DPI, bh / 72 * DPI)
             if "grises" in e.get("nota", ""):
