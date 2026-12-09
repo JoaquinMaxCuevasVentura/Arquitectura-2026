@@ -9,8 +9,10 @@
  "01_seccion_rojo/o": 2,
  "02_hangar_prisma/a": 3,
  "02_hangar_prisma/b": "ref",
- "02_hangar_prisma/c": 4,
- "03_rostro_abstracto/a": 1,
- "03_rostro_abstracto/b": 7,
- "03_rostro_abstracto/c": 3
+ "02_hangar_prisma/c": 101,
+ "03_rostro_abstracto/a": 102,
+ "03_rostro_abstracto/b": 101,
+ "03_rostro_abstracto/c": 3,
+ "04_casa_verde/f": 101,
+ "05_montana_muro/b": 101
 }
