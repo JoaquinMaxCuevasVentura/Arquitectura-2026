@@ -46,7 +46,8 @@ def descargar(url):
                 return r.read()
         except urllib.error.HTTPError as e:
             ra = e.headers.get("Retry-After") if e.headers else None
-            time.sleep(int(ra) + 1 if ra and ra.isdigit() else 15 * (i + 1))
+            if e.code in (403, 404) or i >= 4: raise
+            time.sleep(min(int(ra) + 1 if ra and ra.isdigit() else 15 * (i + 1), 120))
         except Exception:
             time.sleep(5 * (i + 1))
     raise RuntimeError(url)
@@ -67,6 +68,11 @@ def imagen_alta(cand, px_necesarios, key):
     fn = CACHE / (key.replace("/", "_") + f'_{cand["n"]}.jpg')
     if fn.exists():
         return Image.open(fn)
+    local = ROOT / cand.get("archivo", "_")
+    if local.is_file():
+        im = ImageOps.exif_transpose(Image.open(local)).convert("RGB")
+        if max(im.size) * 1.5 >= px_necesarios:   # la vista previa ya da >= 200 dpi
+            im.save(fn, quality=92); return im
     urls = []
     if cand["fuente"] == "wikimedia" and (cand.get("ancho") or 0) > px_necesarios:
         try: urls.append(wikimedia_ancho(cand["original"], px_necesarios))
@@ -80,6 +86,9 @@ def imagen_alta(cand, px_necesarios, key):
             return im
         except Exception as ex:
             print(f"   (no se pudo {u[:70]}: {ex})")
+    if local.is_file():
+        print("   (uso la vista previa local)")
+        return ImageOps.exif_transpose(Image.open(local)).convert("RGB")
     raise RuntimeError(f"sin imagen para {key}")
 
 def cubrir(im, w_px, h_px):
