@@ -14,5 +14,13 @@
  "03_rostro_abstracto/b": 101,
  "03_rostro_abstracto/c": 3,
  "04_casa_verde/f": 101,
- "05_montana_muro/b": 101
+ "05_montana_muro/b": 101,
+ "04_casa_verde/a": 3,
+ "04_casa_verde/b": 6,
+ "04_casa_verde/c": 2,
+ "04_casa_verde/d": 1,
+ "04_casa_verde/e": 4,
+ "05_montana_muro/a": 1,
+ "05_montana_muro/c": 1,
+ "05_montana_muro/d": 1
 }
