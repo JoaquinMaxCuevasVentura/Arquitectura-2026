@@ -25,14 +25,14 @@
      ],
      "accion": "buscar",
      "queries": [
-      "Cecilio Guzmán de Rojas",
-      "Arturo Borda painting",
-      "Altiplano landscape painting"
+      "Tupiza quebrada cerros colores",
+      "Quebrada de Palala Tupiza",
+      "Serranía colores Bolivia",
+      "Melchor María Mercado"
      ],
      "fuentes": [
       "wikimedia",
-      "aic",
-      "cleveland"
+      "openverse"
      ]
     },
     {
@@ -364,8 +364,11 @@
      ],
      "accion": "buscar",
      "queries": [
-      "Bolivian woman washing basin",
-      "chola washing clothes"
+      "mujer lavando ropa Bolivia",
+      "lavandera Bolivia",
+      "washing clothes Bolivia",
+      "woman washing laundry Peru Andes",
+      "Bolivian woman washing basin"
      ],
      "fuentes": [
       "wikimedia",
