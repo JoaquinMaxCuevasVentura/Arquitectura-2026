@@ -57,7 +57,10 @@ def wikimedia_ancho(url_original, ancho):
     estandar = [1280, 1920, 2560, 3840]
     w = next((s for s in estandar if s >= ancho), estandar[-1])
     base, nombre = url_original.split("?")[0].rsplit("/", 1)
-    return base.replace("/commons/", "/commons/thumb/", 1) + f"/{nombre}/{w}px-{nombre}"
+    ext = nombre.rsplit(".", 1)[-1].lower()
+    miniatura = {"tif": f"lossy-page1-{w}px-{nombre}.jpg", "tiff": f"lossy-page1-{w}px-{nombre}.jpg",
+                 "svg": f"{w}px-{nombre}.png"}.get(ext, f"{w}px-{nombre}")
+    return base.replace("/commons/", "/commons/thumb/", 1) + f"/{nombre}/{miniatura}"
 
 def imagen_alta(cand, px_necesarios, key, caja_px=None):
     CACHE.mkdir(parents=True, exist_ok=True)
