@@ -1,12 +1,12 @@
 # Jayri · diseño industrial y optomecánica
 
-Antes de proponer un cambio, leer [`concepto/marco.md`](concepto/marco.md). El encargo vigente está en [`encargo_codex.md`](encargo_codex.md). Cada decisión de diseño tiene que responder a una de sus nueve decisiones, o declarar que no lo hace. Lo que se cambió de P1 a P2, y por qué, está en [`revision_codex.md`](revision_codex.md).
+Antes de proponer un cambio, leer [`concepto/marco.md`](concepto/marco.md). El encargo vigente está en [`encargo_codex.md`](archivo/encargo_codex.md). Cada decisión de diseño tiene que responder a una de sus nueve decisiones, o declarar que no lo hace. Lo que se cambió de P1 a P2, y por qué, está en [`revision_codex.md`](archivo/revision_codex.md).
 
 Estas instrucciones se aplican a la carpeta de la cámara. Abrir esta carpeta como proyecto de Codex permite descubrir sus skills en `.agents/skills/`.
 
 ## Qué se diseña
 
-Jayri debe poder cargarse a oscuras y usarse sobre trípode para obtener dos negativos comparables de una fachada. La forma sale de las cuatro referencias de Joaco, leídas en [`jayri/referencias.md`](jayri/referencias.md):
+Jayri debe poder cargarse a oscuras y usarse sobre trípode para obtener dos negativos comparables de una fachada. La forma sale de las cuatro referencias de Joaco, leídas en [`jayri/referencias.md`](archivo/jayri/referencias.md):
 
 1. **El bloque de aluminio:** un volumen continuo de aristas blandas, con un rehundido.
 2. **El cuerpo negro de cine:** núcleo oscuro, tornillos Allen visibles, estrías, pomo moleteado y tapa concéntrica.

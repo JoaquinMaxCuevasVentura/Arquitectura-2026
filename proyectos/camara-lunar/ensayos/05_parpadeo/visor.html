@@ -25,6 +25,9 @@
   select, button, input[type=file] { width:100%; background:#2a2a28; color:var(--tinta); border:1px solid #444; padding:6px; }
   button { cursor:pointer; }
   button.activo { background:var(--acento); color:#111; }
+  .archivo { cursor:pointer; } .archivo span { flex:1; padding:6px; background:#2a2a28; border:1px solid #444; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .archivo:focus-within span { outline:2px solid var(--acento); }
+  label.archivo > input { position:absolute; opacity:0; width:1px; height:1px; flex:none; }
   .fila { display:flex; gap:8px; }
   output { min-width:50px; flex:none; text-align:right; color:var(--acento); font-variant-numeric:tabular-nums; }
   small { color:var(--tenue); }
@@ -42,8 +45,8 @@
     <fieldset>
       <legend>Imágenes</legend>
       <label>Par incluido <select id="par"></select></label>
-      <label>A <input type="file" id="archivoA" accept="image/*"></label>
-      <label>B <input type="file" id="archivoB" accept="image/*"></label>
+      <label class="archivo">Imagen A <span id="nombreA">elegir…</span><input type="file" id="archivoA" accept="image/*"></label>
+      <label class="archivo">Imagen B <span id="nombreB">elegir…</span><input type="file" id="archivoB" accept="image/*"></label>
       <small>También puedes arrastrar dos imágenes sobre el lienzo.</small>
     </fieldset>
     <fieldset>
@@ -151,8 +154,8 @@ function cuadro(ahora) {
 // Controles
 PARES.forEach((p, i) => $("par").add(new Option(p.nombre, i)));
 $("par").onchange = (e) => elegirPar(+e.target.value);
-$("archivoA").onchange = async (e) => { if (e.target.files[0]) { estado.A = await desdeArchivo(e.target.files[0]); ajustarLienzo(); } };
-$("archivoB").onchange = async (e) => { if (e.target.files[0]) { estado.B = await desdeArchivo(e.target.files[0]); } };
+$("archivoA").onchange = async (e) => { if (e.target.files[0]) { $("nombreA").textContent = e.target.files[0].name; estado.A = await desdeArchivo(e.target.files[0]); ajustarLienzo(); } };
+$("archivoB").onchange = async (e) => { if (e.target.files[0]) { $("nombreB").textContent = e.target.files[0].name; estado.B = await desdeArchivo(e.target.files[0]); } };
 lienzo.ondragover = (e) => e.preventDefault();
 lienzo.ondrop = async (e) => {
   e.preventDefault();

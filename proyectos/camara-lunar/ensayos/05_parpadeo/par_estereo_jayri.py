@@ -6,7 +6,7 @@ distancia a la cámara, la regla habitual para el estéreo. Alternadas en el
 visor, las dos imágenes fijas dan volumen sin movimiento.
 
 Uso, con Blender 4.3 (o el módulo bpy):
-    blender --background --python par_estereo_jayri.py -- ../../jayri/prototipo/fabricacion.zip pares/
+    blender --background --python par_estereo_jayri.py -- ../../archivo/jayri/prototipo/fabricacion.zip pares/
 """
 import math
 import sys

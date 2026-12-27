@@ -1,0 +1,12 @@
+Placa M3. Domingo 7 de febrero de 2027, 00:00, hora de Bolivia.
+SIMULACIÓN: esta toma no se hizo.
+Lugar: cerca de La Paz, 16,4957° S, 68,1336° O, a 3.647 m.
+Miras al sur, a 180° del norte verdadero.
+Cámara inclinada 60° hacia abajo: el cuadro va de 84° bajo el horizonte a 24° bajo él.
+Luna: jayri, luna nueva, iluminada al 0 %.
+La luna está 56° bajo el horizonte, dentro del cuadro. Se la dibuja a través de la tierra.
+El sol está 56° bajo el horizonte, dentro del cuadro. Se lo dibuja a través de la tierra.
+La plata: Cerro Rico, a 429 km al sudeste, fuera del cuadro, 36° a la izquierda, detrás del horizonte.
+El litio: Salar de Uyuni, a 410 km al sur, fuera del cuadro, 9° a la izquierda, detrás del horizonte.
+Litio: la capa violeta se calculó con la corriente de un servidor, porque es una muestra.
+Notas: la cámara mira al suelo, hacia el sol y la luna nueva

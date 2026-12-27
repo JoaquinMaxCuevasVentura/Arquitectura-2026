@@ -1,6 +1,6 @@
 # Interacciones análogo-digitales posibles con Jayri
 
-Fecha: 30-11-2026. Son ideas para la cámara única ([P5](../jayri/unica/README.md)), ordenadas por el momento de la toma en que ocurren. Todas respetan la regla del proyecto: la plata y el cálculo no se mezclan solos; si se juntan, lo decide la mano. Cada idea indica qué hace la mano, qué hace la máquina, qué tan difícil es y con qué parte del [marco](marco.md) conversa. Las marcadas ★ son las recomendadas para probar primero.
+Fecha: 30-11-2026. Son ideas para la cámara única ([P5](../archivo/jayri/unica/README.md)), ordenadas por el momento de la toma en que ocurren. Todas respetan la regla del proyecto: la plata y el cálculo no se mezclan solos; si se juntan, lo decide la mano. Cada idea indica qué hace la mano, qué hace la máquina, qué tan difícil es y con qué parte del [marco](marco.md) conversa. Las marcadas ★ son las recomendadas para probar primero.
 
 ## Antes de la toma: apuntar sin ver
 

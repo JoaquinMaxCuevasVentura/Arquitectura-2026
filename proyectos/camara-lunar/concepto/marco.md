@@ -24,7 +24,7 @@ La pregunta que la cámara puede responder con objetos, y no con discurso, es co
 
 *Tesis: geología de los medios (Potosí y Uyuni).*
 
-La idea inicial era un solo cuerpo con dos respaldos. No funciona, porque sin lente la máscara tiene que estar a 1–2 mm del sensor. Se probó entonces un cuerpo hermano con sensor ([L1, archivado](../jayri/digital/L1_sin_lente/README.md)), pero eso era rehacer una cámara digital. La forma que quedó viene de una propuesta de Joaco, la **cámara de dos capas** o de esgrafiado ([Jayri de litio](../jayri/digital/README.md)):
+La idea inicial era un solo cuerpo con dos respaldos. No funciona, porque sin lente la máscara tiene que estar a 1–2 mm del sensor. Se probó entonces un cuerpo hermano con sensor ([L1, archivado](../archivo/jayri/digital/L1_sin_lente/README.md)), pero eso era rehacer una cámara digital. La forma que quedó viene de una propuesta de Joaco, la **cámara de dos capas** o de esgrafiado ([Jayri de litio](../archivo/jayri/digital/README.md)):
 
 - **Abajo, lo hallado:** una huella pobre del lugar. Puede ser el negativo de plata del P3 o el ojo de doce píxeles de la cámara de litio.
 - **Encima, la propuesta de la máquina:** lo que la máquina supone que hay ahí, calculado sin luz (terreno, cumbres, sol y luna, rumbo de la plata y del litio). Va en línea punteada violeta sobre una capa opaca.
@@ -32,9 +32,9 @@ La idea inicial era un solo cuerpo con dos respaldos. No funciona, porque sin le
 
 Una cámara y un algoritmo aplanan en una sola superficie lo que registró la luz y lo que impuso el cálculo. Aquí las dos capas se fabrican por separado, en la misma geometría y con marcas de registro, y nunca se mezclan solas.
 
-Después Joaco propuso el paso siguiente: **una sola cámara** ([P5](../jayri/unica/README.md)). La plata y el litio quedan en el mismo cuerpo y hacen sus capas en la misma toma: el estenopo expone el papel y la imprenta de abajo saca la tira violeta. El litio está en la base, a la vista de la cuenta geológica.
+Después Joaco propuso el paso siguiente: **una sola cámara** ([P5](../archivo/jayri/unica/README.md)). La plata y el litio quedan en el mismo cuerpo y hacen sus capas en la misma toma: el estenopo expone el papel y la imprenta de abajo saca la tira violeta. El litio está en la base, a la vista de la cuenta geológica.
 
-Al final Joaco eligió la [P6](../jayri/p6/README.md): la cámara es solo de plata, sin impresora ni electrónica. El cálculo de la máquina se hace después, con los datos anotados de la toma, y la mano lo pasa a la placa y lo raspa. El litio queda fuera de la cámara.
+Al final Joaco eligió la [P6](../archivo/jayri/p6_primera/README.md): la cámara es solo de plata, sin impresora ni electrónica. El cálculo de la máquina se hace después, con los datos anotados de la toma, y la mano lo pasa a la placa y lo raspa. El litio queda fuera de la cámara.
 
 Cada prototipo lleva además una **cuenta geológica**: qué material tiene cada pieza, de qué mineral viene y si su origen se conoce. Están el PETG (petróleo), el aluminio del estenopo (bauxita), la plata del papel, el silicio del sensor, el cobre de los cables y el litio de la batería. Mejorar la función también importa minerales. La primera idea para el respaldo del P2 eran imanes de neodimio, una tierra rara refinada casi toda en China. Se descartaron por geometría, pero de haberse usado, la cuenta tendría que haberlo dicho.
 

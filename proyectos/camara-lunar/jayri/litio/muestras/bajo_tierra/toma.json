@@ -1,0 +1,121 @@
+{
+ "anotado_por_la_mano": {
+  "placa": "M3",
+  "fecha": "07-02-2027",
+  "hora": "00:00",
+  "lugar": "",
+  "latitud": -16.4957,
+  "longitud": -68.1336,
+  "rumbo": 180.0,
+  "norte": "verdadero",
+  "declinacion": null,
+  "shift": 0.0,
+  "inclinacion": -60.0,
+  "exposicion": 0,
+  "soporte": "",
+  "alcance": 100.0,
+  "bateria": "la corriente de un servidor, porque es una muestra",
+  "notas": "la cámara mira al suelo, hacia el sol y la luna nueva",
+  "cuando": "2027-02-07T04:00:00+00:00",
+  "simulacion": true
+ },
+ "calculado": {
+  "lat": -16.4957,
+  "lon": -68.1336,
+  "elevacion": 3647.4906307489164,
+  "ojo": 3648.9906307489164,
+  "ciudad": "La Paz",
+  "cuando_utc": "2027-02-07T04:00:00+00:00",
+  "hora_local": "2027-02-07T00:00:00-04:00",
+  "acimut": 180.0,
+  "declinacion": null,
+  "inclinacion": -60.0,
+  "shift": 0.0,
+  "alcance_km": 100.0,
+  "cumbres": [
+   {
+    "nombre": "Illimani",
+    "km": 41.208970996216856,
+    "acimut": 115.42231812331357,
+    "altura": 3.618758467885301,
+    "cota": 6371.133221871556,
+    "sabido": true,
+    "visible": true
+   },
+   {
+    "nombre": "Huayna Potosí",
+    "km": 25.770649190549026,
+    "acimut": 355.43604296865675,
+    "altura": 5.170172993231472,
+    "cota": 6026.122598334846,
+    "sabido": true,
+    "visible": false
+   },
+   {
+    "nombre": "Chacaltaya",
+    "km": 16.417352537307963,
+    "acimut": 2.5503502025755025,
+    "altura": 5.807402991325139,
+    "cota": 5337.150602155885,
+    "sabido": true,
+    "visible": false
+   },
+   {
+    "nombre": "Mururata",
+    "km": 33.85338572377448,
+    "acimut": 94.3261162421669,
+    "altura": 3.533394399244235,
+    "cota": 5817.608379749744,
+    "sabido": true,
+    "visible": false
+   },
+   {
+    "nombre": "Illampu",
+    "km": 87.28871099742014,
+    "acimut": 329.82081091287694,
+    "altura": 1.3121351602746083,
+    "cota": 6168.578715025389,
+    "sabido": true,
+    "visible": false
+   },
+   {
+    "nombre": "Condoriri",
+    "km": 38.1272902267517,
+    "acimut": 342.3640071613045,
+    "altura": 2.787691110685343,
+    "cota": 5604.771062738007,
+    "sabido": true,
+    "visible": false
+   }
+  ],
+  "origenes": {
+   "plata": {
+    "nombre": "Cerro Rico",
+    "km": 429.0681703496647,
+    "acimut": 144.39420379962087
+   },
+   "litio": {
+    "nombre": "Salar de Uyuni",
+    "km": 410.2168728727478,
+    "acimut": 170.55302276342624
+   }
+  },
+  "sol": {
+   "acimut": 200.4305351561902,
+   "altura": -56.10336850287608,
+   "estado": "bajo tierra"
+  },
+  "luna": {
+   "acimut": 210.3278071126188,
+   "altura": -56.265920174933214,
+   "iluminacion_pct": 0.2,
+   "edad_dias": 0.5,
+   "fase": "jayri, luna nueva",
+   "angulo_de_fase": 174.44012621063615,
+   "estado": "bajo tierra",
+   "limbo": -92.42846146607467
+  }
+ },
+ "sin_terreno": [],
+ "capa_de_abajo": "simulación"
+}

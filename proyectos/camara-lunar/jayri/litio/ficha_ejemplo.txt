@@ -1,0 +1,19 @@
+# Ficha de una toma de Jayri. Un dato por renglón; lo que sigue a # no se lee.
+# Se copia de la hoja de toma y se guarda con el número de la placa: 001.txt
+# Después:  python jayri_litio.py 001.txt
+
+placa: 001
+fecha: 18-06-2027
+hora: 18:30              # hora de Bolivia, al quitar la tapa
+exposicion: 4 min 10 s   # con la tapa quitada
+lugar:                   # como quieras nombrarlo, o vacío
+latitud: -16,4957        # al sur, negativa
+longitud: -68,1336       # al oeste, negativa
+rumbo: 126               # lo que marca la brújula, mirando con la cámara
+norte: magnetico         # magnetico si es de brújula; verdadero si es de mapa
+shift: 10                # en la regla del frente, de 0 a 10
+inclinacion: 0           # 0 a nivel; negativa hacia el suelo
+soporte: papel RC multigrado, índice 6
+alcance: 100             # hasta cuántos km calcula
+bateria: la batería del teléfono, 4 % menos
+notas:

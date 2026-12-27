@@ -1,0 +1,13 @@
+Placa M2. Jueves 7 de enero de 2027, 10:00, hora de Bolivia.
+SIMULACIÓN: esta toma no se hizo.
+Lugar: cerca de La Paz, 16,4957° S, 68,1336° O, a 3.647 m.
+Miras al sur-sudeste, a 160° del norte verdadero.
+Cámara a nivel, con el estenopo subido 10 mm: el cuadro va de 29° bajo el horizonte a 42° sobre él.
+Al centro del cuadro, el terreno corta la vista a 31,6 km, 0,9° sobre el horizonte.
+Luna: jayri, luna nueva, iluminada al 0 %.
+La luna está 54° sobre el horizonte, fuera del cuadro, 49° a la izquierda.
+El sol está 52° sobre el horizonte, fuera del cuadro, 55° a la izquierda.
+La plata: Cerro Rico, a 429 km al sudeste, dentro del cuadro, detrás del horizonte.
+El litio: Salar de Uyuni, a 410 km al sur, dentro del cuadro, detrás del horizonte.
+Litio: la capa violeta se calculó con la corriente de un servidor, porque es una muestra.
+Notas: el día de la luna nueva, hacia el Cerro Rico y el Salar

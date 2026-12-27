@@ -4,7 +4,7 @@
 
 **Estado.** Ensayo propuesto, pendiente de fabricación y prueba de campo.
 
-El [prototipo P3 de Jayri](../../jayri/prototipo/README.md) integra ambas alturas en una placa deslizante con pasador. Desde P2 tiene un nivel de burbuja en la cara superior y líneas de mira grabadas, arriba y a la izquierda, para nivelar y encuadrar sin visor. Para probar el P3 impreso, seguir su orden de montaje y usar la misma lámina en ambas posiciones. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
+El [prototipo P3 de Jayri](../../archivo/jayri/prototipo/README.md) integra ambas alturas en una placa deslizante con pasador. Desde P2 tiene un nivel de burbuja en la cara superior y líneas de mira grabadas, arriba y a la izquierda, para nivelar y encuadrar sin visor. Para probar el P3 impreso, seguir su orden de montaje y usar la misma lámina en ambas posiciones. El montaje de banco descrito abajo usa dos frentes intercambiables para probar la geometría antes de fabricar la guía.
 
 ## Geometría inicial
 
