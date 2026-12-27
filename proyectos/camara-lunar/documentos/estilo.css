@@ -1,0 +1,70 @@
+/* Dos voces. Hanken Grotesk: quien arma y usa la cámara. DM Mono: la máquina, las cotas y los datos.
+   El violeta es solo para lo que la máquina supone. */
+@font-face { font-family:"Hanken"; font-weight:100 900; src:url(../tipos/HankenGrotesk-variable.ttf); }
+@font-face { font-family:"Mono"; font-weight:400; src:url(../tipos/DMMono-Regular.ttf); }
+@font-face { font-family:"Mono"; font-weight:500; src:url(../tipos/DMMono-Medium.ttf); }
+:root { --papel:#efece4; --casilla:#dedacf; --blanco:#fbfaf6; --tinta:#1b1a18; --gris:#6d6961; --filete:#bdb8ab; --violeta:#5e2a84; --carton:#b3a797; }
+html.imprenta { --papel:#fff; --casilla:#ecebe7; --blanco:#fff; --carton:#fff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+body { font-family:"Hanken"; color:var(--tinta); background:var(--papel); font-feature-settings:"kern"; }
+.pagina { position:relative; overflow:hidden; background:var(--papel); break-after:page; }
+.pagina:last-child { break-after:auto; }
+.a4 { width:210mm; height:297mm; } .a4h { width:297mm; height:210mm; } .a5 { width:148mm; height:210mm; }
+svg { display:block; overflow:visible; } svg text { font-family:"Mono"; fill:var(--tinta); }
+.mono { font-family:"Mono"; letter-spacing:-.01em; }
+.v { color:var(--violeta); }
+a { color:inherit; text-decoration:none; border-bottom:.15mm solid var(--filete); }
+b, strong { font-weight:650; }
+
+/* Tabla de datos: filetes finos y una barra oscura como encabezado */
+table { border-collapse:collapse; width:100%; }
+table.datos { font:400 7.4pt/1.35 "Mono"; }
+table.datos td { border-bottom:.15mm solid var(--filete); padding:1.15mm 0; vertical-align:top; }
+table.datos td:first-child { color:var(--gris); padding-right:4mm; white-space:nowrap; }
+table.datos tr.barra td { background:var(--tinta); color:var(--papel); padding:1.3mm 2mm; border:0; }
+
+table.apretada { font-size:6.5pt; } table.apretada td { padding:.85mm 0; }
+
+/* Titulares */
+.titular { font-weight:560; letter-spacing:-.045em; line-height:.86; }
+.folio { position:absolute; font:400 6.8pt/1 "Mono"; color:var(--gris); }
+
+/* Manual */
+.m { padding:9mm 10mm 12mm; }
+.m .titular { font-size:58pt; }
+.m .titular span { font-weight:380; }
+.m .bajada { font-size:12pt; line-height:1.28; letter-spacing:-.005em; max-width:104mm; margin-top:6mm; text-wrap:balance; }
+.pasos { display:grid; grid-template-columns:repeat(2,1fr); gap:3.6mm 6mm; }
+.paso { font-size:9pt; line-height:1.33; }
+.paso > i { font:400 6.8pt/1 "Mono"; font-style:normal; display:block; border-top:.2mm solid var(--tinta); padding:1.4mm 0 1.2mm; }
+.casillas { display:grid; gap:2.2mm; }
+.casilla { background:var(--casilla); position:relative; overflow:hidden; }
+.casilla > i { position:absolute; left:1.8mm; top:1.7mm; font:400 6.4pt/1 "Mono"; font-style:normal; z-index:2; }
+.casilla > em { position:absolute; right:1.8mm; bottom:1.5mm; font:400 6pt/1.2 "Mono"; font-style:normal; color:var(--gris); text-align:right; z-index:2; }
+.casilla svg { position:absolute; left:0; top:0; }
+.nota { font-size:8.2pt; line-height:1.36; color:var(--gris); }
+.m h3 { font-weight:600; font-size:9pt; margin:0 0 1.5mm; }
+
+/* Láminas */
+.lam { padding:0; } .lam .cab { position:absolute; left:9mm; top:8mm; }
+.lam .cab .titular { font-size:30pt; } .lam .cab p { font-size:8.4pt; line-height:1.35; margin-top:3mm; max-width:46mm; }
+.lam .pie { position:absolute; left:9mm; right:9mm; bottom:6mm; display:flex; justify-content:space-between; font:400 6.6pt/1 "Mono"; color:var(--gris); border-top:.15mm solid var(--filete); padding-top:1.8mm; }
+
+/* Cuaderno */
+@page { margin:0; }
+.c { padding:14mm 17mm 16mm 17mm; }
+.texto { font-size:9.3pt; line-height:1.46; }
+.cu { padding:0 16mm; font-size:9.6pt; line-height:1.47; }
+.cu h1 { font-weight:560; font-size:30pt; letter-spacing:-.04em; line-height:.95; margin:0 0 7mm; break-before:page; }
+.cu h2 { font-weight:560; font-size:19pt; letter-spacing:-.03em; line-height:1.02; margin:9mm 0 3.5mm; break-after:avoid; }
+.cu h3 { font-weight:560; font-size:14.5pt; letter-spacing:-.025em; line-height:1.08; margin:7.5mm 0 1.6mm; break-after:avoid; }
+.cu h3 span { font-weight:360; }
+.cu p { margin:0 0 2.6mm; orphans:2; widows:2; hyphens:auto; }
+.cu ul, .cu ol { padding-left:4.2mm; margin:0 0 2.8mm; } .cu li { margin-bottom:1.3mm; }
+.cu blockquote { border-left:.5mm solid var(--tinta); padding-left:4mm; }
+.cu table { font:400 6.7pt/1.35 "Mono"; margin:3mm 0 5mm; } .cu td, .cu th { border-bottom:.15mm solid var(--filete); padding:1.1mm 2mm 1.1mm 0; text-align:left; vertical-align:top; font-weight:400; }
+.cu th { background:var(--tinta); color:var(--papel); padding:1.3mm 1.5mm; } .cu tr { break-inside:avoid; } .cu th:empty { padding:0; }
+.cu sup { font:400 5.6pt/1 "Mono"; vertical-align:.45em; margin-left:.3mm; }
+.cu .notas { font:400 6.3pt/1.4 "Mono"; overflow-wrap:anywhere; padding-left:7mm; }
+.cu .origen { font:400 6.8pt/1.35 "Mono"; color:var(--gris); margin:0 0 2mm; break-after:avoid; } .cu .origen em { font-style:normal; }

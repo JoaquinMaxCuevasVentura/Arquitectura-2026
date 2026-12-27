@@ -133,7 +133,7 @@ def nucleo():
     n = n.union(caja(15.6, 43, -11, y1, 0, 23))                                 # caja que tapa el husillo
     n = n.cut(caja(17.5, 41, -7.3, 16.3, -1, 21.5))                             # hueco del brazo del carro
     n = n.cut(cil_y(HUSILLO["x"], HUSILLO["z"], 2.35, -10, y1+1))
-    n = n.cut(caja(31, x1+.1, 46.4, 49.2, 12.7, 21.3))                          # para montar el collar
+    n = n.cut(caja(30.6, x1+.1, 46.4, 49.2, 12.7, 21.3))                        # para montar la contratuerca fina M4
     # Junta frontal: anillo de terciopelo en el que apoya el carro. Cierra el paso de luz por detrás.
     n = n.cut(_anillo_frontal(-1, JUNTA_FRONTAL["hondo"]))
     # Marco del papel con talud a 45°, que se imprime sin soportes.
@@ -232,8 +232,9 @@ def tuerca(h):
 
 
 def husillo():
+    """Varilla M4 × 71 con una contratuerca fina bajo el techo y una arandela sobre él. El pomo la remata."""
     x, z = HUSILLO["x"], HUSILLO["z"]
-    return cil_y(x, z, 2, -10, 61).union(cil_y(x, z, 3.3, 52.3, 53)).union(cil_y(x, z, 3.3, 46.8, 48.9))
+    return cil_y(x, z, 2, -10, 61).union(cil_y(x, z, 4.5, 52.2, 53)).union(hex_y(x, z, 7, 46.6, 48.8))
 
 
 def pomo():

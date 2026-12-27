@@ -32,10 +32,11 @@ La tabla deja tres conclusiones:
 | Exposición | Desde | Hasta | Mirando al |
 |---|---|---|---|
 | Prueba corta | Esta semana | Una semana después | sur |
-| **Un *phaxsi*** (un ciclo lunar, de luna nueva a luna nueva) | 8-12-2026, 20:51 | 7-01-2027, 16:24 | sur |
-| Medio año (de solsticio a solsticio) | 21-12-2026 | 21-06-2027 | norte: graba a partir de marzo |
+| **Un *phaxsi*** (un ciclo lunar, de luna nueva a luna nueva) | 7-01-2027, 16:24 | 6-02-2027, 11:56 | sur |
+| El siguiente | 6-02-2027, 11:56 | 8-03-2027, 05:29 | este u oeste: al mediodía el sol cruza de un lado al otro |
+| Medio año | 7-01-2027 | 21-06-2027 | norte: graba a partir de marzo |
 
-Las horas de luna nueva están en hora de Bolivia. Las siguientes son el 6-02-2027 y el 8-03-2027.
+Las horas de luna nueva están en hora de Bolivia.
 
 ## Materiales
 
@@ -97,9 +98,9 @@ El papel sin fijar sigue cambiando con la luz. En vez de esconder ese deterioro,
 | # | Lata | Mira al | Exposición | Qué se prueba |
 |---|---|---|---|---|
 | 1 | A | sur | Una semana, desde ya | Sellado, lluvia y cuánto quema el sol de altura en pocos días |
-| 2 | A | sur | Un *phaxsi*: del 8 dic al 7 ene | La exposición de un ciclo lunar, sin *shift* |
-| 3 | B | sur | Un *phaxsi*: del 8 dic al 7 ene | El mismo lugar con *shift*; se compara con la 2 |
-| 4 | C | norte | Del 21 dic al 21 jun | El mojón largo: los arcos van apareciendo desde marzo |
+| 2 | A | sur | Un *phaxsi*: del 7 ene al 6 feb | La exposición de un ciclo lunar, sin *shift* |
+| 3 | B | sur | Un *phaxsi*: del 7 ene al 6 feb | El mismo lugar con *shift*; se compara con la 2 |
+| 4 | C | norte | Del 7 ene al 21 jun | El mojón largo: los arcos van apareciendo desde marzo |
 
 ## Registro
 

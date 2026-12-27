@@ -1,5 +1,7 @@
 # Tres rutas para la cámara
 
+> Es el punto de partida, del 28 de noviembre. De aquí salió la cámara de papel con *shift*, que hoy es la [P6.1](../jayri/p6/README.md). Las otras dos rutas siguen en los ensayos [1](../ensayos/01_latas_solarigraficas/guia.md) y [2](../ensayos/02_sin_lente_en_computadora/README.md).
+
 Fecha: 28-11-2026. Este documento retoma los tres conceptos de la investigación inicial y los corrige con lo que se verificó en [`referencias_verificadas.md`](referencias_verificadas.md). También agrega un primer ensayo barato para cada ruta, de modo que la decisión se tome con resultados y no en abstracto. Los costos en La Paz y la lista de piezas quedan pendientes hasta elegir una ruta.
 
 ## Base óptica común: el estenopo óptimo

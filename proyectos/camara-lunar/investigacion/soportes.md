@@ -34,9 +34,9 @@ El sol es otra cosa. Su imagen mide medio milímetro y tiene un tercio de la luz
 - **Qué es.** Sales de hierro que el ultravioleta vuelve azul de Prusia. Se revela con agua, sin cuarto oscuro. Es sensible entre unos 300 y 400 nm ([Wikipedia](https://en.wikipedia.org/wiki/Cyanotype)). El estenopo ayuda en algo: no tiene vidrio que filtre el ultravioleta.
 - **En cámara.** En [Photrio](https://www.photrio.com/forum/threads/pinhole-cyanotypes.31176) se cuentan tomas de 2 a 9 horas apenas visibles, y las [estimaciones de sensibilidad](https://www.photrio.com/forum/threads/iso-of-cyanotype-paper.180037) van de 0,0002 a 0,001. Make publicó una [cámara de cartón para cianotipia](https://makezine.com/projects/cardboard-cyanotype-camera).
 - **Por contacto.** Según una [encuesta entre practicantes](https://www.alternativephotography.com/the-big-cyanotype-exposure-survey-results/), un negativo de papel pide de 1 a 5 minutos al mediodía de verano y de 10 a 30 por la tarde. En La Paz, a 3.600 m, el ultravioleta es más fuerte: empezar por la mitad.
-- **Un detalle por probar.** El papel RC lleva una capa blanca que podría frenar el ultravioleta. No encontré una fuente que lo mida. Si el negativo RC no copia, hay tres salidas: escanear e imprimir en transparencia, encerar un negativo de papel baritado, o tomar en película radiográfica.
+- **Un detalle por probar.** El papel RC lleva una capa blanca que podría frenar el ultravioleta. No se encontró una fuente que lo mida. Si el negativo RC no copia, hay tres salidas: escanear e imprimir en transparencia, encerar un negativo de papel baritado, o tomar en película radiográfica.
 - **Fórmula de Ware.** El [nuevo cianotipo](https://mikeware.co.uk/mikeware/technical.html) es de 4 a 8 veces más rápido. Es la mejor candidata para el sol.
-- **Virado con taninos.** El azul se vuelve pardo o negro con carbonato y luego té, ácido tánico o tanino de vino ([procedimiento](https://handprinted.co.uk/blogs/blog/toning-cyanotypes)). La **tara** boliviana es rica en taninos (Ibieta y Peñarrieta, *Revista Boliviana de Química* 38(1), 2021). No encontré a nadie que la haya usado para virar cianotipias, así que sería una prueba propia. **No mezclar cianotipia con ácidos fuertes ni con lavandina.** El ácido puede liberar un gas venenoso.
+- **Virado con taninos.** El azul se vuelve pardo o negro con carbonato y luego té, ácido tánico o tanino de vino ([procedimiento](https://handprinted.co.uk/blogs/blog/toning-cyanotypes)). La **tara** boliviana es rica en taninos (Ibieta y Peñarrieta, *Revista Boliviana de Química* 38(1), 2021). No se encontró a nadie que la haya usado para virar cianotipias, así que sería una prueba propia. **No mezclar cianotipia con ácidos fuertes ni con lavandina.** El ácido puede liberar un gas venenoso.
 
 ### Positivo directo
 
@@ -50,13 +50,13 @@ Es plata sobre plástico transparente, pensada para verse a contraluz. Se corta 
 
 Gelatina con plata que se pinta con pincel y luz roja sobre casi cualquier cosa: papel de algodón, tela, vidrio, chapa. Según quienes la usan rinde un índice cercano a 1 ([Liquid Light](https://www.bhphotovideo.com/c/product/45029-REG/Rockland_LLE16_Liquid_Light_Photo_Emulsion.html), [Black Magic](https://www.freestylephoto.com/66152-Rollei-Black-Magic-Variable-Contrast-Liquid-Photo-Emulsion-300-ml)). Es la que más abre el proyecto como objeto: la placa podría ser una lámina de aluminio de lata, o un papel hecho a mano, y no una hoja de fábrica.
 
-### Lo que dejaría para otra versión
+### Para otra versión
 
 - **Papel sin revelar** (solarigrafía). Ya está en el [ensayo 1](../ensayos/01_latas_solarigraficas/guia.md).
 - **Calotipo y papel salado.** Papel de escribir con plata, hecho en casa. El calotipo histórico entra en tiempos de cámara, de segundos a decenas de minutos, pero usa nitrato de plata, que mancha y quema. Pide taller y ventilación.
 - **Antotipia** con ayrampo, achiote o cochinilla. Es más lenta que la cianotipia. Solo por contacto.
 
-## Qué haría yo
+## En qué orden probar
 
 | Orden | Qué | Por qué |
 |---|---|---|
@@ -69,9 +69,9 @@ El [ensayo 7](../ensayos/07_soportes/README.md) tiene el procedimiento de cada u
 
 **Una advertencia de sentido.** El azul de la cianotipia es muy reconocible y puede volverse adorno. Aquí tiene un motivo: es la copia que la arquitectura y la ingeniería usaron durante un siglo para sus planos. Una fachada en cianotipia, con una propuesta de máquina encima, es un plano. Conviene que el proyecto lo diga así.
 
-## Lo que no pude comprobar
+## Lo que no se comprobó
 
-- Las páginas de Photrio, Alternative Photography, Mike Ware, Handprinted, PBase y Make no se dejaron abrir desde este entorno. Lo que se cita viene del resumen del buscador. Hay que leerlas antes de comprar.
-- No encontré proveedores ni precios en La Paz para positivo directo, emulsión líquida o película radiográfica.
+- Las páginas de Photrio, Alternative Photography, Mike Ware, Handprinted, PBase y Make no se pudieron leer. Lo que se cita viene del resumen del buscador. Hay que leerlas antes de comprar.
+- No se encontraron proveedores ni precios en La Paz para positivo directo, emulsión líquida o película radiográfica.
 - Los índices de emulsión líquida y de radiográfica son de usuarios, no de fabricantes.
 - No se probó nada en un ejemplar.

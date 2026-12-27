@@ -15,6 +15,7 @@ Todo lo que Jayri fue antes de la [P6.1](../jayri/p6/README.md), del 29 de novie
 | [P5](jayri/unica/README.md) | Una sola cámara, con la imprenta de esténcil en la base | Joaco la prefirió sin impresora |
 | P5-C, compacta | La revisión de Codex de la P5, copiada de la rama `codex/jayri-p5-compacta` (commit `8c32486`): [cámara](jayri/compacta_codex/jayri/unica/README.md), [revisión](jayri/compacta_codex/jayri/unica/revision_compacta.md) y software | Es la base de volumen de la P6. La rama original sigue intacta |
 | [P6 primera](jayri/p6_primera/README.md) | La P5-C sin imprenta ni electrónica | Tenía fallas de óptica, luz y cierre que corrige la P6.1 |
+| [Esquema del *shift* en formato horizontal](ensayos/03_esquema_formato_horizontal.svg) | El primer dibujo del ensayo 3, con papel de 80 × 60 | La P6.1 usa el papel parado |
 | [Encargo para Codex](encargo_codex.md) | El que se escribió para la P5 | Se cumplió. El vigente está en [`AGENTS.md`](../AGENTS.md) |
 
 ## Qué aportó Codex y qué quedó

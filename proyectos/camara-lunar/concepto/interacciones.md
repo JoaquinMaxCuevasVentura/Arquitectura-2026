@@ -1,6 +1,10 @@
 # Interacciones análogo-digitales posibles con Jayri
 
-Fecha: 30-11-2026. Son ideas para la cámara única ([P5](../archivo/jayri/unica/README.md)), ordenadas por el momento de la toma en que ocurren. Todas respetan la regla del proyecto: la plata y el cálculo no se mezclan solos; si se juntan, lo decide la mano. Cada idea indica qué hace la mano, qué hace la máquina, qué tan difícil es y con qué parte del [marco](marco.md) conversa. Las marcadas ★ son las recomendadas para probar primero.
+Ideas del 30-11-2026, cuando la cámara llevaba electrónica adentro. Se guardan porque varias sirven igual con la [P6.1](../jayri/p6/README.md), que no la lleva. Cada una dice qué hace la mano, qué hace la máquina y con qué parte del [marco](marco.md) conversa.
+
+| Sirven con la P6.1, sin agregar nada | Piden un teléfono o una computadora aparte | Piden electrónica en la cámara: descartadas por ahora |
+|---|---|---|
+| 3. El sol de la lata contra el sol calculado · 7. Bordar el punteado · 8. La hipótesis caduca · 9. Una luna de placas | 5. El raspado vuelve a la máquina · 6. El sonido del raspado · 10. La máquina confiesa su error | 1. Apuntar con el oído · 2. Cámara lúcida · 4. La tapa que espera a la luna |
 
 ## Antes de la toma: apuntar sin ver
 
@@ -43,11 +47,11 @@ Fecha: 30-11-2026. Son ideas para la cámara única ([P5](../archivo/jayri/unica
 ## Otros hallazgos posibles para la capa de abajo
 
 - **Antotipia con pigmentos locales.** Ayrampo, achiote o cochinilla sobre papel, expuestos días bajo el estenopo. No necesitan cuarto oscuro, se decoloran despacio y son de aquí. Ninguno se probó: hay que ensayar su sensibilidad.
-- **Cianotipia.** Hierro en vez de plata, revelada con agua.
+- **Cianotipia.** Hierro en vez de plata, revelada con agua. Se investigó: [Soportes](../investigacion/soportes.md).
 - **Frotado** (*frottage*) del lugar sobre el mismo papel, como huella por contacto.
 
 ## Por dónde empezar
 
-1. **El sol de la lata contra el sol calculado** (3): demuestra la tesis con lo que ya existe.
-2. **La matricial violeta o la cámara lúcida** (2): resuelve el riesgo más grande de la P5, el papel de esténcil.
-3. **El raspado vuelve a la máquina** (5): cierra el circuito entre la mano y la máquina.
+1. **El sol de la lata contra el sol calculado** (3). Todo lo que pide ya existe.
+2. **La máquina confiesa su error** (10). En cuanto haya un negativo escaneado, se compara su horizonte con el calculado. Es un número, y dice más que cualquier texto.
+3. **La hipótesis caduca** (8). Cuesta una ventana con sol.

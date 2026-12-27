@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Jayri, esquema del primer ensayo</title>
+  <desc id="descripcion">A la izquierda, el frente de una caja horizontal con el asiento circular del cartucho en dos posiciones alternativas. A la derecha, un corte muestra que el papel queda fijo y vertical a 55 mm de la abertura, mientras el estenopo puede elevarse 10 mm.</desc>
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#e5e8e4"/>
+      <stop offset="1" stop-color="#b5c0bc"/>
+    </linearGradient>
+    <pattern id="corte" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M 0 0 V 6" stroke="#a5ada9" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="520" fill="#f7f6f0"/>
+  <g font-family="system-ui, sans-serif" fill="#242e2d">
+    <text x="46" y="58" font-size="31" font-weight="650">Dos alturas del estenopo</text>
+    <text x="46" y="87" font-size="16" fill="#465552">Estudio previo · Formato horizontal</text>
+    <path d="M 46 110 H 954 M 506 132 V 458 M 46 462 H 954" stroke="#c5cdc7"/>
+
+    <text x="46" y="150" font-size="18" font-weight="650">Frente</text>
+    <text x="535" y="150" font-size="18" font-weight="650">Corte vertical</text>
+
+    <rect x="76" y="184" width="342" height="208" rx="7" fill="url(#metal)" stroke="#455350" stroke-width="2"/>
+    <path d="M 107 185 V 391" stroke="#455350" stroke-width="2"/>
+    <rect x="161" y="201" width="158" height="174" rx="5" fill="#e2e7e1" stroke="#5e6a64" stroke-width="1.5"/>
+    <path d="M 240 211 V 359" stroke="#97a49e" stroke-dasharray="3 5"/>
+    <circle cx="240" cy="288" r="46" fill="none" stroke="#55625e" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <circle cx="240" cy="258" r="46" fill="#c3dbd3" fill-opacity="0.66" stroke="#185f55" stroke-width="2"/>
+    <circle cx="240" cy="288" r="4" fill="#f7f6f0" stroke="#55625e" stroke-width="2"/>
+    <circle cx="240" cy="258" r="4.5" fill="#185f55"/>
+    <path d="M 252 258 H 334 M 252 288 H 334" fill="none" stroke="#67756f"/>
+    <text x="343" y="263" font-size="15" font-weight="600" fill="#185f55">+10 mm</text>
+    <text x="343" y="293" font-size="15">0 mm</text>
+    <text x="76" y="424" font-size="15" fill="#465552">El mismo cartucho se monta en uno</text>
+    <text x="76" y="445" font-size="15" fill="#465552">de los dos frentes.</text>
+
+    <rect x="642" y="183" width="165" height="210" fill="#e5e9e3"/>
+    <path d="M 558 242 L 642 288 L 807 378 M 558 334 L 642 288 L 807 198" fill="none" stroke="#55625e" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M 558 197 L 642 258 L 807 378 M 558 289 L 642 258 L 807 198" fill="none" stroke="#185f55" stroke-width="1.7"/>
+    <path d="M 558 243 L 642 258 L 807 288" fill="none" stroke="#185f55" stroke-width="1.2" stroke-dasharray="2 4"/>
+    <path d="M 635 176 H 814 V 190 H 635 Z M 635 386 H 814 V 400 H 635 Z" fill="url(#corte)" stroke="#455350" stroke-width="1.5"/>
+    <path d="M 642 190 V 251 M 642 295 V 386" stroke="#455350" stroke-width="2"/>
+    <path d="M 642 251 V 295" stroke="#455350" stroke-dasharray="2 5"/>
+    <path d="M 814 190 V 386" stroke="#455350" stroke-width="2"/>
+    <path d="M 807 198 V 378" stroke="#242e2d" stroke-width="3"/>
+    <circle cx="642" cy="288" r="4" fill="#f7f6f0" stroke="#55625e" stroke-width="2"/>
+    <circle cx="642" cy="258" r="4.5" fill="#185f55"/>
+    <path d="M 820 285 H 838" stroke="#67756f"/>
+    <text x="845" y="282" font-size="15" font-weight="600">Papel fijo</text>
+    <text x="845" y="303" font-size="14" fill="#465552">80 × 60 mm</text>
+
+    <path d="M 642 414 V 434 M 807 414 V 434 M 642 424 H 691 M 758 424 H 807" stroke="#67756f"/>
+    <text x="724.5" y="430" text-anchor="middle" font-size="15" font-weight="600">55 mm</text>
+
+    <path d="M 48 490 H 75" stroke="#55625e" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <text x="84" y="495" font-size="14" fill="#465552">Centrado</text>
+    <path d="M 187 490 H 214" stroke="#185f55" stroke-width="1.7"/>
+    <text x="223" y="495" font-size="14" fill="#465552">Elevado</text>
+    <text x="954" y="495" text-anchor="end" font-size="14" fill="#465552">Esquema conceptual</text>
+  </g>
+</svg>

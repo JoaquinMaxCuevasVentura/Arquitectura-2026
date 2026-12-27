@@ -1,12 +1,14 @@
 # Herramientas para la cámara de dos capas
 
+> Escrito el 30-11-2026, cuando la cámara llevaba impresora y sensor. De esta lista, la P6.1 usa **vpype** y nada más. Lo de impresoras, sensores y Raspberry Pi queda como antecedente.
+
 Fecha: 30-11-2026. Son los repositorios que reunió Joaco para el cuerpo, las dos capas, la salida a la mano y el visor. Se verificaron con la búsqueda de GitHub: existencia, licencia y última actividad. La última columna dice qué hizo Jayri con cada uno.
 
 ## Verificación
 
 | Para | Repositorio | Licencia | Qué se hizo |
 |---|---|---|---|
-| Cuerpo | `carolynz/poetry-camera-rpi` | — | **No aparece** en la búsqueda: puede ser privado o haber cambiado de nombre. Hay copias, como `bokito-studio/poetry-camera-rpi` (sin licencia declarada). El bucle de `jayri_litio.py` (pomo, lectura, salida) ya cumple ese papel |
+| Cuerpo | `carolynz/poetry-camera-rpi` | — | Esa dirección no aparece en la búsqueda del 30-11-2026. El 27-12-2026 apareció [`bokito-studio/poetry-camera-rpi`](https://github.com/bokito-studio/poetry-camera-rpi), sin licencia declarada. No se comprobó si es el mismo proyecto o una copia |
 | Cuerpo | `raspberrypi/picamera2` | BSD-2 | Se usó en L1. Para lo hallado se prefiere un sensor **pobre de verdad** a una cámara degradada por software (ver abajo) |
 | Cuerpo | `nithishr/image_gen_experiments` | MIT | Referencia: una cámara virtual al estilo Paragraphica |
 | Abajo | `bezineb5/temperature-camera` | MIT | Referencia para leer el **MLX90640**. Jayri suma la geometría `termica` (32 × 24, 55° × 35°) y lo lee con la biblioteca de Adafruit |
