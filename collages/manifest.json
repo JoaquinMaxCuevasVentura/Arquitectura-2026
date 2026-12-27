@@ -1,940 +1,937 @@
 {
-  "_nota": "Despiece de cada collage. bbox = [x0, y0, x1, y1] en píxeles del original (2000 px de ancho), aproximado a ojo. accion: 'buscar' = buscar una imagen real en repositorios; 'fabricar' = hacerlo a mano (papel de color, pintura, dibujo). Las queries van en inglés porque los repositorios indexan mayormente en inglés. 'retorica' es una propuesta editable: la línea argumental de cada collage con material boliviano como base.",
-  "formato_final": {
-    "papel": "A4",
-    "margen_mm": 8,
-    "orientacion": "auto"
-  },
-  "collages": [
+ "_nota": "Despiece de cada collage. bbox = [x0, y0, x1, y1] en píxeles del original (2000 px de ancho), aproximado a ojo. accion: 'buscar' = buscar una imagen real en repositorios; 'fabricar' = hacerlo a mano (papel de color, pintura, dibujo). Las queries van en inglés porque los repositorios indexan mayormente en inglés. 'retorica' es una propuesta editable: la línea argumental de cada collage con material boliviano como base.",
+ "formato_final": {
+  "papel": "A4",
+  "margen_mm": 8,
+  "orientacion": "auto"
+ },
+ "collages": [
+  {
+   "id": "01_seccion_rojo",
+   "archivo": "originales/01_seccion_rojo.jpg",
+   "retorica": {
+    "titulo": "Corte de la casa popular andina",
+    "texto": "La vivienda autoconstruida de El Alto y las laderas de La Paz leída en corte: comercio en planta baja, patio de lavado, azotea con fierros en espera de otro piso, mercado. Las figuras rojas atraviesan los niveles como un hilo que une lo doméstico con lo público. Base boliviana: fachadas y calles de La Paz / El Alto / Potosí, mercados, aguayos, pintura indigenista. Complemento: planos de levantamiento (HABS) para los trazos."
+   },
+   "elementos": [
     {
-      "id": "01_seccion_rojo",
-      "archivo": "originales/01_seccion_rojo.jpg",
-      "retorica": {
-        "titulo": "Corte de la casa popular andina",
-        "texto": "La vivienda autoconstruida de El Alto y las laderas de La Paz leída en corte: comercio en planta baja, patio de lavado, azotea con fierros en espera de otro piso, mercado. Las figuras rojas atraviesan los niveles como un hilo que une lo doméstico con lo público. Base boliviana: fachadas y calles de La Paz / El Alto / Potosí, mercados, aguayos, pintura indigenista. Complemento: planos de levantamiento (HABS) para los trazos."
-      },
-      "elementos": [
-        {
-          "id": "a",
-          "nombre": "paisaje andino pintado",
-          "bbox": [
-            275,
-            430,
-            730,
-            805
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Cecilio Guzmán de Rojas",
-            "Arturo Borda painting",
-            "Altiplano landscape painting"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "aic",
-            "cleveland"
-          ]
-        },
-        {
-          "id": "b",
-          "nombre": "figura de rojo (arriba)",
-          "bbox": [
-            190,
-            735,
-            445,
-            1025
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "cholita pollera red",
-            "Bolivian woman red manta"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "material": "silueta recortada en papel rojo (como el original: la figura es una mancha plana)"
-        },
-        {
-          "id": "c",
-          "nombre": "figura de rojo (abajo)",
-          "bbox": [
-            140,
-            1205,
-            330,
-            1710
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "red manta Bolivian woman standing",
-            "cholita red shawl"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "material": "silueta recortada en papel rojo"
-        },
-        {
-          "id": "d",
-          "nombre": "figura roja suspendida",
-          "bbox": [
-            405,
-            1020,
-            505,
-            1250
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "morenada red costume",
-            "Bolivian dancer red"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "material": "silueta recortada en papel rojo/rosado"
-        },
-        {
-          "id": "e",
-          "nombre": "calle colonial con techos de teja",
-          "bbox": [
-            885,
-            530,
-            1335,
-            985
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Potosí street colonial houses",
-            "Calle Jaén La Paz",
-            "Sucre colonial street Bolivia"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "f",
-          "nombre": "lavado de ropa en patio / calle",
-          "bbox": [
-            1020,
-            990,
-            1365,
-            1170
-          ],
-          "accion": "buscar",
-          "queries": [
-            "women washing clothes Bolivia",
-            "lavanderas Bolivia",
-            "washing laundry El Alto"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "g",
-          "nombre": "palanganas plásticas de mercado",
-          "bbox": [
-            1050,
-            1125,
-            1230,
-            1270
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "plastic basins market Bolivia",
-            "Mercado La Paz plastic"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "material": "dos palanganas: recorte de papel o foto propia de un mercado"
-        },
-        {
-          "id": "h",
-          "nombre": "tienda de barrio en planta baja",
-          "bbox": [
-            965,
-            335,
-            1360,
-            525
-          ],
-          "accion": "buscar",
-          "queries": [
-            "tienda La Paz Bolivia storefront",
-            "El Alto shop street"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "i",
-          "nombre": "azotea con fierros en espera",
-          "bbox": [
-            1560,
-            240,
-            1955,
-            495
-          ],
-          "accion": "buscar",
-          "queries": [
-            "El Alto houses rebar rooftop",
-            "unfinished brick house Bolivia",
-            "El Alto architecture"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "j",
-          "nombre": "puesto de mercado",
-          "bbox": [
-            1340,
-            500,
-            1745,
-            990
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Mercado Rodríguez La Paz",
-            "market stall La Paz Bolivia",
-            "Mercado Central Potosí"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "k",
-          "nombre": "escalera de ladera",
-          "bbox": [
-            1375,
-            895,
-            1525,
-            1035
-          ],
-          "accion": "buscar",
-          "queries": [
-            "stairs street La Paz Bolivia",
-            "La Paz hillside stairs"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "l",
-          "nombre": "masas de roca dibujadas",
-          "bbox": [
-            1280,
-            1005,
-            1760,
-            1300
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "rock drawing graphite",
-            "boulder study drawing"
-          ],
-          "fuentes": [
-            "aic",
-            "cleveland"
-          ],
-          "material": "dibujo a grafito de masas de roca sobre papel blanco"
-        },
-        {
-          "id": "m",
-          "nombre": "interior turquesa",
-          "bbox": [
-            125,
-            1040,
-            745,
-            1300
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "turquoise painted wall Bolivia",
-            "El Alto cholet interior"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "material": "papel pintado turquesa (acrílico o acuarela)"
-        },
-        {
-          "id": "n",
-          "nombre": "aguayos y telas de mercado",
-          "bbox": [
-            370,
-            1270,
-            705,
-            1520
-          ],
-          "accion": "buscar",
-          "queries": [
-            "aguayo",
-            "Bolivian textiles market",
-            "Textiles of Bolivia"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "cleveland",
-            "openverse"
-          ]
-        },
-        {
-          "id": "o",
-          "nombre": "muro de adobe",
-          "bbox": [
-            590,
-            900,
-            870,
-            1525
-          ],
-          "accion": "buscar",
-          "queries": [
-            "adobe wall Bolivia",
-            "adobe house Altiplano"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "p",
-          "nombre": "rampa / muro gris",
-          "bbox": [
-            855,
-            1255,
-            1370,
-            1535
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "concrete wall La Paz street",
-            "El Alto street wall"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "material": "cartulina gris, con plegado para dar la rampa"
-        },
-        {
-          "id": "q",
-          "nombre": "figura con capucha roja",
-          "bbox": [
-            930,
-            1420,
-            1065,
-            1615
-          ],
-          "accion": "fabricar",
-          "queries": [
-            "red hood Bolivia festival",
-            "pollera red back view"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "material": "silueta recortada en papel rojo"
-        },
-        {
-          "id": "r",
-          "nombre": "mujer con palangana",
-          "bbox": [
-            1455,
-            1375,
-            1765,
-            1630
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Bolivian woman washing basin",
-            "chola washing clothes"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "s",
-          "nombre": "planos rosados",
-          "bbox": [
-            0,
-            590,
-            870,
-            970
-          ],
-          "accion": "fabricar",
-          "material": "cartulina o papel rosa salmón"
-        },
-        {
-          "id": "t",
-          "nombre": "trazos a lápiz (árbol, cables, techumbre)",
-          "bbox": [
-            740,
-            155,
-            1960,
-            545
-          ],
-          "accion": "fabricar",
-          "material": "dibujo a lápiz directamente sobre el soporte",
-          "alternativa": {
-            "accion": "buscar",
-            "queries": [
-              "section drawing house",
-              "measured drawing elevation"
-            ],
-            "fuentes": [
-              "loc"
-            ]
-          }
-        }
-      ]
+     "id": "a",
+     "nombre": "paisaje andino pintado",
+     "bbox": [
+      275,
+      430,
+      730,
+      805
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Cecilio Guzmán de Rojas",
+      "Arturo Borda painting",
+      "Altiplano landscape painting"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "aic",
+      "cleveland"
+     ]
     },
     {
-      "id": "02_hangar_prisma",
-      "archivo": "originales/02_hangar_prisma.jpg",
-      "retorica": {
-        "titulo": "La illa en el depósito",
-        "texto": "La Illa del Ekeko, pieza de piedra de Tiwanaku sacada de Bolivia en 1858 por J. J. von Tschudi y guardada en el Museo Histórico de Berna hasta su devolución en 2014, aparece sola en una nave industrial que se lee como depósito: el patrimonio como objeto almacenado, trasladado y reclamado. El arco de acero oxidado cita la Puerta del Sol como umbral de regreso, hecho con material de la minería. Base boliviana: la Illa del Ekeko y Tiwanaku, chatarra minera (cementerio de trenes de Uyuni). Complemento: interiores de naves y depósitos (HABS/HAER)."
-      },
-      "elementos": [
-        {
-          "id": "a",
-          "nombre": "interior de nave industrial con cerchas (B/N)",
-          "bbox": [
-            0,
-            0,
-            2000,
-            936
-          ],
-          "accion": "buscar",
-          "queries": [
-            "museum storage warehouse interior",
-            "warehouse interior steel roof trusses",
-            "ingenio minero Bolivia interior"
-          ],
-          "fuentes": [
-            "loc",
-            "wikimedia"
-          ],
-          "nota": "imprimir en escala de grises"
-        },
-        {
-          "id": "b",
-          "nombre": "Illa del Ekeko (Tiwanaku)",
-          "bbox": [
-            635,
-            560,
-            780,
-            772
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Ekeko Tiwanaku",
-            "Illa del Ekeko",
-            "Ekeko stone sculpture Tiwanaku"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "referencia": "referencias/02_illa_ekeko_referencia.jpg",
-          "nota": "Foto de referencia aportada por el autor (origen y licencia por confirmar). Si no aparece una versión con licencia abierta, se puede usar la referencia para uso personal o pedir permiso al MUNARQ."
-        },
-        {
-          "id": "c",
-          "nombre": "muro de acero oxidado con arco (Puerta del Sol)",
-          "bbox": [
-            895,
-            365,
-            2000,
-            630
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Uyuni train cemetery rust",
-            "rusted locomotive Uyuni",
-            "Puerta del Sol Tiwanaku"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "nota": "imprimir la textura y recortar el arco a mano"
-        },
-        {
-          "id": "d",
-          "nombre": "prisma amarillo",
-          "bbox": [
-            0,
-            25,
-            1265,
-            555
-          ],
-          "accion": "fabricar",
-          "material": "cartulina amarilla mostaza; dos caras en tonos distintos"
-        },
-        {
-          "id": "e",
-          "nombre": "plano de piso beige",
-          "bbox": [
-            0,
-            630,
-            1280,
-            936
-          ],
-          "accion": "fabricar",
-          "material": "papel kraft claro o cartulina beige con textura"
-        },
-        {
-          "id": "f",
-          "nombre": "masa oscura superior derecha",
-          "bbox": [
-            1000,
-            140,
-            2000,
-            370
-          ],
-          "accion": "fabricar",
-          "material": "papel negro o carbón difuminado"
-        }
-      ]
+     "id": "b",
+     "nombre": "figura de rojo (arriba)",
+     "bbox": [
+      190,
+      735,
+      445,
+      1025
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "cholita pollera red",
+      "Bolivian woman red manta"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "material": "silueta recortada en papel rojo (como el original: la figura es una mancha plana)"
     },
     {
-      "id": "03_rostro_abstracto",
-      "archivo": "originales/03_rostro_abstracto.jpg",
-      "retorica": {
-        "titulo": "La máscara",
-        "texto": "El rostro con cuernos se lee como una máscara de Diablada de Oruro: lo festivo y lo minero (el Tío de la mina) sobre fragmentos de pintura colonial y paisaje del Altiplano. Base boliviana: máscaras de Diablada y Morenada, pintura colonial de la escuela de Potosí, paisaje altiplánico. Lo pictórico (sol, campos de color) se fabrica a mano."
-      },
-      "elementos": [
-        {
-          "id": "a",
-          "nombre": "paisaje del Altiplano con edificaciones",
-          "bbox": [
-            1250,
-            590,
-            1870,
-            1000
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Altiplano village landscape Bolivia",
-            "Potosí landscape painting"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "aic"
-          ]
-        },
-        {
-          "id": "b",
-          "nombre": "fragmento de pintura colonial",
-          "bbox": [
-            1320,
-            135,
-            1595,
-            495
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Potosí school painting colonial",
-            "Melchor Pérez de Holguín"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "aic",
-            "cleveland"
-          ]
-        },
-        {
-          "id": "c",
-          "nombre": "máscara de Diablada / textura de máscara",
-          "bbox": [
-            140,
-            580,
-            585,
-            990
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Diablada mask Oruro",
-            "Masks of Bolivia",
-            "Tío de la mina Potosí"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "d",
-          "nombre": "rostro / figura blanca con contorno negro",
-          "bbox": [
-            575,
-            25,
-            1240,
-            1215
-          ],
-          "accion": "fabricar",
-          "material": "papel blanco, contorno con tinta china o pincel; usar el original impreso como plantilla"
-        },
-        {
-          "id": "e",
-          "nombre": "sol rojo",
-          "bbox": [
-            1715,
-            270,
-            1910,
-            470
-          ],
-          "accion": "fabricar",
-          "material": "círculo de papel rojo"
-        },
-        {
-          "id": "f",
-          "nombre": "campo rojo texturado (abajo)",
-          "bbox": [
-            610,
-            975,
-            1800,
-            1320
-          ],
-          "accion": "fabricar",
-          "material": "papel pintado con acrílico rojo, raspado"
-        },
-        {
-          "id": "g",
-          "nombre": "bloques de color (rojo, naranja, amarillo, negro)",
-          "bbox": [
-            30,
-            25,
-            2000,
-            1330
-          ],
-          "accion": "fabricar",
-          "material": "papeles pintados o de color, rasgados"
-        },
-        {
-          "id": "h",
-          "nombre": "formas negras alargadas (peces)",
-          "bbox": [
-            1350,
-            1060,
-            1800,
-            1300
-          ],
-          "accion": "fabricar",
-          "material": "papel negro recortado"
-        }
-      ]
+     "id": "c",
+     "nombre": "figura de rojo (abajo)",
+     "bbox": [
+      140,
+      1205,
+      330,
+      1710
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "red manta Bolivian woman standing",
+      "cholita red shawl"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "material": "silueta recortada en papel rojo"
     },
     {
-      "id": "04_casa_verde",
-      "archivo": "originales/04_casa_verde.jpg",
-      "retorica": {
-        "titulo": "La carpa solar",
-        "texto": "El invernadero de fondo es una carpa solar del Altiplano; la casa verde es una vivienda de adobe vestida con yareta, la planta-cojín de la puna; abajo, las bandas azul y blanco se vuelven el Salar con agua. Dos mujeres con manta miran el paisaje. Base boliviana: Altiplano, carpas solares, yareta y bofedales, Salar de Uyuni, cielo altiplánico. Complemento: fachadas de vidrio industriales (HABS) si no hay buenas carpas."
-      },
-      "elementos": [
-        {
-          "id": "a",
-          "nombre": "cielo del Altiplano con sol velado",
-          "bbox": [
-            0,
-            0,
-            2000,
-            400
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Altiplano sky clouds Bolivia",
-            "Altiplano storm sky"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "b",
-          "nombre": "carpa solar / invernadero",
-          "bbox": [
-            20,
-            385,
-            1985,
-            790
-          ],
-          "accion": "buscar",
-          "queries": [
-            "greenhouse Altiplano Bolivia",
-            "invernadero Bolivia",
-            "greenhouse glass facade"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse",
-            "loc"
-          ]
-        },
-        {
-          "id": "c",
-          "nombre": "textura de yareta para la casa",
-          "bbox": [
-            985,
-            230,
-            1510,
-            795
-          ],
-          "accion": "buscar",
-          "queries": [
-            "yareta Azorella compacta",
-            "llareta cushion plant"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ],
-          "nota": "imprimir la textura y recortar con forma de casa"
-        },
-        {
-          "id": "d",
-          "nombre": "cimiento / bloque de adobe",
-          "bbox": [
-            1180,
-            690,
-            1600,
-            1030
-          ],
-          "accion": "buscar",
-          "queries": [
-            "adobe house Altiplano Bolivia",
-            "adobe wall ruin Bolivia"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "e",
-          "nombre": "suelo de bofedal / tola",
-          "bbox": [
-            1175,
-            790,
-            1985,
-            1385
-          ],
-          "accion": "buscar",
-          "queries": [
-            "bofedal Bolivia",
-            "tola Altiplano vegetation"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "f",
-          "nombre": "mujeres con manta sentadas",
-          "bbox": [
-            365,
-            765,
-            735,
-            1060
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Aymara women seated Altiplano",
-            "cholitas sitting back view"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "g",
-          "nombre": "figura caminando en el Altiplano",
-          "bbox": [
-            1770,
-            640,
-            1905,
-            935
-          ],
-          "accion": "buscar",
-          "queries": [
-            "man walking Altiplano Bolivia",
-            "Aymara man poncho walking"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "h",
-          "nombre": "plataforma / piscina (bandas azul-gris y blanca)",
-          "bbox": [
-            0,
-            770,
-            1180,
-            1360
-          ],
-          "accion": "fabricar",
-          "material": "papel azul grisáceo y papel blanco texturado"
-        }
-      ]
+     "id": "d",
+     "nombre": "figura roja suspendida",
+     "bbox": [
+      405,
+      1020,
+      505,
+      1250
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "morenada red costume",
+      "Bolivian dancer red"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "material": "silueta recortada en papel rojo/rosado"
     },
     {
-      "id": "05_montana_muro",
-      "archivo": "originales/05_montana_muro.jpg",
-      "retorica": {
-        "titulo": "El cerro que se come la arquitectura",
-        "texto": "El Cerro Rico de Potosí avanza sobre un edificio moderno: la montaña minera que financió la ciudad colonial (y Europa) y que hoy se hunde por dentro. La placa blanca en V es una cuña o un hito clavado en el cerro. Base boliviana: Cerro Rico, Potosí, arquitectura moderna de La Paz, carretera del Altiplano. Complemento: fachada horizontal moderna (HABS) si hace falta."
-      },
-      "elementos": [
-        {
-          "id": "a",
-          "nombre": "cielo de tormenta sobre Potosí",
-          "bbox": [
-            0,
-            0,
-            2000,
-            900
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Potosí sky storm",
-            "Bolivia storm clouds sunset"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "b",
-          "nombre": "Cerro Rico de Potosí",
-          "bbox": [
-            430,
-            430,
-            1995,
-            880
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Cerro Rico Potosí",
-            "Cerro Rico de Potosí mountain"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "c",
-          "nombre": "fachada blanca moderna con vanos horizontales",
-          "bbox": [
-            100,
-            820,
-            2000,
-            1135
-          ],
-          "accion": "buscar",
-          "queries": [
-            "modernist building La Paz Bolivia",
-            "modern architecture La Paz",
-            "brutalist concrete facade horizontal windows"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse",
-            "loc"
-          ]
-        },
-        {
-          "id": "d",
-          "nombre": "asfalto de carretera",
-          "bbox": [
-            0,
-            1120,
-            2000,
-            1530
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Altiplano road asphalt Bolivia",
-            "asphalt texture"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "e",
-          "nombre": "cerros lejanos",
-          "bbox": [
-            0,
-            955,
-            215,
-            1100
-          ],
-          "accion": "buscar",
-          "queries": [
-            "Potosí mountains distance",
-            "Cordillera Real distance"
-          ],
-          "fuentes": [
-            "wikimedia",
-            "openverse"
-          ]
-        },
-        {
-          "id": "f",
-          "nombre": "placa blanca en V",
-          "bbox": [
-            1160,
-            155,
-            1700,
-            710
-          ],
-          "accion": "fabricar",
-          "material": "cartulina blanca o recorte del mármol de (c)"
-        },
-        {
-          "id": "g",
-          "nombre": "vanos negros",
-          "bbox": [
-            815,
-            905,
-            2000,
-            1130
-          ],
-          "accion": "fabricar",
-          "material": "papel negro mate"
-        }
+     "id": "e",
+     "nombre": "calle colonial con techos de teja",
+     "bbox": [
+      885,
+      530,
+      1335,
+      985
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Potosí street colonial houses",
+      "Calle Jaén La Paz",
+      "Sucre colonial street Bolivia"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "f",
+     "nombre": "lavado de ropa en patio / calle",
+     "bbox": [
+      1020,
+      990,
+      1365,
+      1170
+     ],
+     "accion": "buscar",
+     "queries": [
+      "women washing clothes Bolivia",
+      "lavanderas Bolivia",
+      "washing laundry El Alto"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "g",
+     "nombre": "palanganas plásticas de mercado",
+     "bbox": [
+      1050,
+      1125,
+      1230,
+      1270
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "plastic basins market Bolivia",
+      "Mercado La Paz plastic"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "material": "dos palanganas: recorte de papel o foto propia de un mercado"
+    },
+    {
+     "id": "h",
+     "nombre": "tienda de barrio en planta baja",
+     "bbox": [
+      965,
+      335,
+      1360,
+      525
+     ],
+     "accion": "buscar",
+     "queries": [
+      "tienda La Paz Bolivia storefront",
+      "El Alto shop street"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "i",
+     "nombre": "azotea con fierros en espera",
+     "bbox": [
+      1560,
+      240,
+      1955,
+      495
+     ],
+     "accion": "buscar",
+     "queries": [
+      "El Alto houses rebar rooftop",
+      "unfinished brick house Bolivia",
+      "El Alto architecture"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "j",
+     "nombre": "puesto de mercado",
+     "bbox": [
+      1340,
+      500,
+      1745,
+      990
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Mercado Rodríguez La Paz",
+      "market stall La Paz Bolivia",
+      "Mercado Central Potosí"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "k",
+     "nombre": "escalera de ladera",
+     "bbox": [
+      1375,
+      895,
+      1525,
+      1035
+     ],
+     "accion": "buscar",
+     "queries": [
+      "stairs street La Paz Bolivia",
+      "La Paz hillside stairs"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "l",
+     "nombre": "masas de roca dibujadas",
+     "bbox": [
+      1280,
+      1005,
+      1760,
+      1300
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "rock drawing graphite",
+      "boulder study drawing"
+     ],
+     "fuentes": [
+      "aic",
+      "cleveland"
+     ],
+     "material": "dibujo a grafito de masas de roca sobre papel blanco"
+    },
+    {
+     "id": "m",
+     "nombre": "interior turquesa",
+     "bbox": [
+      125,
+      1040,
+      745,
+      1300
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "turquoise painted wall Bolivia",
+      "El Alto cholet interior"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "material": "papel pintado turquesa (acrílico o acuarela)"
+    },
+    {
+     "id": "n",
+     "nombre": "aguayos y telas de mercado",
+     "bbox": [
+      370,
+      1270,
+      705,
+      1520
+     ],
+     "accion": "buscar",
+     "queries": [
+      "aguayo",
+      "Bolivian textiles market",
+      "Textiles of Bolivia"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "cleveland",
+      "openverse"
+     ]
+    },
+    {
+     "id": "o",
+     "nombre": "muro de adobe",
+     "bbox": [
+      590,
+      900,
+      870,
+      1525
+     ],
+     "accion": "buscar",
+     "queries": [
+      "adobe wall Bolivia",
+      "adobe house Altiplano"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "p",
+     "nombre": "rampa / muro gris",
+     "bbox": [
+      855,
+      1255,
+      1370,
+      1535
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "concrete wall La Paz street",
+      "El Alto street wall"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "material": "cartulina gris, con plegado para dar la rampa"
+    },
+    {
+     "id": "q",
+     "nombre": "figura con capucha roja",
+     "bbox": [
+      930,
+      1420,
+      1065,
+      1615
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "red hood Bolivia festival",
+      "pollera red back view"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "material": "silueta recortada en papel rojo"
+    },
+    {
+     "id": "r",
+     "nombre": "mujer con palangana",
+     "bbox": [
+      1455,
+      1375,
+      1765,
+      1630
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Bolivian woman washing basin",
+      "chola washing clothes"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "s",
+     "nombre": "planos rosados",
+     "bbox": [
+      0,
+      590,
+      870,
+      970
+     ],
+     "accion": "fabricar",
+     "material": "cartulina o papel rosa salmón"
+    },
+    {
+     "id": "t",
+     "nombre": "trazos a lápiz (árbol, cables, techumbre)",
+     "bbox": [
+      740,
+      155,
+      1960,
+      545
+     ],
+     "accion": "fabricar",
+     "material": "dibujo a lápiz directamente sobre el soporte",
+     "alternativa": {
+      "accion": "buscar",
+      "queries": [
+       "section drawing house",
+       "measured drawing elevation"
+      ],
+      "fuentes": [
+       "loc"
       ]
+     }
     }
-  ]
+   ]
+  },
+  {
+   "id": "02_hangar_prisma",
+   "archivo": "originales/02_hangar_prisma.jpg",
+   "retorica": {
+    "titulo": "La illa en el depósito",
+    "texto": "La Illa del Ekeko, pieza de piedra de Tiwanaku sacada de Bolivia en 1858 por J. J. von Tschudi y guardada en el Museo Histórico de Berna hasta su devolución en 2014, aparece sola en una nave industrial que se lee como depósito: el patrimonio como objeto almacenado, trasladado y reclamado. El arco de acero oxidado cita la Puerta del Sol como umbral de regreso, hecho con material de la minería. Base boliviana: la Illa del Ekeko y Tiwanaku, chatarra minera (cementerio de trenes de Uyuni). Complemento: interiores de naves y depósitos (HABS/HAER)."
+   },
+   "elementos": [
+    {
+     "id": "a",
+     "nombre": "interior de nave industrial con cerchas (B/N)",
+     "bbox": [
+      0,
+      0,
+      2000,
+      936
+     ],
+     "accion": "buscar",
+     "queries": [
+      "museum storage warehouse interior",
+      "warehouse interior steel roof trusses",
+      "ingenio minero Bolivia interior"
+     ],
+     "fuentes": [
+      "loc",
+      "wikimedia"
+     ],
+     "nota": "imprimir en escala de grises"
+    },
+    {
+     "id": "b",
+     "nombre": "Illa del Ekeko (Tiwanaku)",
+     "bbox": [
+      635,
+      560,
+      780,
+      772
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Ekeko Tiwanaku",
+      "Illa del Ekeko",
+      "Ekeko stone sculpture Tiwanaku"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "referencia": "referencias/02_illa_ekeko_referencia.jpg",
+     "nota": "Foto de referencia aportada por el autor (origen y licencia por confirmar). Si no aparece una versión con licencia abierta, se puede usar la referencia para uso personal o pedir permiso al MUNARQ."
+    },
+    {
+     "id": "c",
+     "nombre": "muro de acero oxidado con arco (Puerta del Sol)",
+     "bbox": [
+      895,
+      365,
+      2000,
+      630
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Uyuni train cemetery rust",
+      "rusted locomotive Uyuni",
+      "Puerta del Sol Tiwanaku"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "nota": "imprimir la textura y recortar el arco a mano"
+    },
+    {
+     "id": "d",
+     "nombre": "prisma amarillo",
+     "bbox": [
+      0,
+      25,
+      1265,
+      555
+     ],
+     "accion": "fabricar",
+     "material": "cartulina amarilla mostaza; dos caras en tonos distintos"
+    },
+    {
+     "id": "e",
+     "nombre": "plano de piso beige",
+     "bbox": [
+      0,
+      630,
+      1280,
+      936
+     ],
+     "accion": "fabricar",
+     "material": "papel kraft claro o cartulina beige con textura"
+    },
+    {
+     "id": "f",
+     "nombre": "masa oscura superior derecha",
+     "bbox": [
+      1000,
+      140,
+      2000,
+      370
+     ],
+     "accion": "fabricar",
+     "material": "papel negro o carbón difuminado"
+    }
+   ]
+  },
+  {
+   "id": "03_rostro_abstracto",
+   "archivo": "originales/03_rostro_abstracto.jpg",
+   "retorica": {
+    "titulo": "La máscara",
+    "texto": "El rostro con cuernos se lee como una máscara de Diablada de Oruro: lo festivo y lo minero (el Tío de la mina) sobre fragmentos de pintura colonial y paisaje del Altiplano. Base boliviana: máscaras de Diablada y Morenada, pintura colonial de la escuela de Potosí, paisaje altiplánico. Lo pictórico (sol, campos de color) se fabrica a mano."
+   },
+   "elementos": [
+    {
+     "id": "a",
+     "nombre": "paisaje del Altiplano con edificaciones",
+     "bbox": [
+      1250,
+      590,
+      1870,
+      1000
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Altiplano village landscape Bolivia",
+      "Potosí landscape painting"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "aic"
+     ]
+    },
+    {
+     "id": "b",
+     "nombre": "fragmento de pintura colonial",
+     "bbox": [
+      1320,
+      135,
+      1595,
+      495
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Potosí school painting colonial",
+      "Melchor Pérez de Holguín"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "aic",
+      "cleveland"
+     ]
+    },
+    {
+     "id": "c",
+     "nombre": "máscara de Diablada / textura de máscara",
+     "bbox": [
+      140,
+      580,
+      585,
+      990
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Diablada mask Oruro",
+      "Masks of Bolivia",
+      "Tío de la mina Potosí"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "d",
+     "nombre": "rostro / figura blanca con contorno negro",
+     "bbox": [
+      575,
+      25,
+      1240,
+      1215
+     ],
+     "accion": "fabricar",
+     "material": "papel blanco, contorno con tinta china o pincel; usar el original impreso como plantilla"
+    },
+    {
+     "id": "e",
+     "nombre": "sol rojo",
+     "bbox": [
+      1715,
+      270,
+      1910,
+      470
+     ],
+     "accion": "fabricar",
+     "material": "círculo de papel rojo"
+    },
+    {
+     "id": "f",
+     "nombre": "campo rojo texturado (abajo)",
+     "bbox": [
+      610,
+      975,
+      1800,
+      1320
+     ],
+     "accion": "fabricar",
+     "material": "papel pintado con acrílico rojo, raspado"
+    },
+    {
+     "id": "g",
+     "nombre": "bloques de color (rojo, naranja, amarillo, negro)",
+     "bbox": [
+      30,
+      25,
+      2000,
+      1330
+     ],
+     "accion": "fabricar",
+     "material": "papeles pintados o de color, rasgados"
+    },
+    {
+     "id": "h",
+     "nombre": "formas negras alargadas (peces)",
+     "bbox": [
+      1350,
+      1060,
+      1800,
+      1300
+     ],
+     "accion": "fabricar",
+     "material": "papel negro recortado"
+    }
+   ]
+  },
+  {
+   "id": "04_casa_verde",
+   "archivo": "originales/04_casa_verde.jpg",
+   "retorica": {
+    "titulo": "La carpa solar",
+    "texto": "El invernadero de fondo es una carpa solar del Altiplano; la casa verde es una vivienda de adobe vestida con yareta, la planta-cojín de la puna; abajo, las bandas azul y blanco se vuelven el Salar con agua. Dos mujeres con manta miran el paisaje. Base boliviana: Altiplano, carpas solares, yareta y bofedales, Salar de Uyuni, cielo altiplánico. Complemento: fachadas de vidrio industriales (HABS) si no hay buenas carpas."
+   },
+   "elementos": [
+    {
+     "id": "a",
+     "nombre": "cielo del Altiplano con sol velado",
+     "bbox": [
+      0,
+      0,
+      2000,
+      400
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Altiplano sky clouds Bolivia",
+      "Altiplano storm sky"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "b",
+     "nombre": "carpa solar / invernadero",
+     "bbox": [
+      20,
+      385,
+      1985,
+      790
+     ],
+     "accion": "buscar",
+     "queries": [
+      "greenhouse Altiplano Bolivia",
+      "invernadero Bolivia",
+      "greenhouse glass facade"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse",
+      "loc"
+     ]
+    },
+    {
+     "id": "c",
+     "nombre": "textura de yareta para la casa",
+     "bbox": [
+      985,
+      230,
+      1510,
+      795
+     ],
+     "accion": "buscar",
+     "queries": [
+      "yareta Azorella compacta",
+      "llareta cushion plant"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ],
+     "nota": "imprimir la textura y recortar con forma de casa"
+    },
+    {
+     "id": "d",
+     "nombre": "cimiento / bloque de adobe",
+     "bbox": [
+      1180,
+      690,
+      1600,
+      1030
+     ],
+     "accion": "buscar",
+     "queries": [
+      "adobe house Altiplano Bolivia",
+      "adobe wall ruin Bolivia"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "e",
+     "nombre": "suelo de bofedal / tola",
+     "bbox": [
+      1175,
+      790,
+      1985,
+      1385
+     ],
+     "accion": "buscar",
+     "queries": [
+      "bofedal Bolivia",
+      "tola Altiplano vegetation"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "f",
+     "nombre": "mujeres con manta sentadas",
+     "bbox": [
+      365,
+      765,
+      735,
+      1060
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Aymara women seated Altiplano",
+      "cholitas sitting back view"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "g",
+     "nombre": "figura caminando en el Altiplano",
+     "bbox": [
+      1770,
+      640,
+      1905,
+      935
+     ],
+     "accion": "buscar",
+     "queries": [
+      "man walking Altiplano Bolivia",
+      "Aymara man poncho walking"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "h",
+     "nombre": "plataforma / piscina (bandas azul-gris y blanca)",
+     "bbox": [
+      0,
+      770,
+      1180,
+      1360
+     ],
+     "accion": "fabricar",
+     "material": "papel azul grisáceo y papel blanco texturado"
+    }
+   ]
+  },
+  {
+   "id": "05_montana_muro",
+   "archivo": "originales/05_montana_muro.jpg",
+   "retorica": {
+    "titulo": "El cerro que se come la arquitectura",
+    "texto": "El Cerro Rico de Potosí avanza sobre un edificio moderno: la montaña minera que financió la ciudad colonial (y Europa) y que hoy se hunde por dentro. La placa blanca en V es una cuña o un hito clavado en el cerro. Base boliviana: Cerro Rico, Potosí, arquitectura moderna de La Paz, carretera del Altiplano. Complemento: fachada horizontal moderna (HABS) si hace falta."
+   },
+   "elementos": [
+    {
+     "id": "a",
+     "nombre": "cielo de tormenta sobre Potosí",
+     "bbox": [
+      0,
+      0,
+      2000,
+      900
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Potosí sky storm",
+      "Bolivia storm clouds sunset"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "b",
+     "nombre": "Cerro Rico de Potosí",
+     "bbox": [
+      430,
+      430,
+      1995,
+      880
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Cerro Rico Potosí",
+      "Cerro Rico de Potosí mountain"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "c",
+     "nombre": "fachada blanca moderna con vanos horizontales",
+     "bbox": [
+      100,
+      820,
+      2000,
+      1135
+     ],
+     "accion": "fabricar",
+     "queries": [
+      "modernist building La Paz Bolivia",
+      "modern architecture La Paz",
+      "brutalist concrete facade horizontal windows"
+     ],
+     "material": "cartulina blanca (o gris muy claro) en franja; encima se pegan los vanos negros de (g)",
+     "nota": "antes 'buscar': la mejor foto (Edificio Atelier, La Paz) solo tenía 1024 px; quedaba a 53 dpi"
+    },
+    {
+     "id": "d",
+     "nombre": "asfalto de carretera",
+     "bbox": [
+      0,
+      1120,
+      2000,
+      1530
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Altiplano road asphalt Bolivia",
+      "asphalt texture"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "e",
+     "nombre": "cerros lejanos",
+     "bbox": [
+      0,
+      955,
+      215,
+      1100
+     ],
+     "accion": "buscar",
+     "queries": [
+      "Potosí mountains distance",
+      "Cordillera Real distance"
+     ],
+     "fuentes": [
+      "wikimedia",
+      "openverse"
+     ]
+    },
+    {
+     "id": "f",
+     "nombre": "placa blanca en V",
+     "bbox": [
+      1160,
+      155,
+      1700,
+      710
+     ],
+     "accion": "fabricar",
+     "material": "cartulina blanca, del mismo pliego que la fachada (c)"
+    },
+    {
+     "id": "g",
+     "nombre": "vanos negros",
+     "bbox": [
+      815,
+      905,
+      2000,
+      1130
+     ],
+     "accion": "fabricar",
+     "material": "papel negro mate"
+    }
+   ]
+  }
+ ]
 }
