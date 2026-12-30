@@ -1,0 +1,332 @@
+[
+ {
+  "n": 33,
+  "slug": "isla-de-la-luna",
+  "titulo": "Island of the Moon, Lake Titicaca, Bolivia",
+  "autoria": "I. F. Scheeler",
+  "fecha": "c. 1915",
+  "tecnica": "Panorámica fotográfica",
+  "repositorio": "Library of Congress",
+  "url": "https://www.loc.gov/item/2007663105/",
+  "licencia": {
+   "nombre": "Sin restricciones de publicación conocidas (Library of Congress)",
+   "url": "https://www.loc.gov/item/2007663105/",
+   "nivel": "B",
+   "evidencia": "La ficha dice «No known restrictions on publication» (JSON del ítem en loc.gov)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/33_isla-de-la-luna.jpg",
+    "ancho": 5035,
+    "alto": 717,
+    "bytes": 1083273,
+    "sha256": "2cf1d80ce9a792944cec2c5eba5e34dbdb7afe4ebd77f4aa5c913355c32716c1",
+    "fuente": "https://tile.loc.gov/storage-services/master/pnp/pan/6a24000/6a24200/6a24285u.tif",
+    "formato_fuente": "TIFF",
+    "dimensiones_fuente": [
+     5035,
+     717
+    ],
+    "tratamiento": "TIFF convertido a JPEG"
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "slug": "desde-la-isla-de-la-luna",
+  "titulo": "Lake Titicaca from the Island of the Moon",
+  "autoria": "I. F. Scheeler",
+  "fecha": "c. 1915",
+  "tecnica": "Panorámica fotográfica",
+  "repositorio": "Library of Congress",
+  "url": "https://www.loc.gov/item/2007663103/",
+  "licencia": {
+   "nombre": "Sin restricciones de publicación conocidas (Library of Congress)",
+   "url": "https://www.loc.gov/item/2007663103/",
+   "nivel": "B",
+   "evidencia": "La ficha dice «No known restrictions on publication» (JSON del ítem en loc.gov)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/34_desde-la-isla-de-la-luna.jpg",
+    "ancho": 5876,
+    "alto": 706,
+    "bytes": 1103442,
+    "sha256": "30d2d7cce56620dc9f51f72f63b52f40addb329f3ce7d99b54a1f39a92ed5c32",
+    "fuente": "https://tile.loc.gov/storage-services/master/pnp/pan/6a24000/6a24200/6a24257u.tif",
+    "formato_fuente": "TIFF",
+    "dimensiones_fuente": [
+     5876,
+     706
+    ],
+    "tratamiento": "TIFF convertido a JPEG"
+   }
+  ]
+ },
+ {
+  "n": 35,
+  "slug": "la-paz-ciudad",
+  "titulo": "La Paz, Bolivia",
+  "autoria": "I. F. Scheeler",
+  "fecha": "c. 1915",
+  "tecnica": "Panorámica fotográfica",
+  "repositorio": "Library of Congress",
+  "url": "https://www.loc.gov/item/2007663110/",
+  "licencia": {
+   "nombre": "Sin restricciones de publicación conocidas (Library of Congress)",
+   "url": "https://www.loc.gov/item/2007663110/",
+   "nivel": "B",
+   "evidencia": "La ficha dice «No known restrictions on publication» (JSON del ítem en loc.gov)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/35_la-paz-ciudad.jpg",
+    "ancho": 5186,
+    "alto": 705,
+    "bytes": 1043882,
+    "sha256": "2f2d72d546515fb3be30f5bcc6144e779aa57a6096e7fbcc777496f2ce1aba26",
+    "fuente": "https://tile.loc.gov/storage-services/master/pnp/pan/6a24000/6a24300/6a24383u.tif",
+    "formato_fuente": "TIFF",
+    "dimensiones_fuente": [
+     5186,
+     705
+    ],
+    "tratamiento": "TIFF convertido a JPEG"
+   }
+  ]
+ },
+ {
+  "n": 36,
+  "slug": "la-paz-desde-el-borde",
+  "titulo": "La Paz, Bolivia",
+  "autoria": "I. F. Scheeler",
+  "fecha": "c. 1915",
+  "tecnica": "Panorámica fotográfica",
+  "repositorio": "Library of Congress",
+  "url": "https://www.loc.gov/item/2007663107/",
+  "licencia": {
+   "nombre": "Sin restricciones de publicación conocidas (Library of Congress)",
+   "url": "https://www.loc.gov/item/2007663107/",
+   "nivel": "B",
+   "evidencia": "La ficha dice «No known restrictions on publication» (JSON del ítem en loc.gov)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/36_la-paz-desde-el-borde.jpg",
+    "ancho": 4401,
+    "alto": 700,
+    "bytes": 716002,
+    "sha256": "1621e66015d8f06b6ed628c2a9d7c4817bf506583ee02bbc573727235234ff82",
+    "fuente": "https://tile.loc.gov/storage-services/master/pnp/pan/6a24000/6a24000/6a24013u.tif",
+    "formato_fuente": "TIFF",
+    "dimensiones_fuente": [
+     4401,
+     700
+    ],
+    "tratamiento": "TIFF convertido a JPEG"
+   }
+  ]
+ },
+ {
+  "n": 37,
+  "slug": "medias-lunas-de-cahuapi",
+  "titulo": "Medias lunas de arenisca, Cahuapi",
+  "autoria": "Expedición de Erland Nordenskiöld",
+  "fecha": "1913–1914",
+  "tecnica": "Fotografía de objeto",
+  "repositorio": "Världskulturmuseet, Gotemburgo (SMVK), por medio de Europeana",
+  "url": "https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_1978877",
+  "licencia": {
+   "nombre": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "nivel": "A",
+   "evidencia": "edmRights = http://creativecommons.org/publicdomain/zero/1.0/ (API de Europeana, registro 91609)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/37_medias-lunas-de-cahuapi.jpg",
+    "ancho": 1000,
+    "alto": 722,
+    "bytes": 92252,
+    "sha256": "30abfa584c7ae77c4a0a38f14d480083cdc262f11b371b0e945beb02c704dfe6",
+    "fuente": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1979029/image.jpg",
+    "formato_fuente": "JPEG",
+    "dimensiones_fuente": [
+     1000,
+     722
+    ],
+    "tratamiento": "JPEG original, sin cambios"
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "slug": "balsa-en-el-titicaca",
+  "titulo": "Balsa en el Titicaca",
+  "autoria": "Luis D. Gismondi",
+  "fecha": "antes de 1928",
+  "tecnica": "Fotografía",
+  "repositorio": "Världskulturmuseet, Gotemburgo (SMVK), por medio de Europeana",
+  "url": "https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_1302752",
+  "licencia": {
+   "nombre": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "nivel": "A",
+   "evidencia": "edmRights = http://creativecommons.org/publicdomain/zero/1.0/ (API de Europeana, registro 91609)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/38_balsa-en-el-titicaca.jpg",
+    "ancho": 800,
+    "alto": 575,
+    "bytes": 52335,
+    "sha256": "ac6d98efd63e57c7fda548315d74aa857ad963508597bdd03892ef986af9ae47",
+    "fuente": "https://collections.smvk.se/carlotta-vkm/web/image/zoom/1304336/image.jpg",
+    "formato_fuente": "JPEG",
+    "dimensiones_fuente": [
+     800,
+     575
+    ],
+    "tratamiento": "JPEG original, sin cambios"
+   }
+  ]
+ },
+ {
+  "n": 39,
+  "slug": "lloro-sangre-la-piedra",
+  "titulo": "El noveno capitán, Inga Urcon",
+  "autoria": "Felipe Guaman Poma de Ayala",
+  "fecha": "1615",
+  "tecnica": "Dibujo a tinta",
+  "repositorio": "Det Kongelige Bibliotek, Copenhague, GKS 2232 4º",
+  "url": "https://poma.kb.dk/permalink/2006/poma/161/es/text/",
+  "licencia": {
+   "nombre": "Public Domain Mark 1.0",
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "nivel": "A",
+   "evidencia": "La página del proyecto en poma.kb.dk declara Public Domain Mark 1.0",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/39_lloro-sangre-la-piedra.jpg",
+    "ancho": 830,
+    "alto": 1189,
+    "bytes": 213665,
+    "sha256": "3e185e279abbd6c0269cf2d05815d7935b55066a859f4102241b463f59eea66b",
+    "fuente": "http://img.kb.dk/ha/manus/POMA/poma550/POMA0161v.jpg",
+    "formato_fuente": "JPEG",
+    "dimensiones_fuente": [
+     830,
+     1189
+    ],
+    "tratamiento": "JPEG original, sin cambios"
+   }
+  ]
+ },
+ {
+  "n": 40,
+  "slug": "astrologo-poeta",
+  "titulo": "Astrólogo, poeta que sabe",
+  "autoria": "Felipe Guaman Poma de Ayala",
+  "fecha": "1615",
+  "tecnica": "Dibujo a tinta",
+  "repositorio": "Det Kongelige Bibliotek, Copenhague, GKS 2232 4º",
+  "url": "https://poma.kb.dk/permalink/2006/poma/897/es/text/",
+  "licencia": {
+   "nombre": "Public Domain Mark 1.0",
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "nivel": "A",
+   "evidencia": "La página del proyecto en poma.kb.dk declara Public Domain Mark 1.0",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/40_astrologo-poeta.jpg",
+    "ancho": 830,
+    "alto": 1176,
+    "bytes": 158036,
+    "sha256": "06ab0a44e9510e2d4c60e551b9504a606b99aba52b022b106dd5391cbae975d6",
+    "fuente": "http://img.kb.dk/ha/manus/POMA/poma550/POMA0897v.jpg",
+    "formato_fuente": "JPEG",
+    "dimensiones_fuente": [
+     830,
+     1176
+    ],
+    "tratamiento": "JPEG original, sin cambios"
+   }
+  ]
+ },
+ {
+  "n": 41,
+  "slug": "paso-del-san-mateo",
+  "titulo": "Vue d'un passage sur le Rio St. Mateo",
+  "autoria": "Alcide d'Orbigny",
+  "fecha": "1835–1847",
+  "tecnica": "Litografía",
+  "repositorio": "Biodiversity Heritage Library, por medio de Internet Archive",
+  "url": "https://archive.org/details/voyagedanslamriq81847orbi",
+  "licencia": {
+   "nombre": "Sin copyright vigente (Biodiversity Heritage Library)",
+   "url": "https://archive.org/details/voyagedanslamriq81847orbi",
+   "nivel": "B",
+   "evidencia": "possible-copyright-status = «Not in copyright. The BHL knows of no copyright restrictions on this item.» (metadatos de Internet Archive)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/41_paso-del-san-mateo.jpg",
+    "ancho": 3236,
+    "alto": 4631,
+    "bytes": 3712379,
+    "sha256": "24285b0214621c1abe1034656b71adc5dd0d55bad7a72e66691d362b79e2bdea",
+    "fuente": "https://archive.org/download/voyagedanslamriq81847orbi/page/n46.jpg",
+    "formato_fuente": "JPEG",
+    "dimensiones_fuente": [
+     3236,
+     4631
+    ],
+    "tratamiento": "JPEG original, sin cambios"
+   }
+  ]
+ },
+ {
+  "n": 42,
+  "slug": "estrecho-de-tiquina",
+  "titulo": "Vue du détroit de Tiquina, sur le Lac de Titicaca",
+  "autoria": "Alcide d'Orbigny",
+  "fecha": "1835–1847",
+  "tecnica": "Litografía",
+  "repositorio": "Biodiversity Heritage Library, por medio de Internet Archive",
+  "url": "https://archive.org/details/voyagedanslamriq81847orbi",
+  "licencia": {
+   "nombre": "Sin copyright vigente (Biodiversity Heritage Library)",
+   "url": "https://archive.org/details/voyagedanslamriq81847orbi",
+   "nivel": "B",
+   "evidencia": "possible-copyright-status = «Not in copyright. The BHL knows of no copyright restrictions on this item.» (metadatos de Internet Archive)",
+   "comprobada": "2026-12-30"
+  },
+  "archivos": [
+   {
+    "archivo": "ensayo/laminas/42_estrecho-de-tiquina.jpg",
+    "ancho": 3236,
+    "alto": 4631,
+    "bytes": 2389151,
+    "sha256": "87a069347ebfd2db1fc0911da9fbb27bbf1e2009af2ddef0f1e28ebf8df73333",
+    "fuente": "https://archive.org/download/voyagedanslamriq81847orbi/page/n52.jpg",
+    "formato_fuente": "JPEG",
+    "dimensiones_fuente": [
+     3236,
+     4631
+    ],
+    "tratamiento": "JPEG original, sin cambios"
+   }
+  ]
+ }
+]

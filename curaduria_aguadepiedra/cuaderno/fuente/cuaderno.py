@@ -47,7 +47,7 @@ P = []
 P.append(pliego(
     img(15, 0, 0, 360, 235, (.09, .19, .915, .80), dpi=230, lo=.13, hi=.86, gamma=1.05, curva=4.5, halo=.35, grano=.8),
     caja("verso xg claro", 251, 192, 104, "<p style='padding:0;text-indent:0'>Aguadepiedra</p>", estilo="font-size:44pt;line-height:44pt"),
-    caja("dato claro", 252, 216, 90, "Caput lupinum<br>Cuaderno de investigación visual"),
+    caja("dato claro", 252, 216, 90, "Joaquin Max Cuevas Ventura<br>Cuaderno de investigación visual"),
     caja("dato claro", 12, 216, 90, "32 piezas de archivo abierto<br>para leer junto a un poema"),
     clase="negro", ident="cubierta"))
 
@@ -57,6 +57,7 @@ P.append(pliego(cab(),
     caja("num", 194, 40, 150, "*"),
     caja("tit", 194, 52, 150, "Aguadepiedra"),
     caja("num", 194, 63, 150, "<i>Caput lupinum</i>"),
+    caja("num", 194, 72, 150, "Joaquin Max Cuevas Ventura"),
     img(9, 212, 84, 114, 104, (.12, .06, .93, .62), lo=.28, hi=.8, curva=4, grano=.5),
     caja("cuerpo", 212, 194, 114, parrafos("Este cuaderno acompaña un poema con piezas de museos, bibliotecas y archivos públicos. Las imágenes tapan páginas ajenas, cruzan el lomo y se anotan a lápiz, como en un libro prestado que alguien no devolvió.")),
     ident="portadilla"))
@@ -356,7 +357,7 @@ P.append(pliego(cab("Método y derechos", izq="Biblioteca boliviana"),
     caja("cuerpo", 194, 118, 70, '<div class="sub">Páginas ajenas</div>' + parrafos(
         "Se reproducen páginas de Nasmyth y Carpenter (1885, p. 33), Bandelier (1910, p. 294), Barba (1729, p. 41), Conway (1901, p. 92) y Bertonio (1879, p. 317). El libro de Paredes no declara derechos en Internet Archive: se cita y no se reproduce.")),
     caja("cuerpo", 274, 118, 70, '<div class="sub">Colofón</div>' + parrafos(
-        "Texto: <i>Aguadepiedra / Caput lupinum</i>. Notas y selección hechas para este cuaderno.",
+        "Poema: <i>Aguadepiedra / Caput lupinum</i>, de Joaquin Max Cuevas Ventura. Notas y selección hechas para este cuaderno.",
         "Compuesto en Old Standard, Archivo y Nothing You Could Do. Las anotaciones a lápiz son tipográficas; la raya junto a «of man», en la página de Bandelier, parece de un lector anterior.")),
     ident="colofon"))
 

@@ -1,10 +1,11 @@
 # Aguadepiedra / Caput lupinum: catálogo de la curaduría visual
 
-32 piezas de archivo para leer junto al poema. Cada licencia se comprobó en los metadatos de la fuente antes de descargar el archivo.
+32 piezas de archivo para leer junto al poema de Joaquin Max Cuevas Ventura. Cada licencia se comprobó en los metadatos de la fuente antes de descargar el archivo.
 
 - [`catalogo.json`](catalogo.json): los mismos datos, con dimensiones, huellas SHA-256 y evidencia de derechos.
 - [`imagenes/`](imagenes): los archivos descargados, sin retoques.
 - [`cuaderno/`](cuaderno): el cuaderno de investigación. Allí las imágenes sí están intervenidas.
+- [`ensayo/`](ensayo): *Quedarse piedra*, la investigación imaginada como si hubiera ocurrido antes de escribir el poema.
 - [`libros_bolivia.md`](libros_bolivia.md): libros de Bolivia y del altiplano en Internet Archive.
 - [`scripts/`](scripts): las búsquedas y la verificación, para repetirlas.
 

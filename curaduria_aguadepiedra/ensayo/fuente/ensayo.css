@@ -1,0 +1,30 @@
+.texto{columns:2;column-gap:64mm;column-fill:auto;font-size:13pt;line-height:19pt}
+.texto.una{columns:1}
+.texto p{text-align:justify;hyphens:manual;orphans:2;widows:2}
+.texto p+p{text-indent:4.6mm}
+.texto .cancion{text-indent:0!important;text-align:left;margin:4mm 0 4mm 14mm;font-size:14.5pt;line-height:20pt;break-inside:avoid}
+.texto .cancion+p,.texto .lista+p{text-indent:0}
+.texto .lista{margin:4.4mm 0;break-inside:avoid}
+.texto .lista div{padding-left:9mm;text-indent:-9mm}
+.texto .resto{font-family:Mano,cursive;color:var(--g);font-size:16pt;line-height:22pt;margin:9mm 0 0 6mm;transform:rotate(-1.2deg);transform-origin:0 0;break-inside:avoid}
+.texto .fuentes{font-family:Archivo,sans-serif;font-stretch:88%;font-size:6.9pt;line-height:9.4pt;font-weight:420;margin-top:9mm;break-inside:avoid;padding-top:2mm;border-top:.15mm solid currentColor}
+.capnum{font-size:15pt;line-height:15pt}
+.cap{font-size:50pt;line-height:50pt;letter-spacing:-.018em}
+.inv{font-size:21pt;line-height:26pt;letter-spacing:-.005em}
+.inv div{display:grid;grid-template-columns:1fr 62mm;column-gap:16mm;align-items:baseline;padding:1.55mm 0;border-bottom:.12mm solid #6f6b62}
+.inv span{font-family:Archivo,sans-serif;font-stretch:88%;font-size:7.6pt;line-height:10pt;font-weight:420;letter-spacing:.01em}
+.sumario{font-size:13pt;line-height:21pt}
+.sumario div{display:grid;grid-template-columns:14mm 1fr 10mm}
+.sumario span:last-child{text-align:right}
+.lams{columns:2;column-gap:7mm;font-family:Archivo,sans-serif;font-stretch:86%;font-size:7.3pt;line-height:9.6pt;font-weight:420}
+.lams div{break-inside:avoid;margin-bottom:2.6mm}
+.lams b{font-weight:640}
+.bib{columns:2;column-gap:7mm;font-size:9.2pt;line-height:12.2pt}
+.bib div{break-inside:avoid;margin-bottom:2.3mm;padding-left:4mm;text-indent:-4mm;overflow-wrap:anywhere}
+.nota p{text-align:left}
+.versos{font-size:12.6pt;line-height:18.4pt}
+.versos div{margin-bottom:5.6mm}
+.versos p{padding-left:7mm;text-indent:-7mm}
+.margen p+p{margin-top:2mm}
+.sumario div:last-child{margin-top:7mm}
+.velo{background:radial-gradient(ellipse at 28% 32%,rgba(17,16,14,.8) 0,rgba(17,16,14,.62) 38%,rgba(17,16,14,0) 72%)}
