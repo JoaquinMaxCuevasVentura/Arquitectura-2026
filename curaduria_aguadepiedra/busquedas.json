@@ -1,0 +1,5115 @@
+{
+ "fecha": "2026-12-30",
+ "consultas": [
+  {
+   "repositorio": "met",
+   "consulta": "moon",
+   "resultados": [
+    {
+     "titulo": "The Moon",
+     "autoria": "John Adams Whipple",
+     "fecha": "1857–60",
+     "url": "https://www.metmuseum.org/art/collection/search/262301",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Moon",
+     "autoria": "John Adams Whipple",
+     "fecha": "1857–60",
+     "url": "https://www.metmuseum.org/art/collection/search/263167",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Moon",
+     "autoria": "John Adams Whipple",
+     "fecha": "1857–60",
+     "url": "https://www.metmuseum.org/art/collection/search/263157",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Moon",
+     "autoria": "John Adams Whipple",
+     "fecha": "1857–60",
+     "url": "https://www.metmuseum.org/art/collection/search/263204",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Full Moon",
+     "autoria": "Claude Mellan",
+     "fecha": "1635",
+     "url": "https://www.metmuseum.org/art/collection/search/393543",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moon flask",
+     "autoria": "Henry Slater",
+     "fecha": "ca. 1878–82",
+     "url": "https://www.metmuseum.org/art/collection/search/207779",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moon flask",
+     "autoria": "Minton(s)",
+     "fecha": "1863–72",
+     "url": "https://www.metmuseum.org/art/collection/search/771023",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moon flask",
+     "autoria": "Worcester factory",
+     "fecha": "1878",
+     "url": "https://www.metmuseum.org/art/collection/search/771006",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moon flask",
+     "autoria": "Minton(s)",
+     "fecha": "1870–80",
+     "url": "https://www.metmuseum.org/art/collection/search/771029",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "eclipse",
+   "resultados": [
+    {
+     "titulo": "American Eclipse",
+     "autoria": "Asher Brown Durand",
+     "fecha": "1824",
+     "url": "https://www.metmuseum.org/art/collection/search/394438",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Eclipse of the Sun",
+     "autoria": "W. & F. Langenheim",
+     "fecha": "1854",
+     "url": "https://www.metmuseum.org/art/collection/search/283180",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "[Solar Eclipse from Caroline Island]",
+     "autoria": "H. A. Lawrence",
+     "fecha": "May 6, 1883",
+     "url": "https://www.metmuseum.org/art/collection/search/786870",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "“Eclipse 4000” model banjo",
+     "autoria": "William A. Cole",
+     "fecha": "ca. 1904-1906",
+     "url": "https://www.metmuseum.org/art/collection/search/923340",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Two Philosophers Watching an Eclipse",
+     "autoria": "Pierre Brebiette",
+     "fecha": "1615–42",
+     "url": "https://www.metmuseum.org/art/collection/search/334340",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "lunar photograph",
+   "resultados": [
+    {
+     "titulo": "Lunar Photograph, South Pole",
+     "autoria": "Paul Henry",
+     "fecha": "1890",
+     "url": "https://www.metmuseum.org/art/collection/search/267137",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lunar Panorama #158",
+     "autoria": "National Aeronautics and Space Administration (NASA)",
+     "fecha": "1967",
+     "url": "https://www.metmuseum.org/art/collection/search/786092",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "[Magnified Photograph of Lunar Sample Collected by Apollo 11]",
+     "autoria": "National Aeronautics and Space Administration (NASA)",
+     "fecha": "1969",
+     "url": "https://www.metmuseum.org/art/collection/search/786311",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "[Lunar Surface Photographed by Surveyor V]",
+     "autoria": "National Aeronautics and Space Administration (NASA)",
+     "fecha": "1967",
+     "url": "https://www.metmuseum.org/art/collection/search/284701",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Far Side of the Moon at Apolune",
+     "autoria": "National Aeronautics and Space Administration (NASA)",
+     "fecha": "1967",
+     "url": "https://www.metmuseum.org/art/collection/search/717463",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Crater Aristarchus, Schroter's Valley, and Vicinity",
+     "autoria": "National Aeronautics and Space Administration (NASA)",
+     "fecha": "1967",
+     "url": "https://www.metmuseum.org/art/collection/search/717460",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Crater Kepler and Vicinity",
+     "autoria": "National Aeronautics and Space Administration (NASA)",
+     "fecha": "1967",
+     "url": "https://www.metmuseum.org/art/collection/search/717462",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Close-Up of Crater Copernicus",
+     "autoria": "National Aeronautics and Space Administration (NASA)",
+     "fecha": "November 23, 1966",
+     "url": "https://www.metmuseum.org/art/collection/search/717459",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "eye miniature",
+   "resultados": [
+    {
+     "titulo": "Eye Miniature",
+     "autoria": "British Painter",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/435800",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Eye Miniature",
+     "autoria": "British Painter",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/435797",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Eye Miniature",
+     "autoria": "British Painter",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/435799",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Eye Miniature",
+     "autoria": "British Painter",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/435798",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Eye Miniature",
+     "autoria": "British Painter",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/435801",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lover's Eye locket",
+     "autoria": "",
+     "fecha": "ca. 1840",
+     "url": "https://www.metmuseum.org/art/collection/search/19568",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lover's Eye necklace",
+     "autoria": "",
+     "fecha": "ca. 1840–60",
+     "url": "https://www.metmuseum.org/art/collection/search/19607",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lover's Eye Bracelet",
+     "autoria": "",
+     "fecha": "ca. 1860",
+     "url": "https://www.metmuseum.org/art/collection/search/19563",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lover's Eye bracelet",
+     "autoria": "",
+     "fecha": "ca. 1840–60",
+     "url": "https://www.metmuseum.org/art/collection/search/19608",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lover's Eye ring",
+     "autoria": "",
+     "fecha": "1794",
+     "url": "https://www.metmuseum.org/art/collection/search/19571",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lover’s Eye Watch Fob",
+     "autoria": "",
+     "fecha": "ca. 1820",
+     "url": "https://www.metmuseum.org/art/collection/search/19575",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "water deity",
+   "resultados": [
+    {
+     "titulo": "Water Deity (Chalchiuhtlicue)",
+     "autoria": "",
+     "fecha": "15th–early 16th century",
+     "url": "https://www.metmuseum.org/art/collection/search/307650",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Head of a Water Deity (Chalchiuhtlicue)",
+     "autoria": "",
+     "fecha": "15th–early 16th century",
+     "url": "https://www.metmuseum.org/art/collection/search/307640",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Crocodile amulet",
+     "autoria": "",
+     "fecha": "305–246 BCE",
+     "url": "https://www.metmuseum.org/art/collection/search/544910",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Tlaltecuhtli (earth deity)",
+     "autoria": "Mexica artist(s)",
+     "fecha": "1450-1521",
+     "url": "https://www.metmuseum.org/art/collection/search/307636",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Deity figure",
+     "autoria": "Maya artist",
+     "fecha": "200–600 CE",
+     "url": "https://www.metmuseum.org/art/collection/search/313262",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Chalchiuhtlicue",
+     "autoria": "Mexica artist(s)",
+     "fecha": "1325–1521 CE",
+     "url": "https://www.metmuseum.org/art/collection/search/307651",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Helmet with divine figures beneath a bird with outstretched wings",
+     "autoria": "",
+     "fecha": "ca. 1500–1100 BCE",
+     "url": "https://www.metmuseum.org/art/collection/search/325584",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Rain god pendant",
+     "autoria": "Mexica artist(s)",
+     "fecha": "1325–1521 CE",
+     "url": "https://www.metmuseum.org/art/collection/search/313228",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Water-Moon Avalokiteshvara",
+     "autoria": "Unidentified artist",
+     "fecha": "14th century",
+     "url": "https://www.metmuseum.org/art/collection/search/50360",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Standing Male Deity (possibly Shiva)",
+     "autoria": "",
+     "fecha": "6th century",
+     "url": "https://www.metmuseum.org/art/collection/search/38202",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Water-moon Avalokiteshvara",
+     "autoria": "Unidentified artist",
+     "fecha": "first half of the 14th century",
+     "url": "https://www.metmuseum.org/art/collection/search/36029",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "moses rock",
+   "resultados": [
+    {
+     "titulo": "Moses Striking the Rock",
+     "autoria": "Abraham Bloemaert",
+     "fecha": "1596",
+     "url": "https://www.metmuseum.org/art/collection/search/435680",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses Telling the Israelites to Gather the Manna and Moses Striking the Rock",
+     "autoria": "Giulio Bonasone",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/412502",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses striking the Rock",
+     "autoria": "Anonymous, Italian?, 16th century",
+     "fecha": "1530–50",
+     "url": "https://www.metmuseum.org/art/collection/search/368754",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses Striking the Rock",
+     "autoria": "Luca Giordano",
+     "fecha": "1634–1705",
+     "url": "https://www.metmuseum.org/art/collection/search/338898",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Cartouche with Moses Striking the Rock",
+     "autoria": "Anonymous, French, 18th century",
+     "fecha": "18th century",
+     "url": "https://www.metmuseum.org/art/collection/search/356282",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses Striking the Rock from a set of the Life of Moses",
+     "autoria": "Agostino Melissi",
+     "fecha": "ca. 1650–57",
+     "url": "https://www.metmuseum.org/art/collection/search/220609",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses Telling the Israelites to Gather Manna and Moses Striking the Rock",
+     "autoria": "Giulio Bonasone",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/366742",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses Strikes the Rock, from \"Dalziels' Bible Gallery\"",
+     "autoria": "Sir Edward John Poynter",
+     "fecha": "1865–81",
+     "url": "https://www.metmuseum.org/art/collection/search/642900",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses at right telling the Israelites to gather the manna and at left Moses striking the rock",
+     "autoria": "Giulio Bonasone",
+     "fecha": "1546",
+     "url": "https://www.metmuseum.org/art/collection/search/387541",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Holy Family (recto); Moses striking water from a rock (verso)",
+     "autoria": "Bartholomaeus Ignaz Weiss",
+     "fecha": "mid-18th–early 19th century",
+     "url": "https://www.metmuseum.org/art/collection/search/383904",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moses striking the rock with a stick to bring forth water",
+     "autoria": "Jean-Baptiste Haussard",
+     "fecha": "ca. 1729",
+     "url": "https://www.metmuseum.org/art/collection/search/817550",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Rock Crystal Box",
+     "autoria": "",
+     "fecha": "18th century",
+     "url": "https://www.metmuseum.org/art/collection/search/444832",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "telegraph cable",
+   "resultados": [
+    {
+     "titulo": "Telegraph Cable Fleet at Sea, 1865",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1865–66",
+     "url": "https://www.metmuseum.org/art/collection/search/364369",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "H.M.S. Agamemnon Laying the Atlantic Telegraph Cable in 1858: a Whale Crosses the Line",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1865–66",
+     "url": "https://www.metmuseum.org/art/collection/search/383810",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Heights over Foilhummerum Bay, Valentia, the William Corey Heading Seawards, Laying the Shore-end of the Atlantic Telegraph Cable, July 7th, 1866",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1865–66",
+     "url": "https://www.metmuseum.org/art/collection/search/383833",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Atlantic Telegraph Cable Fleet Assembled at Berehaven (Southwest Coast of Ireland): Ships, the Great Eastern, H.M.S. Terrible, the Alby, the Medway and the William Cory",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1866",
+     "url": "https://www.metmuseum.org/art/collection/search/383832",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Atlantic Telegraph",
+     "autoria": "Sir William Howard Russell",
+     "fecha": "[1866]",
+     "url": "https://www.metmuseum.org/art/collection/search/368962",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Atlantic Telegraph",
+     "autoria": "Sir William Howard Russell",
+     "fecha": "[1866]",
+     "url": "https://www.metmuseum.org/art/collection/search/356571",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Burning of the City Hall New York, on the night of the 17th August 1858 – Supposed to have taken fire from the fire works exhibited in commemoration of the successful laying of the Atlantic telegraph cable",
+     "autoria": "Currier & Ives",
+     "fecha": "1858",
+     "url": "https://www.metmuseum.org/art/collection/search/655617",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "First Telegraph House at Heart's Content, Newfoundland, 1866",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1866",
+     "url": "https://www.metmuseum.org/art/collection/search/364367",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Cable Fleet Leaving Ireland, July 1858",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1865–66",
+     "url": "https://www.metmuseum.org/art/collection/search/383839",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "News Received Through the Atlantic Cable From All Parts of the World, etc.",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1866",
+     "url": "https://www.metmuseum.org/art/collection/search/383838",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Coiling the Cable in the Large Tanks at the Works of the Telegraph Construction and Maintenance Company of Greenwich, 1865",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1865",
+     "url": "https://www.metmuseum.org/art/collection/search/383812",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Telegraph House, Trinity Bay, Newfoundland: Interior View of the Mess Room, 1858",
+     "autoria": "Robert Charles Dudley",
+     "fecha": "1865–66",
+     "url": "https://www.metmuseum.org/art/collection/search/383809",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "fragment face",
+   "resultados": [
+    {
+     "titulo": "Grisaille Fragment with Face",
+     "autoria": "",
+     "fecha": "1220–72",
+     "url": "https://www.metmuseum.org/art/collection/search/475367",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Face Fragment",
+     "autoria": "",
+     "fecha": "4th–7th century",
+     "url": "https://www.metmuseum.org/art/collection/search/478552",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Fragment of a Queen's Face",
+     "autoria": "",
+     "fecha": "ca. 1386–1330 BCE",
+     "url": "https://www.metmuseum.org/art/collection/search/544514",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Vase fragment in the form of a face",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://www.metmuseum.org/art/collection/search/252449",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Face of Senwosret III",
+     "autoria": "",
+     "fecha": "ca. 1878–1840 B.C.",
+     "url": "https://www.metmuseum.org/art/collection/search/544184",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Plate with face, fragmentary",
+     "autoria": "",
+     "fecha": "1st century BCE–1st century CE",
+     "url": "https://www.metmuseum.org/art/collection/search/250228",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Wall fragment of a chalice with Bes face",
+     "autoria": "",
+     "fecha": "ca. 1080–664 BCE",
+     "url": "https://www.metmuseum.org/art/collection/search/553658",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Handle fragment (?)",
+     "autoria": "",
+     "fecha": "100–300 CE",
+     "url": "https://www.metmuseum.org/art/collection/search/751543",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Bottle, Feline face",
+     "autoria": "",
+     "fecha": "7th–4th century BCE",
+     "url": "https://www.metmuseum.org/art/collection/search/308426",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Face from Bottle",
+     "autoria": "",
+     "fecha": "6th–10th century",
+     "url": "https://www.metmuseum.org/art/collection/search/310519",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Fragmentary Face of King Khafre",
+     "autoria": "",
+     "fecha": "ca. 2520–2494 BCE",
+     "url": "https://www.metmuseum.org/art/collection/search/543896",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Face attributed to Ptolemy II Philadelphos or a contemporary",
+     "autoria": "",
+     "fecha": "284–246 BCE",
+     "url": "https://www.metmuseum.org/art/collection/search/548230",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "fox",
+   "resultados": [
+    {
+     "titulo": "Dress",
+     "autoria": "Fox",
+     "fecha": "1896–99",
+     "url": "https://www.metmuseum.org/art/collection/search/159408",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Wedding dress",
+     "autoria": "Fox",
+     "fecha": "1892",
+     "url": "https://www.metmuseum.org/art/collection/search/109795",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Parasol",
+     "autoria": "G. Fox & Company",
+     "fecha": "1885–90",
+     "url": "https://www.metmuseum.org/art/collection/search/157928",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "[Manuscript Letter from W. H. Fox Talbot to Antonio Bertoloni]",
+     "autoria": "William Henry Fox Talbot",
+     "fecha": "1839",
+     "url": "https://www.metmuseum.org/art/collection/search/289191",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "[Manuscript Letter from W. H. Fox Talbot to Antonio Bertoloni]",
+     "autoria": "William Henry Fox Talbot",
+     "fecha": "1839",
+     "url": "https://www.metmuseum.org/art/collection/search/289201",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "[Manuscript Letter from W. H. Fox Talbot to Antonio Bertoloni]",
+     "autoria": "William Henry Fox Talbot",
+     "fecha": "1840",
+     "url": "https://www.metmuseum.org/art/collection/search/289218",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "met",
+   "consulta": "nocturne",
+   "resultados": [
+    {
+     "titulo": "Nocturne",
+     "autoria": "John La Farge",
+     "fecha": "ca. 1885",
+     "url": "https://www.metmuseum.org/art/collection/search/11380",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Nocturne",
+     "autoria": "James McNeill Whistler",
+     "fecha": "1879–80",
+     "url": "https://www.metmuseum.org/art/collection/search/337065",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Nocturne",
+     "autoria": "James McNeill Whistler",
+     "fecha": "1879–80",
+     "url": "https://www.metmuseum.org/art/collection/search/372690",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Nocturne",
+     "autoria": "James McNeill Whistler",
+     "fecha": "1879–80",
+     "url": "https://www.metmuseum.org/art/collection/search/372754",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "cma",
+   "consulta": "moon",
+   "resultados": [
+    {
+     "titulo": "The Moon-Viewing Promontory, from One Hundred Views of Famous Places in Edo",
+     "autoria": "Utagawa Hiroshige (Japanese, 1797–1858)",
+     "fecha": "1857",
+     "url": "https://clevelandart.org/art/1985.320",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Water and Moon (Potala) Guanyin",
+     "autoria": "",
+     "fecha": "900–1100",
+     "url": "https://clevelandart.org/art/1984.7",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Water-Moon Kannon",
+     "autoria": "Gakuō Zōkyū (Japanese, active about 1482–1514)",
+     "fecha": "c. 1500",
+     "url": "https://clevelandart.org/art/1985.110",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Brocade with Djeiran Gazing at the Moon",
+     "autoria": "",
+     "fecha": "1115–1234",
+     "url": "https://clevelandart.org/art/1991.4",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Full Moon on Kanazawa, Musashi",
+     "autoria": "Utagawa Hiroshige (Japanese, 1797–1858)",
+     "fecha": "1857",
+     "url": "https://clevelandart.org/art/1924.967.c",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Carriages used on the Moon and which move by sails",
+     "autoria": "Filippo Morghen (Italian, 1730–after 1807); Jean-Pierre-Louis-Laurent Hoüel (French, 1735–1813)",
+     "fecha": "c. 1769",
+     "url": "https://clevelandart.org/art/2023.19.4",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moon Viewing, from The Tale of Heike",
+     "autoria": "Yosa Buson (Japanese, 1716–1783)",
+     "fecha": "1700s",
+     "url": "https://clevelandart.org/art/1971.233",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Diana and Her Nymphs Departing for the Hunt",
+     "autoria": "Peter Paul Rubens (Flemish, 1577–1640); Workshop",
+     "fecha": "c. 1615",
+     "url": "https://clevelandart.org/art/1959.190",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Autumn Evening with Full Moon on Musashino Plain",
+     "autoria": "",
+     "fecha": "early 1600s",
+     "url": "https://clevelandart.org/art/2000.4",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Full Moon on Kanazawa, Musashi",
+     "autoria": "Utagawa Hiroshige (Japanese, 1797–1858)",
+     "fecha": "1857",
+     "url": "https://clevelandart.org/art/1924.967.a",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Moon Lute (Yueqin)",
+     "autoria": "",
+     "fecha": "1800s",
+     "url": "https://clevelandart.org/art/1918.382",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Woman Looking at the Moon",
+     "autoria": "",
+     "fecha": "1800s",
+     "url": "https://clevelandart.org/art/1985.260",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Full Moon with Crow on Plum Branch",
+     "autoria": "Kawanabe Kyōsai (Japanese, 1831–1889)",
+     "fecha": "1880s",
+     "url": "https://clevelandart.org/art/1930.203",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Tetradrachm: Owl, Crescent Moon, Olive Branch (reverse)",
+     "autoria": "",
+     "fecha": "480–449 BCE",
+     "url": "https://clevelandart.org/art/1920.267.b",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Octafoil Mirror with Lunar Palace",
+     "autoria": "",
+     "fecha": "early 1100s–mid-1200s",
+     "url": "https://clevelandart.org/art/1995.375",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Jar",
+     "autoria": "",
+     "fecha": "1700s",
+     "url": "https://clevelandart.org/art/1983.28",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Tetradrachm: Owl, standing, r., crescent moon and olive branch above (reverse)",
+     "autoria": "",
+     "fecha": "449–440 BCE",
+     "url": "https://clevelandart.org/art/1941.296.b",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Autumn Evening with Full Moon on Musashino Plain",
+     "autoria": "",
+     "fecha": "early 1600s",
+     "url": "https://clevelandart.org/art/2000.4.1",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Autumn Evening with Full Moon on Musashino Plain",
+     "autoria": "",
+     "fecha": "early 1600s",
+     "url": "https://clevelandart.org/art/2000.4.2",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Suite of the most notable things seen by John Wilkins erudite English Bishop during his famous voyage from the Earth to the Moon … dedicated to Sir William Hamilton ambassador to the Court of Naples",
+     "autoria": "Filippo Morghen (Italian, 1730–after 1807); Jean-Pierre-Louis-Laurent Hoüel (French, 1735–1813)",
+     "fecha": "about 1769",
+     "url": "https://clevelandart.org/art/2023.19",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "cma",
+   "consulta": "wolf",
+   "resultados": [
+    {
+     "titulo": "Wolf-Head Barge Fixture",
+     "autoria": "",
+     "fecha": "1–100 CE",
+     "url": "https://clevelandart.org/art/1985.51",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Howling Wolf in a Deep Mountain Valley",
+     "autoria": "Yoshimura Hōryū (Japanese, 1874–1950)",
+     "fecha": "1912",
+     "url": "https://clevelandart.org/art/1989.474",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Howling Wolf",
+     "autoria": "",
+     "fecha": "c. 500–200 BCE",
+     "url": "https://clevelandart.org/art/1986.26",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Triumphal Arch of Maximilian I:  Emperor Maximilian as Patron of Improvements in Artillery and Armor",
+     "autoria": "Wolf Traut (German, c. 1486–1520)",
+     "fecha": "1515–17",
+     "url": "https://clevelandart.org/art/1925.466",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Nativity and Passion of Christ",
+     "autoria": "Wolf Traut (German, c. 1486–1520)",
+     "fecha": "1511",
+     "url": "https://clevelandart.org/art/1968.220",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The game of wolf-running in Tabriz, from an Akbar-nama (Book of Akbar)",
+     "autoria": "Banavari 1 (Indian, active 1550s-1590s)",
+     "fecha": "c. 1595–1600",
+     "url": "https://clevelandart.org/art/2003.38",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Sketch for \"The Wolf Turned Shepherd\" (recto)",
+     "autoria": "Gustave Doré (French, 1832–1883)",
+     "fecha": "c. 1868",
+     "url": "https://clevelandart.org/art/1956.37.a",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The wolf advises the lion to consult the cat, from a Tuti-nama (Tales of a Parrot): Fifteenth Night",
+     "autoria": "",
+     "fecha": "c. 1560",
+     "url": "https://clevelandart.org/art/1962.279.114.a",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The wolf and the jackal, serving as viziers, instigate the lion who pursues the Brahman up a tree, from a Tuti-nama (Tales of a Parrot): Twenty-first Night",
+     "autoria": "",
+     "fecha": "c. 1560",
+     "url": "https://clevelandart.org/art/1962.279.152.a",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Plate 12: Benjamin",
+     "autoria": "Jacob de Gheyn II (Netherlandish, 1565–1629); Karel I van Mander (Netherlandish, 1548–1606)",
+     "fecha": "c. 1589",
+     "url": "https://clevelandart.org/art/2024.145.10",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Wolf Attacking a Man",
+     "autoria": "",
+     "fecha": "400–300 BCE",
+     "url": "https://clevelandart.org/art/1979.88",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Meeting of Joachim and Anna",
+     "autoria": "Wolf Traut (German, c. 1486–1520)",
+     "fecha": "first quarter 1500s",
+     "url": "https://clevelandart.org/art/1969.30",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Pastorals of Virgil, Eclogue I:  The Shepherd Chases away a Wolf",
+     "autoria": "William Blake (British, 1757–1827)",
+     "fecha": "1821",
+     "url": "https://clevelandart.org/art/1934.146",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The merchant’s daughter encounters a wolf and bandits on her way to meet the gardener in order to keep her promise, from a Tuti-nama (Tales of a Parrot): Twelfth Night",
+     "autoria": "",
+     "fecha": "c. 1560",
+     "url": "https://clevelandart.org/art/1962.279.99.b",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Album of Daoist and Buddhist Themes: Search the Mountain: Leaf 46",
+     "autoria": "",
+     "fecha": "1200s",
+     "url": "https://clevelandart.org/art/2004.1.46",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Miss Alexander",
+     "autoria": "Henry Wolf (American, 1852–1916)",
+     "fecha": "1907",
+     "url": "https://clevelandart.org/art/1924.986",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "First Flemish Rebellion",
+     "autoria": "Wolf Traut (German, c. 1486–1520)",
+     "fecha": "1512–1515",
+     "url": "https://clevelandart.org/art/1922.348",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Landscape with Cottage and Cows Surrounded by Various Sketches",
+     "autoria": "Henry Wolf (American, 1852–1916)",
+     "fecha": "1870–1916",
+     "url": "https://clevelandart.org/art/1981.42",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Cynthia",
+     "autoria": "Henry Wolf (American, 1852–1916)",
+     "fecha": "1867–1916",
+     "url": "https://clevelandart.org/art/1924.991",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "My Mother",
+     "autoria": "Henry Wolf (American, 1852–1916)",
+     "fecha": "1905",
+     "url": "https://clevelandart.org/art/1940.823",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "cma",
+   "consulta": "melancholy",
+   "resultados": [
+    {
+     "titulo": "Melancholy",
+     "autoria": "Odilon Redon (French, 1840–1916)",
+     "fecha": "c. 1868",
+     "url": "https://clevelandart.org/art/1927.299",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Evening, Melancholy I",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1896",
+     "url": "https://clevelandart.org/art/1959.82",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Sweet Melancholy",
+     "autoria": "Joseph-Marie Vien (French, 1716–1809)",
+     "fecha": "1756",
+     "url": "https://clevelandart.org/art/1996.1",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Saint Lawrence",
+     "autoria": "Tilman Riemenschneider (German, active Würzburg, c. 1460–1531)",
+     "fecha": "1502–8",
+     "url": "https://clevelandart.org/art/1959.42",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Head of a Tahitian Woman",
+     "autoria": "Paul Gauguin (French, 1848–1903)",
+     "fecha": "1891",
+     "url": "https://clevelandart.org/art/1949.439",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Saint Stephen",
+     "autoria": "Tilman Riemenschneider (German, active Würzburg, c. 1460–1531)",
+     "fecha": "1502–8",
+     "url": "https://clevelandart.org/art/1959.43",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Melencolia I",
+     "autoria": "Albrecht Dürer (German, 1471–1528)",
+     "fecha": "1514",
+     "url": "https://clevelandart.org/art/1926.211",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "David Playing the Harp before Saul",
+     "autoria": "Lucas van Leyden (Netherlandish, 1494–about 1533)",
+     "fecha": "c. 1508",
+     "url": "https://clevelandart.org/art/1923.774",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Contemplator",
+     "autoria": "Eugène Carrière (French, 1849–1906)",
+     "fecha": "1901",
+     "url": "https://clevelandart.org/art/1946.283",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Melancholy",
+     "autoria": "Nicolas-François Chifflart (French, 1825–1901); Francois Liénard, Paris",
+     "fecha": "1877",
+     "url": "https://clevelandart.org/art/2003.414",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Evening Mood-Lidingö",
+     "autoria": "Eugène Jansson (Swedish, 1862–1915)",
+     "fecha": "1900",
+     "url": "https://clevelandart.org/art/2005.4",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Ivy Lane",
+     "autoria": "Fukae Roshū (Japanese, 1699–1757)",
+     "fecha": "1700s",
+     "url": "https://clevelandart.org/art/1954.127",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Italian Landscape",
+     "autoria": "John Robert Cozens (British, 1752–1797)",
+     "fecha": "c. 1790–92",
+     "url": "https://clevelandart.org/art/1997.137",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Brooklyn Bridge, New York",
+     "autoria": "Edwin Kaufman (American, 1906–1939)",
+     "fecha": "1927",
+     "url": "https://clevelandart.org/art/1942.910",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Christ",
+     "autoria": "Odilon Redon (French, 1840–1916); Lemercier & Cie.",
+     "fecha": "1887",
+     "url": "https://clevelandart.org/art/1956.298",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "The Return of the Holy Family from Egypt",
+     "autoria": "Claude Simpol (French, c. 1666–before 1711)",
+     "fecha": "c. 1695–1700",
+     "url": "https://clevelandart.org/art/2025.6",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Emaciated Crouching Figure",
+     "autoria": "",
+     "fecha": "c. 100 BCE–300 CE",
+     "url": "https://clevelandart.org/art/1990.261",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Sketchbook, page 16: Melancholy Figure ",
+     "autoria": "Ernest Meissonier (French, 1815–1891)",
+     "fecha": "c. 1860s",
+     "url": "https://clevelandart.org/art/1992.344.p",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Cover",
+     "autoria": "Édouard Vuillard (French, 1868–1940); Auguste Clot (French, 1858–1936); Ambroise Vollard (French, 1867–1939)",
+     "fecha": "1899",
+     "url": "https://clevelandart.org/art/1951.65.1",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Portrait of Mrs. George Collier",
+     "autoria": "Joshua Reynolds (British, 1723–1792)",
+     "fecha": "18th century",
+     "url": "https://clevelandart.org/art/1920.514",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "cma",
+   "consulta": "munch",
+   "resultados": [
+    {
+     "titulo": "Woman with Red Hair and Green Eyes (The Sin)",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1901",
+     "url": "https://clevelandart.org/art/1983.185",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Evening, Melancholy I",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1896",
+     "url": "https://clevelandart.org/art/1959.82",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Summer Night  (The Voice)",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1895",
+     "url": "https://clevelandart.org/art/1986.17",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "From Max Linde's House: Theodor Linde",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1902",
+     "url": "https://clevelandart.org/art/1962.397",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Evening Mood-Lidingö",
+     "autoria": "Eugène Jansson (Swedish, 1862–1915)",
+     "fecha": "1900",
+     "url": "https://clevelandart.org/art/2005.4",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Head of a Man",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1906, printed 1917–18)",
+     "url": "https://clevelandart.org/art/1998.378",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Alpha and Omega:  The Wife Omega and the Donkey",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1908–9",
+     "url": "https://clevelandart.org/art/1952.80",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Alpha and Omega:  Omega's Flight",
+     "autoria": "Edvard Munch (Norwegian, 1863–1944)",
+     "fecha": "1908–9",
+     "url": "https://clevelandart.org/art/1952.81",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Mother and Child",
+     "autoria": "Koshiro Onchi (Japanese, 1891–1955)",
+     "fecha": "c. 1915–1955",
+     "url": "https://clevelandart.org/art/1959.240",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "cma",
+   "consulta": "eclipse",
+   "resultados": [
+    {
+     "titulo": "Nine Celestial Bodies (Navagraha)",
+     "autoria": "",
+     "fecha": "700s",
+     "url": "https://clevelandart.org/art/1971.61",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Leaf from a Book of Hours: The Nativity (recto) and Text (verso)",
+     "autoria": "",
+     "fecha": "c. 1430",
+     "url": "https://clevelandart.org/art/2014.23",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Leaf from a Book of Hours: Text (verso)",
+     "autoria": "",
+     "fecha": "c. 1430",
+     "url": "https://clevelandart.org/art/2014.23.b",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Leaf from a Book of Hours: The Nativity (recto)",
+     "autoria": "",
+     "fecha": "c. 1430",
+     "url": "https://clevelandart.org/art/2014.23.a",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "cma",
+   "consulta": "lunar",
+   "resultados": [
+    {
+     "titulo": "Octafoil Mirror with Lunar Palace",
+     "autoria": "",
+     "fecha": "early 1100s–mid-1200s",
+     "url": "https://clevelandart.org/art/1995.375",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Tray Portraying Courtly Pleasures",
+     "autoria": "",
+     "fecha": "1240s",
+     "url": "https://clevelandart.org/art/1945.386",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Beggars and Street Characters",
+     "autoria": "Zhou Chen (Chinese, c. 1450–c. 1536)",
+     "fecha": "1516",
+     "url": "https://clevelandart.org/art/1964.94",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Eight-foiled Mirror with Flower and Phoenix Design",
+     "autoria": "",
+     "fecha": "1100s",
+     "url": "https://clevelandart.org/art/1921.660",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Floral-shaped Cup and Saucer with Inlaid Chrysanthemum Design",
+     "autoria": "",
+     "fecha": "1100s-1200s",
+     "url": "https://clevelandart.org/art/1928.171",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Flower-shaped Mirror",
+     "autoria": "",
+     "fecha": "1100s",
+     "url": "https://clevelandart.org/art/1932.12",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Three Friends of Winter",
+     "autoria": "",
+     "fecha": "1700s",
+     "url": "https://clevelandart.org/art/2025.119",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Mirror",
+     "autoria": "",
+     "fecha": "918–1392",
+     "url": "https://clevelandart.org/art/1921.658",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Flower-Shaped Mirror",
+     "autoria": "",
+     "fecha": "1100s–1200s",
+     "url": "https://clevelandart.org/art/1917.678",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Melon-shaped Ewer with Incised Peony Design",
+     "autoria": "",
+     "fecha": "1200s",
+     "url": "https://clevelandart.org/art/1921.618",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Orchid Pavilion Gathering",
+     "autoria": "Soga Shōhaku (Japanese, 1730–1781)",
+     "fecha": "1777",
+     "url": "https://clevelandart.org/art/1979.53",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Lunar Law",
+     "autoria": "Charles Meryon (French, 1821–1868)",
+     "fecha": "1866",
+     "url": "https://clevelandart.org/art/1954.939",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Zhong Kui Supported by Ghosts",
+     "autoria": "Luo Ping (Chinese, 1733–1799)",
+     "fecha": "1700s",
+     "url": "https://clevelandart.org/art/1959.185",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Melon-shaped Ewer with Incised Peony Design",
+     "autoria": "",
+     "fecha": "918–1392",
+     "url": "https://clevelandart.org/art/1921.618.a",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Melon-shaped Ewer with Incised Peony Design (lid)",
+     "autoria": "",
+     "fecha": "918–1392",
+     "url": "https://clevelandart.org/art/1921.618.b",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Hotohoto Festival at Izumo Grand Shrine, from the series Views of Famous Places in the Sixty-odd Provinces",
+     "autoria": "Utagawa Hiroshige (Japanese, 1797–1858)",
+     "fecha": "1853",
+     "url": "https://clevelandart.org/art/1985.311",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Wine Cup (pair)",
+     "autoria": "",
+     "fecha": "1900s",
+     "url": "https://clevelandart.org/art/2000.1001",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Mirror",
+     "autoria": "",
+     "fecha": "918–1392",
+     "url": "https://clevelandart.org/art/1917.680",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Mirror with Scroll Design",
+     "autoria": "",
+     "fecha": "918–1392",
+     "url": "https://clevelandart.org/art/1921.659",
+     "derechos": "CC0"
+    },
+    {
+     "titulo": "Bowl",
+     "autoria": "",
+     "fecha": "1700s",
+     "url": "https://clevelandart.org/art/1983.1036",
+     "derechos": "CC0"
+    }
+   ]
+  },
+  {
+   "repositorio": "wellcome",
+   "consulta": "wolf tracks",
+   "resultados": [
+    {
+     "titulo": "Above, an emaciated wolf in a rocky landscape, below, its tracks. Etching by J.E. Ridinger.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/crwxf448",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Various sets of animal tracks in one table, including those of wild boar, wolves, goats, lynx and hares. Etching by J. E. Ridinger.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/rxg33hj6",
+     "derechos": "pdm"
+    }
+   ]
+  },
+  {
+   "repositorio": "wellcome",
+   "consulta": "écorché skin",
+   "resultados": [
+    {
+     "titulo": "The skin of an écorché. Ink drawing, Tibet.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/ufwk6xs6",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A male écorché figure holding the skin of his legs in his right hand and the skin of his arms in his left hand. Engraving by G. Bonasone, 155-.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/rur4pnud",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "A male écorché figure holding the skin of his legs in his right hand and the skin of his arms in his left hand. Engraving by G. Bonasone, 155-.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/rur4pnud",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A male écorché figure in three-quarter view seen from the right, holding the skin of his legs in his right hand. Engraving by G. Bonasone, 155-.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/aavkszv6",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "A male écorché figure in three-quarter view seen from the right, holding the skin of his legs in his right hand. Engraving by G. Bonasone, 155-.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/aavkszv6",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A male écorché figure, of whom only the right side of his body has been flayed. He holds the removed skin of his right side in his right hand and pulls back the skin of his left abdomen with his left hand. Engraving by G. Bonasone, 155-.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/nxv5kvh9",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "A male écorché figure, of whom only the right side of his body has been flayed. He holds the removed skin of his right side in his right hand and pulls back the skin of his left abdomen with his left hand. Engraving by G. Bonasone, 155-.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/nxv5kvh9",
+     "derechos": "pdm"
+    }
+   ]
+  },
+  {
+   "repositorio": "wellcome",
+   "consulta": "petrifying",
+   "resultados": [
+    {
+     "titulo": "Diseases of the ovary - petrified foetus",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/msnaawtg",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Indian Medicinal Plants and Drugs. Fragments of a Petrified tree",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/afzpnmbe",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Geography: petrified waterfalls in North America. Coloured wood engraving by C. Whymper.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/bbgv9c2d",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "[Leaflet advertising the exhibition of The Petrified Man from Tucapel, Chile, in the Trance Room of the Royal Aquarium, London].",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/bkqavzbs",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "The witch of Endor conjures up the ghost of Samuel at the request of Saul, who lies petrified on the ground. Engraving by R.I. Martin after B. West.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/qpte6qsc",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "The witch of Endor conjures up the ghost of Samuel at the request of Saul, who lies petrified on the ground. Engraving by W. Raddon, 1811, after B. West.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/hc5rmcps",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "The Dropping Well, Knaresborough, Yorkshire, with the ruins of Knaresborough Castle. Line engraving after T. Smith of Derby.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/ef5c57wg",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "The Dropping Well, Knaresborough, Yorkshire: the waters, three visitors attended by two servants in the foreground, and the ruins of Knaresborough Castle in the background. Engraving by F. Vivares after T. Smith of Derby, 1747.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/nz8ka82f",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Engraving from Micrographia, 1665, by Robert Hooke.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/zgpg8yh9",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "N. Grew, Musaeum Regalis Societatis",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/zytwss2h",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "A face void of all discernible connection with temperament or expression. Drawing, c. 1792.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/hmpprk68",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A stockbroker feigning deafness to avoid paying the man who claims to have restored his hearing. Coloured etching, 1786.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/uumb5pg3",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A stockbroker feigning deafness to avoid paying the man who claims to have restored his hearing. Coloured etching, 1786.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/uumb5pg3",
+     "derechos": "pdm"
+    }
+   ]
+  },
+  {
+   "repositorio": "wellcome",
+   "consulta": "amulet stone bolivia",
+   "resultados": [
+    {
+     "titulo": "Amuletic stone animals to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/gtamxnt4",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic stone animals to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/v6c9gwxv",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic stone animals to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/fprbt972",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic stone animals to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/nzvdpucb",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic stone figurines to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/p9mz2v85",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic stone figurines to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/mee9y382",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic stone figurines to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/nganwhqw",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic stone figurines to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/f73kqxdh",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic objects of stone to ensure fertility, Bolivia.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/p4vqkhtk",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic objects of stone to ensure fertility, Bolivia. In the form of square plaques, decorated.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/dpxeu6fx",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic objects of stone to ensure fertility, Bolivia. In the form of a group of animals. Photographed to show their heads.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/ufqjx93k",
+     "derechos": "cc-by"
+    },
+    {
+     "titulo": "Amuletic objects of stone to ensure fertility, Bolivia. In the form of a group of animals. Photographed to show their heads.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/gg7cyshh",
+     "derechos": "cc-by"
+    }
+   ]
+  },
+  {
+   "repositorio": "wellcome",
+   "consulta": "physiognomy expression",
+   "resultados": [
+    {
+     "titulo": "A man whose physiognomy expresses (according to Lavater) truth, precision, harmony, calmness and expression. Engraving by Barlow, 19th century, after P. de Champagne.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/kenkrf44",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Four physiognomies expressing evil characters. Drawing, c. 1792.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/xr8tvpxv",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A man whose physiognomy expresses thoughtfulness. Drawing, c. 1791.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/wymeeyt7",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Physiognomy of a man expressing docility. Drawing, c. 1789.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/qfcxtk6b",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Two demonic physiognomies, expressive of malignity. Drawing, c. 1789.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/ae4ey284",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Four physiognomies expressing the propensity to command. Drawing, c. 1792.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/yy83sg5h",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Two masks showing physiognomies expressing complaisance (left) and probity (right). Drawing, c. 1789.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/wk7zs876",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A physiognomy expressing weakness and affectation. Drawing, c. 1789, after J.M. Schmutzer.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/mhya42ez",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A woman, the physiognomy of whom expresses attention excited by desire. Drawing, c. 1794.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/t2ges28z",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Eyes expressing an energetic character, according to Lavater's system of physiognomy. Drawing, c. 1794.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/t7hdxkzy",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A man whose physiognomy expresses penetration, quickness, and a talent for communication. Drawing, c. 1789.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/cetzek8u",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A wife, her physiognomy expressing good temper and humour according to Lavater. Drawing, c. 1789.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/j8x4xyk3",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Eyes expressing a noble and magnanimous character with an ordered mind, according to Lavater's method of physiognomy. Drawing, c. 1794.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/y27cq542",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A man whose physiognomy expresses, according to Lavater, openness of mind, taste, a happy memory, and wit. Drawing, c. 1789.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/qak7xf6u",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A woman whose physiognomy expresses (according to Lavater) weakness, affectation and languor. Engraving by Barlow, 19th century, after J.M. Schmutzer.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/qvk9jj55",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A man whose face expresses (according to the study of physiognomy) austerity blended with wit and rhetorical powers. Engraving by Barlow, 19th century.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/qhp8qvz6",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Head of a man screaming. Engraving after Michelangelo.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/a38z2gj7",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Head of a man screaming. Engraving after Michelangelo.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/a38z2gj7",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Ten faces expressing the human passions. Engraving by Barlow after C. Le Brun.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/xgbhyt9g",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A man's face inclined forward, expressing compassion. Engraving by M. Engelbrecht (?), 1732, after C. Le Brun.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/xjvxfdj9",
+     "derechos": "pdm"
+    }
+   ]
+  },
+  {
+   "repositorio": "wellcome",
+   "consulta": "moon",
+   "resultados": [
+    {
+     "titulo": "Astronomy: the surface of the moon. Engraving.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/eaf5rrag",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: the surface of the moon. Engraving.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/vgd42upc",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: the surface of the moon. Lithograph.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/tkxxyke6",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: a diagram of the phases of the moon. Engraving.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/znkua2x9",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A man seducing a woman beneath an autumn moon. Gouache painting.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/mparwqqk",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "The moon, viewed in oblique sunlight. Stipple engraving, 1806, by J. Russell.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/vzwdqcpe",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "The moon, viewed in oblique sunlight. Stipple engraving, 1806, by J. Russell.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/vzwdqcpe",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Cupid engraving at a table in a moon-lit garret. Wood engraving.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/ycc45sgt",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "God creates the sun, moon and earth. Etching by H. Moses after A. Canova.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/ewkv8ckm",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Design for a box with owls perched on branches against a full moon. Gouache.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/jnyrt9jk",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: craters on the moon. Colour lithograph by E.M. Williams after J. Nasmyth, 1863.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/sar2r5zx",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: a diagram of the phases of the moon, and the rings of Saturn. Engraving.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/nas5cwfs",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: the 28 phases of the moon in a lunar month. Engraving by P. Miotte.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/kfzjpurt",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Design for a box with owls perched on branches against a full moon. Gouache drawing.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/aurv5xrg",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Diana [Artemis] as goddess of the moon. Engraving by J. Matham, 1615, after H. Goltzius.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/sb55yawd",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Strolling in town on a summer's evening under a full moon. Colour woodcut, ca. 1900.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/mkmahhby",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: five diagrams of the surface of the moon, during its phases. Aquatint after Galileo Galilei.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/dazkxbh5",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Joshua commanding the sun and moon to stand still. Engraving by J. Brunetti after A. Martinez.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/ah9zvv7f",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "A young woman with a moon-shaped head-band (Diana). Etching by S. Ireland after W. Hogarth.",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/q5rjdd2c",
+     "derechos": "pdm"
+    },
+    {
+     "titulo": "Astronomy: a terrestrial globe, with a device for projecting the shadow of the moon. Engraving [before 1764].",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://wellcomecollection.org/works/jjzy79ux",
+     "derechos": "pdm"
+    }
+   ]
+  },
+  {
+   "repositorio": "ia",
+   "consulta": "title:(moon) AND mediatype:texts AND date:[1800-01-01 TO 1925-12-31]",
+   "resultados": [
+    {
+     "titulo": "East of the sun and west of the moon : old tales from the North",
+     "autoria": [
+      "Asbjørnsen, Peter Christen, 1812-1885",
+      "Moe, Jørgen Engebretsen, 1813-1882",
+      "Dasent, George Webbe, Sir, 1817-1896",
+      "Nielsen, Kay Rasmus, 1886-1957"
+     ],
+     "fecha": "1922-01-01",
+     "url": "https://archive.org/details/eastofsunwestofm00asbj",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The history of the Moon family",
+     "autoria": "Moon, William H",
+     "fecha": "1920-01-01",
+     "url": "https://archive.org/details/historyofmoonfam00moon",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The moon and sixpence",
+     "autoria": "Maugham, W. Somerset (William Somerset), 1874-1965",
+     "fecha": "1919-01-01",
+     "url": "https://archive.org/details/cu31924059126585",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Aristarchus of Samos, the ancient Copernicus ; a history of Greek astronomy to Aristarchus, together with Aristarchus's Treatise on the sizes and distances of the sun and moon : a new Greek text with translation and notes",
+     "autoria": [
+      "Heath, Thomas Little, Sir, 1861-1940",
+      "Aristarchus, of Samos"
+     ],
+     "fecha": "1913-01-01",
+     "url": "https://archive.org/details/aristarchusofsam00heatuoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The story of the sun, moon, and stars",
+     "autoria": "Giberne, Agnes, 1845- [from old catalog]",
+     "fecha": "1898-01-01",
+     "url": "https://archive.org/details/storyofsunmoonst00gibe",
+     "derechos": "The Library of Congress is unaware of any copyright restrictions for this item."
+    },
+    {
+     "titulo": "Manorama Year Book Destination Moon India Spacy Odyssey",
+     "autoria": "Not Available",
+     "fecha": "1901-01-01",
+     "url": "https://archive.org/details/in.ernet.dli.2015.114880",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "What the moon saw : and other tales",
+     "autoria": [
+      "Andersen, H. C. (Hans Christian), 1805-1875",
+      "Dulcken, H. W. (Henry William), 1832-1894",
+      "Bayes, Alfred Walter, 1832-1909",
+      "Dalziel, Edward, 1817-1905",
+      "Dalziel, George, 1815-1902"
+     ],
+     "fecha": "1866-01-01",
+     "url": "https://archive.org/details/whatmoonsawother00andeiala",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Tables of the motion of the moon",
+     "autoria": [
+      "Brown, Ernest W. (Ernest William), 1866-1938",
+      "Hedrick, Henry Benjamin, b. 1865"
+     ],
+     "fecha": "1919-01-01",
+     "url": "https://archive.org/details/tablesofmotionof04browrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Spreading the news, [and] The rising of the moon",
+     "autoria": [
+      "Gregory, Lady, 1852-1932",
+      "Hyde, Douglas, 1860-1949"
+     ],
+     "fecha": "1906-01-01",
+     "url": "https://archive.org/details/spreadingnewsand00greguoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The essence of astronomy; things every one should know about the sun, moon, and stars",
+     "autoria": "Putnam, Edmund W. (Edmund Whitman), 1882-1940",
+     "fecha": "1914-01-01",
+     "url": "https://archive.org/details/essenceofastrono00putnrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "A Digit Of The Moon",
+     "autoria": "F.W. Bain",
+     "fecha": "1919-01-01",
+     "url": "https://archive.org/details/ADigitOfTheMoon",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Plutarch on the face which appears on the orb of the Moon : translation and notes, with appendix",
+     "autoria": [
+      "Plutarch",
+      "Prickard, A. O. (Arthur Octavius), 1843-1939"
+     ],
+     "fecha": "1911-01-01",
+     "url": "https://archive.org/details/plutarchonfacewh00plut",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Moon lore",
+     "autoria": "Harley, Timothy",
+     "fecha": "1885-01-01",
+     "url": "https://archive.org/details/moonlore00harl",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Tables of the motion of the moon",
+     "autoria": [
+      "Brown, Ernest W. (Ernest William), 1866-1938",
+      "Hedrick, Henry Benjamin, b. 1865"
+     ],
+     "fecha": "1919-01-01",
+     "url": "https://archive.org/details/tablesofmotionof03browrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "East O'The Sun And West O'The Moon: With Other Norwegian Folk Tales",
+     "autoria": "",
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/thoeast",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "From the earth to the moon and round the moon",
+     "autoria": "Verne, Jules, 1828-1905",
+     "fecha": "1900-01-01",
+     "url": "https://archive.org/details/fromearthtomoonr00vern",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The first men in the moon",
+     "autoria": "Wells, H. G. (Herbert George), 1866-1946",
+     "fecha": "1901-01-01",
+     "url": "https://archive.org/details/firstmeninmoo00well",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "East of the sun and west of the moon; old tales from the north",
+     "autoria": [
+      "Asbjørnsen, Peter Christen, 1812-1885",
+      "Moe, Jørgen Engebretsen, 1813-1882",
+      "Nielsen, Kay",
+      "Dasent, George Webbe, Sir, 1817-1896"
+     ],
+     "fecha": "1900-01-01",
+     "url": "https://archive.org/details/eastofsunandwest00asbjrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Prabôdha chandrôdaya, or, Rise of the moon of intellect: a spiritual drama ; and, Âtma bodha, or, The knowledge of self [microform]",
+     "autoria": [
+      "Krsnamisra",
+      "Sankaracarya"
+     ],
+     "fecha": "1893-01-01",
+     "url": "https://archive.org/details/prabdhachandr00krsnrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Emily of New Moon",
+     "autoria": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+     "fecha": "1923-01-01",
+     "url": "https://archive.org/details/emilyofnewmoon00mont_1",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Aristarchus of Samos, the ancient Copernicus; a history of Greek astronomy to Aristarchus, together with Aristarchus's Treatise on the sizes and distances of the sun and moon",
+     "autoria": [
+      "Heath, Thomas Little, Sir, 1861-1940",
+      "Aristarchus, of Samos. On the sizes and distances of the sun and moon. English & Greek. 1913"
+     ],
+     "fecha": "1913-01-01",
+     "url": "https://archive.org/details/aristarchusofsam00heat",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The moon hoax; or, A discovery that the moon has a vast population of human beings",
+     "autoria": [
+      "Locke, Richard Adams, 1800-1871",
+      "Nicollet, J. N. (Joseph Nicolas), 1786-1843"
+     ],
+     "fecha": "1859-01-01",
+     "url": "https://archive.org/details/moonhoax00Lock",
+     "derechos": "Public domain. The Library considers that this work is no longer under copyright protection"
+    },
+    {
+     "titulo": "The moon : considered as a planet, a world, and a satellite",
+     "autoria": [
+      "Nasmyth, James Hall, 1808-1890",
+      "Carpenter, James, 1840-1899"
+     ],
+     "fecha": "1874-01-01",
+     "url": "https://archive.org/details/moonconsideredas00nasmrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The moon considered as a planet, a world, and a satellite",
+     "autoria": [
+      "Nasmyth, James, 1808-1890",
+      "Carpenter, James, 1840-1899"
+     ],
+     "fecha": "1885-01-01",
+     "url": "https://archive.org/details/consideredasmoon00nasmrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The moon and sixpence",
+     "autoria": "Maugham, W. Somerset (William Somerset), 1874-1965",
+     "fecha": "1919-01-01",
+     "url": "https://archive.org/details/moonsixpence00mauguoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Endymion : the man in the moon : played before the Queen's Majesty at Greenwich on Candlemas Day, at night, by the children of Paul's",
+     "autoria": [
+      "Lyly, John, 1554?-1606",
+      "Baker, George Pierce, 1866-1935"
+     ],
+     "fecha": "1894-01-01",
+     "url": "https://archive.org/details/endymionmaninmoo00lylyuoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Tables of the moon : constructed for the use of the American ephemeris and nautical almanac",
+     "autoria": [
+      "Peirce, Benjamin, 1809-1880",
+      "Making of America Project",
+      "United States Naval Observatory. Nautical Almanac Office"
+     ],
+     "fecha": "1865-01-01",
+     "url": "https://archive.org/details/tablesofmooncons00peirrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "What the moon saw : and other tales",
+     "autoria": [
+      "Andersen, H. C. (Hans Christian), 1805-1875",
+      "Dulcken, H. W. (Henry William), 1832-1894",
+      "Bayes, Alfred Walter, 1832-1909",
+      "Dalziel, Edward, 1817-1905",
+      "Dalziel, George, 1815-1902"
+     ],
+     "fecha": "1871-01-01",
+     "url": "https://archive.org/details/whatmoonsaw00andeiala",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The Moon And The Bonfire",
+     "autoria": "Pavese, Cesare",
+     "fecha": "1919-01-01",
+     "url": "https://archive.org/details/in.ernet.dli.2015.149109",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Tables of the motion of the moon",
+     "autoria": [
+      "Brown, Ernest W. (Ernest William), 1866-1938",
+      "Hedrick, Henry Benjamin, b. 1865"
+     ],
+     "fecha": "1919-01-01",
+     "url": "https://archive.org/details/tablesofmotionof12browrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The new American practical navigator : being an epitome of navigation; containing all the tables necessary to be used with the Nautical almanac in determining the latitude, and the longitude by lunar observations, and keeping a complete reckoning at sea ... The whole exemplified in a journal, kept from Boston to Madeira, in which all the rules of navigation are introduced ... With an appendix, containing methods of calculating eclipses of the sun and moon, and occultations of the fixed stars ...",
+     "autoria": [
+      "Bowditch, Nathaniel, 1773-1838",
+      "Bowditch, Jonathan Ingersoll, 1806-1889"
+     ],
+     "fecha": "1861-01-01",
+     "url": "https://archive.org/details/newamericanpract00bowdrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Earthology; humanity characterized by the earth, sun, and zodiac, with prognostications from the moon",
+     "autoria": "Raphael, Albert",
+     "fecha": "1901-01-01",
+     "url": "https://archive.org/details/earthologyhumani00raph",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The first men in the moon",
+     "autoria": "Wells, H. G. (Herbert George), 1866-1946",
+     "fecha": "1901-01-01",
+     "url": "https://archive.org/details/firstmeninmoon00welluoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "A naturalist in Mid-Africa: being an account of a journey to the Mountains of the Moon and Tanganyika",
+     "autoria": "Elliot, G. F. Scott (George Francis Scott), 1862-1934",
+     "fecha": "1890-01-01",
+     "url": "https://archive.org/details/naturalistinmida00elli",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Kearsley's traveller's entertaining guide through Great Britain : or, a description of the great roads and principal cross-roads ; marking the distances of places to and from London, and from each other : to which are added, a description of the principal great roads of Ireland ; different routes to Paris ; and a table of the times of high water at new and full moon ; with a concise topographical history of the cities, towns, watering places, chief villages, antiquities, seats, & c ... the whole forming a general tour through Great Britain and Ireland",
+     "autoria": "",
+     "fecha": "1803-01-01",
+     "url": "https://archive.org/details/kearsleystravell00hein",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "A voyage to the moon",
+     "autoria": "Cyrano de Bergerac, 1619-1655",
+     "fecha": "1899-01-01",
+     "url": "https://archive.org/details/voyagetomoon00cyrarich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Historic New York; being the first [and second] series of the Half Moon papers",
+     "autoria": "Goodwin, Maud Wilder, 1856-1935",
+     "fecha": "1897-01-01",
+     "url": "https://archive.org/details/historicnewyorkb00good",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Tables of the moon; constructed for the use of the American Ephemeris and Nautical Almanac",
+     "autoria": "Peirce, Benjamin, 1809-1880",
+     "fecha": "1865-01-01",
+     "url": "https://archive.org/details/tablesofmooncons00peiruoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Investigation of inequalities in the motion of the moon produced by the action of the planets;",
+     "autoria": [
+      "Newcomb, Simon, 1835-1909",
+      "Ross, Frank E. (Frank Elmore), 1874-1960"
+     ],
+     "fecha": "1907-01-01",
+     "url": "https://archive.org/details/investigationofi00newcrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The moon, a full description and map of its principal physical features",
+     "autoria": "Elger, Thomas Gwyn",
+     "fecha": "1895-01-01",
+     "url": "https://archive.org/details/moonfulldescript00elgeuoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    }
+   ]
+  },
+  {
+   "repositorio": "ia",
+   "consulta": "(bolivia) AND mediatype:texts AND date:[1600-01-01 TO 1925-12-31]",
+   "resultados": [
+    {
+     "titulo": "Commercial directory of the American republics, : comprising the manufacturers, merchants, shippers, and banks and bankers engaged in foreign trade; together with the names of officials, maps, commercial statistics, industrial data, and other information concerning the countries of the International union of American republics, the American colonies, and Hawaii ...",
+     "autoria": "International Bureau of the American Republics",
+     "fecha": "1897-01-01",
+     "url": "https://archive.org/details/abe6791.0001.001.umich.edu",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Atlantis Edda & Bible by Hermann Wieland (1925)",
+     "autoria": "Hermann Wieland",
+     "fecha": "1925-01-01",
+     "url": "https://archive.org/details/aebhw25",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Baedeker of the Argentine Republic : including also parts of Brazil, the Republic of Uruguay, Chili and Bolivia, with maps and plans of the Argentine Republic, of the town of Buenos Aires, of Montevideo, of Rosario, of the railway lines, and numerous illustrations",
+     "autoria": "Martínez, Alberto B",
+     "fecha": "1914-01-01",
+     "url": "https://archive.org/details/baedekerofargent00mart",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Commercial directory of the American republics, : comprising the manufacturers, merchants, shippers, and banks and bankers engaged in foreign trade; together with the names of officials, maps, commercial statistics, industrial data, and other information concerning the countries of the International union of American republics, the American colonies, and Hawaii ...",
+     "autoria": "International Bureau of the American Republics",
+     "fecha": "1897-01-01",
+     "url": "https://archive.org/details/abe6791.0002.001.umich.edu",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Mitos, supersticiones y supervivencias populares de Bolivia",
+     "autoria": "Paredes, Manuel Rigoberto",
+     "fecha": "1920-01-01",
+     "url": "https://archive.org/details/mitossupersticio00pareuoft",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Monografia del Departamento de Potosi (Bolivia) por el \"Centro de Estudios\" de Potosi",
+     "autoria": "",
+     "fecha": "1892-01-01",
+     "url": "https://archive.org/details/monografiadelde00unkngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Antología de poetas hispano-americanos publicada por la Real academia española",
+     "autoria": [
+      "Real Academia Española",
+      "Menéndez y Pelayo, Marcelino, 1856-1912"
+     ],
+     "fecha": "1893-01-01",
+     "url": "https://archive.org/details/antologiadepoeta02real",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Antología de poetas hispano-americanos publicada por la Real academia española",
+     "autoria": [
+      "Real Academia Española",
+      "Menéndez y Pelayo, Marcelino, 1856-1912"
+     ],
+     "fecha": "1893-01-01",
+     "url": "https://archive.org/details/antologiadepoeta03real",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Storia della guerra d'America fra Chilì, il Perù e la Bolivia, dell'avvocato Tommasso Caivano ..",
+     "autoria": "Caivano, Tommaso. [from old catalog]",
+     "fecha": "1882-01-01",
+     "url": "https://archive.org/details/storiadellaguer00caivgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Bolivia, el camino central de Sur-América, una tierra de ricos recursos y de variado interés",
+     "autoria": "Wright, Marie Robinson, 1866-1914",
+     "fecha": "1907-01-01",
+     "url": "https://archive.org/details/boliviaelcaminoc00wrig",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Diccionario histórico del departamento de La Paz; expedientes matrimoniales, libros de bautizos, archivos oficiales é historiadores contemporáneos consultados",
+     "autoria": "Aranzaes, Nicanor",
+     "fecha": "1915-01-01",
+     "url": "https://archive.org/details/diccionariohist00aran",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Historia de la Compañía de Jesús en la provincia del Paraguay (Argentina, Paraguay, Uruguay, Perú, Bolivia y Brasil) según los documentos originales del Archivo General de Indias",
+     "autoria": [
+      "Archivo General de Indias",
+      "Pastells, Pablo,1846-1932ed",
+      "Mateos, F.(Francisco)"
+     ],
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/historiadelacomp01arch",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Cronica de la Prouincia Peruana del Orden de los Ermitanos de S. Agustin nuestro padre : diuidada en ocho libros por este orden. Los quatro primeros reducidos a suma en vn epitome, o compendio del tomo primero, añadido al segundo, para complemento de la historia. Los otros quatro vltimos contenidos en el tomo segundo, que es el principal desta obra, y el primero en orden. Autor el R.P.M. Fr. Bernardo de Torres religioso del mismo orden, catedratico perpetuo de teologia de la catedra de prima supernumeraria del maestro de las sentencias en la Real Vniuersidad de Lima, difinidor de dicha prouincia, y su cronista general.",
+     "autoria": [
+      "Torres, Bernardo de, 17th cent",
+      "Calancha, Antonio de la, 1584-1654",
+      "Gutiérrez, Felipe. fmo RPJCB"
+     ],
+     "fecha": "1657-01-01",
+     "url": "https://archive.org/details/cronicadelaproui00torr",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Voyage dans l'Amérique méridionale : (le Brésil, la république orientale de l'Uruguay, la République argentine, la Patagonie, la république du Chili, la république de Bolivia, la république du Pérou), exécuté pendant les années 1826, 1827, 1828, 1829, 1830, 1831, 1832, et 1833",
+     "autoria": [
+      "Orbigny, Alcide Dessalines d', 1802-1857",
+      "Blanchard, Emile, 1819-1900",
+      "Milne-Edwards, H. (Henri), 1800-1885",
+      "Gervais, Paul, 1816-1879",
+      "Bibron, Gabriel, 1806-1848",
+      "Valenciennes, M., 1794-1865",
+      "Lucas, H. (Pierre Hippolyte), 1815-1899",
+      "Brullé, M. (Gaspard Auguste), 1809-1873",
+      "Montagne, C. (Camille), 1784-1866",
+      "Martius, Karl Friedrich Philipp von, 1794-1868"
+     ],
+     "fecha": "1835-01-01",
+     "url": "https://archive.org/details/voyagedanslamr91847orbi",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Guía del viajero en Bolivia",
+     "autoria": "Bolivia. Ministerio de Colonización y Agricultura. Sección de estudios geográficos",
+     "fecha": "1908-01-01",
+     "url": "https://archive.org/details/guadelviajeroen00geoggoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Historia de la guerra de América entre Chile, Perú y Bolivia",
+     "autoria": [
+      "Caivano, Tommaso",
+      "Ballesteros y Contín, Arturo de"
+     ],
+     "fecha": "1904-01-01",
+     "url": "https://archive.org/details/historiadelague1v2caiv",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Bolivia, its people and its resources, its railways, mines and rubber-forests;",
+     "autoria": [
+      "Walle, Paul, 1872-",
+      "Miall, Bernard"
+     ],
+     "fecha": "1914-01-01",
+     "url": "https://archive.org/details/boliviaitspeople00walluoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Bolivians of to-day",
+     "autoria": "Parker, William Belmont, 1871-1934",
+     "fecha": "1922-01-01",
+     "url": "https://archive.org/details/boliviansoftoday00parkuoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Sinopsis estadística y geográfica de la República de Bolivia",
+     "autoria": "Bolivia. Oficina Nacional de Inmigración, Estadística y Propaganda Geográfica",
+     "fecha": "1903-01-01",
+     "url": "https://archive.org/details/sinopsisestadst00geoggoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Antología de poetas hispano-americanos publicada por la Real academia española",
+     "autoria": [
+      "Real Academia Española",
+      "Menéndez y Pelayo, Marcelino, 1856-1912"
+     ],
+     "fecha": "1893-01-01",
+     "url": "https://archive.org/details/antologadepoet04real",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Antología de poetas hispano-americanos publicada por la Real academia española",
+     "autoria": "Real Academia Española",
+     "fecha": "1893-01-01",
+     "url": "https://archive.org/details/antologadepoeta00espagoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Documentos para la historia de la vida pública del libertador de Colombia, Perú y Bolivia ..",
+     "autoria": "Simón Bolívar, José Félix Blanco",
+     "fecha": "1875-01-01",
+     "url": "https://archive.org/details/documentosparal09unkngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Historia de la Compañía de Jesús en la provincia del Paraguay (Argentina, Paraguay, Uruguay, Perú, Bolivia y Brasil) según los documentos originales del Archivo General de Indias",
+     "autoria": [
+      "Archivo General de Indias",
+      "Pastells, Pablo,1846-1932ed",
+      "Mateos, F.(Francisco)"
+     ],
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/historiadelacomp02arch",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The Life of Simon Bolivar: Liberator of Colombia And Peru, Father and Founder Of Bolivia;",
+     "autoria": "Felipe Larrazábal",
+     "fecha": "1866-01-01",
+     "url": "https://archive.org/details/lifesimonboliva00larrgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Narracion historica de la guerra de Chile contra el Peru y Bolivia. Por Mariano Felipe Paz Soldan",
+     "autoria": "Paz Soldan, Mariano Felipe, 1821-1886",
+     "fecha": "1884-01-01",
+     "url": "https://archive.org/details/narracionhistri01soldgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The islands of Titicaca and Koati",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/islandstiticaca00bandgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "La revolución de la intendencia de La Paz en el virreynato del Río de la Plata con la ocurrencia de Chuquisaca (1800-1810) (En vista de documentos inéditos y con un apéndice de los mismos) por Manuel M. Pinto",
+     "autoria": "Pinto, Manuel María, 1871-",
+     "fecha": "1909-01-01",
+     "url": "https://archive.org/details/larevolucindel00pint",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Edvcacion Christiana: y buena criança de los niños guaranis: provechosa para todos estados. : Qve contiene varios exercicios de devocion provechosos para alcançar perceverancia final y vna buena muerte.",
+     "autoria": "unknown",
+     "fecha": "1713-01-01",
+     "url": "https://archive.org/details/edvcacionchristi00ruiz",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Antología de poetas hispano-americanos publicada por la Real academia española",
+     "autoria": "Real Academia Española",
+     "fecha": "1893-01-01",
+     "url": "https://archive.org/details/antologadepoeta01espagoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "El Colegio franciscano de Tarija y sus misiones. Noticias històricas recogidas por dos misioneros del mismo colegio",
+     "autoria": "Comajuncosa, Antonio, 1749-1814",
+     "fecha": "1884-01-01",
+     "url": "https://archive.org/details/elcolegiofranci00comagoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Revista",
+     "autoria": "Sucre, Bolivia (City) Universidad Mayor de San Francisco Xavier. [from old catalog]",
+     "fecha": "1902-01-01",
+     "url": "https://archive.org/details/revista02unkngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Voyage dans l'Amérique méridionale : (le Brésil, la république orientale de l'Uruguay, la République argentine, la Patagonie, la république du Chili, la république de Bolivia, la république du Pérou), exécuté pendant les années 1826, 1827, 1828, 1829, 1830, 1831, 1832, et 1833",
+     "autoria": [
+      "Orbigny, Alcide Dessalines d', 1802-1857",
+      "Blanchard, Emile, 1819-1900",
+      "Milne-Edwards, H. (Henri), 1800-1885",
+      "Gervais, Paul, 1816-1879",
+      "Bibron, Gabriel, 1806-1848",
+      "Valenciennes, M., 1794-1865",
+      "Lucas, H. (Pierre Hippolyte), 1815-1899",
+      "Brullé, M. (Gaspard Auguste), 1809-1873",
+      "Montagne, C. (Camille), 1784-1866",
+      "Martius, Karl Friedrich Philipp von, 1794-1868"
+     ],
+     "fecha": "1835-01-01",
+     "url": "https://archive.org/details/voyagedanslamr51847orbi",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Biblioteca boliviana. Catálogo del archivo de Mojos y Chiquitos",
+     "autoria": "Moreno, Gabriel René, 1836-1908",
+     "fecha": "1888-01-01",
+     "url": "https://archive.org/details/bibliotecaboliv00nacigoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "A Collection of Pamphlets On The History of Bolivia In The Second Half of The Nineteenth Century",
+     "autoria": "Agustín Aspiazu , Félix Reyes Ortiz , Luis Frias, José Rosendo Gutiérrez , Julio Cesar Valdés , Jorge Jiménez",
+     "fecha": "1900-01-01",
+     "url": "https://archive.org/details/acollectionpamp00jimgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Bolivia [a Handbook]",
+     "autoria": "International Bureau of the American Republics",
+     "fecha": "1892-01-01",
+     "url": "https://archive.org/details/boliviaahandboo00repugoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Historia de la Compañía de Jesús en la provincia del Paraguay : (Argentina, Paraguay, Uruguay, Perú, Bolivia y Brasil) según los documentos originales del Archivo General de Indias",
+     "autoria": [
+      "Archivo General de Indias",
+      "Pastells, Pablo, 1846-1932",
+      "Mateos, F. (Francisco)"
+     ],
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/historiadelacomp06arch",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Nuevo compendio de la historia de Bolivia",
+     "autoria": "José Macedonio Urquidi",
+     "fecha": "1921-01-01",
+     "url": "https://archive.org/details/nuevocompendiod00urqugoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Bolivia. Sept années d'explorations, de voyages et de séjours dans l'Amérique Australe, contenant: une étude générale sur le canal interocéanique; des aperçus sur les états de l'Amérique Centrale;--des descriptions du Pérou et du Chili;--de nombreux documents géographiques, historiques et statistiques sur le Brésil et les républiques hispano-américaines;--des explorations chez les Indiens de l'Araucanie, du Pilcomayo, des missions de Bolivia et de l'Amazonie",
+     "autoria": "Bresson, André, 1846-",
+     "fecha": "1886-01-01",
+     "url": "https://archive.org/details/boliviaseptann00bres",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "In the wilds of South America; six years of exploration in Columbia, Venezuela, British Guiana, Peru, Bolivia, Argentina, Paraguay, and Brazil",
+     "autoria": "Miller, Leo Edward, 1887-",
+     "fecha": "1918-01-01",
+     "url": "https://archive.org/details/inwildsofsoutham00mill",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "De Tarija a la Asuncion;",
+     "autoria": [
+      "Campos, Daniel. [from old catalog]",
+      "Bolivia. Comisario nacional y delegado del supremo gobierno en la expedicion al Chaco, 1883. [from old catalog]",
+      "Quijarro, Antonio. [from old catalog]"
+     ],
+     "fecha": "1888-01-01",
+     "url": "https://archive.org/details/detarijaalaasun00quijgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    }
+   ]
+  },
+  {
+   "repositorio": "ia",
+   "consulta": "(aymara) AND mediatype:texts AND date:[1600-01-01 TO 1925-12-31]",
+   "resultados": [
+    {
+     "titulo": "Vocabulario políglota incaico : comprende más de 12,000 voces castellanas y 100,000 de keshua del Cuzco, Ayacucho, Junín, Ancash y Aymará",
+     "autoria": "",
+     "fecha": "1905-01-01",
+     "url": "https://archive.org/details/vocabulariopolg01unkngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Vocabulario políglota incaico : comprende más de 12,000 voces castellanas y 100,000 de keshua del Cuzco, Ayacucho, Junín, Ancash y Aymará",
+     "autoria": "",
+     "fecha": "1905-01-01",
+     "url": "https://archive.org/details/vocabulariopolg00unkngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Vocabulario de la lengua aymara. Primera parte, : donde por abecedario se ponen en primer lugar los vocablos de la lengua española para buscar los que les corresponden enla lengua aymara. Compuesto por el P. Ludouico Bertonio .italiano dela Compañia de Iesus enla Prouincia del Piru, delas Indias Occidentales, natural de la Roca contrada dela Marca de Ancona.",
+     "autoria": "Bertonio, Ludovico, 1555-1628",
+     "fecha": "1612-01-01",
+     "url": "https://archive.org/details/vocabulariodelal00bert",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Diccionario geográfico estadístico del Perú : contiene ademas la etimología aymara y quechua de las principales poblaciones, lagos cerros ...",
+     "autoria": "Paz Soldán, Mariano Felipe, 1821-1886",
+     "fecha": "1877-01-01",
+     "url": "https://archive.org/details/diccionariogeog01soldgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Ritual formulario, e institucion de curas, para administrar a los naturales de este reyno, los santos sacramentos del baptismo, confirmacion, eucaristia, y viatico, penitencia, extremauncion, y matrimonio, : con aduertencias muy necessarias. Por el bachiller Iuan Perez Bocanegra, presbitero, en la lengua quechua general: examinador en ella, y en la aymara, en este obispado. Beneficiado propietario del pueblo de San Pedro de Antahuaylla la chica.",
+     "autoria": [
+      "Pérez Bocanegra, Juan",
+      "Cruz Fernández, Juan de la. fmo RPJCB",
+      "Catholic Church. Rituale Romanum (1614)"
+     ],
+     "fecha": "1631-01-01",
+     "url": "https://archive.org/details/ritualformulario00pr",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Libro de la vida y milagros de Nuestro Señor Iesu Christo en dos lenguas, aymara, y romance, traducido de el que recopilo el licenciado Alonso de Villegas, quitadas, y añadidas algunas cosas, y acomodado a la capacidad de los Indios. Por el padre Ludouico Bertonio italiano de la Compañia de Iesus ..",
+     "autoria": [
+      "Villegas, Alonso de, b. 1534",
+      "Bertonio, Ludovico, 1555-1628"
+     ],
+     "fecha": "1612-01-01",
+     "url": "https://archive.org/details/librodelavidaymi00vill",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Tercero catecismo, y exposicion de la doctrina christiana por sermones. : Paraque los curas, y otros ministros prediquen, y enseñen à los indios, y à las demàs personas: conforme a lo que se proveyò en el Santo Concilio Provincial de Lima el año pasado de 1583. ; Mandado reimprimir por el Concilio provincial del año de 1773.",
+     "autoria": [
+      "Catholic Church. Province of Lima. Concilio Provincial (1583)",
+      "Acosta, José de, 1540-1600",
+      "Brasseur de Bourbourg, abbé, 1814-1874. fmo RPJCB",
+      "Brown, John Nicholas, 1861-1900. fmo RPJCB",
+      "Pinart, Alphonse. fmo RPJCB"
+     ],
+     "fecha": "1773-01-01",
+     "url": "https://archive.org/details/tercerocatecismo00cath",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Pérou et Bolivie. Récit de voyage suivi d'études archéologiques et ethnographiques et de notes sur l'écriture et les langues des populations indiennes",
+     "autoria": "Wiener, Charles, 1851-1913",
+     "fecha": "1880-01-01",
+     "url": "https://archive.org/details/prouetbolivierc00wiengoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Vocabulario de la lengua aymara",
+     "autoria": "Bertonio, Ludovico, 1555-1628",
+     "fecha": "1879-01-01",
+     "url": "https://archive.org/details/vocabulariodela02bertgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Vocabulario de la lengua aymara / 1",
+     "autoria": "Bertonio, Ludovico",
+     "fecha": "1879-01-01",
+     "url": "https://archive.org/details/vocabulariodela00unkngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Libro de la vida y milagros de Nuestro Señor Iesu Christo en dos lenguas, aymara, y romance,",
+     "autoria": [
+      "Villegas, Alonso de, b. 1534",
+      "Bertonio, Ludovico, 1555-1628",
+      "Peru Digitization Project (John Carter Brown Library RPJCB"
+     ],
+     "fecha": "1612-01-01",
+     "url": "https://archive.org/details/librodelavidaymi01vill",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Arte y grammatica muy copiosa dela lengua aymara. : Con muchos, y varios modos de hablar para su mayor declaracion con la tabla delos capitulos, y cosas que en ella se contienen. &c.",
+     "autoria": [
+      "Bertonio, Ludovico, 1555-1628",
+      "Bidangos, Baltasar de. fmo RIBRL"
+     ],
+     "fecha": "1603-01-01",
+     "url": "https://archive.org/details/arteygrammaticam00bert",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Vocabulario de la lengua aymara",
+     "autoria": "Bertonio, Ludovico, 1555-1628",
+     "fecha": "1879-01-01",
+     "url": "https://archive.org/details/vocabulariodela04bertgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Hadriani Relandi Dissertationum miscellanearum pars prima. [-pars tertia, et ultima]",
+     "autoria": [
+      "Reelant, Adriaan, 1676-1718",
+      "Astor Library. fmo RIBRL"
+     ],
+     "fecha": "1706-01-01",
+     "url": "https://archive.org/details/hadrianirelandid01reel",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Arte dela lengua aymara, con vna silva de phrases dela misma lengua, y su declaracion en Romance.",
+     "autoria": [
+      "Bertonio, Ludovico, 1555-1628",
+      "Peru Digitization Project (John Carter Brown Library RPJCB"
+     ],
+     "fecha": "1612-01-01",
+     "url": "https://archive.org/details/artedelalenguaay00bert",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Confessionario muy copioso en dos lenguas, aymara, y española, : con vna instruccion a cerca de los siete sacramentos de la sancta Yglesia, y otras varias cosas, como puede verse por la tabla del mesmo libro. por el padre Ludouico Bertonio ..",
+     "autoria": "Bertonio, Ludovico, 1555-1628",
+     "fecha": "1612-01-01",
+     "url": "https://archive.org/details/confessionariomu00bert",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Arte de la lengua aymara. Compuesta por el Padre Diego de Torres Rubio de la Compañia de Iesus.",
+     "autoria": "Torres Rubio, Diego de, 1547-1638",
+     "fecha": "1616-01-01",
+     "url": "https://archive.org/details/artedelalenguaay00torr",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Arte, y vocabulario en la lengua general del Peru, llamada Quichua, y en la lengua Española. El mas copioso y elegante que hasta agora se ha impresso. En los Reyes",
+     "autoria": [
+      "Torres Rubio, Diego de, 1547-1638",
+      "Canto, Francisco del, printer",
+      "Perry, George Peter, 1799-1857, former owner. MChB-B",
+      "Athenaeum (Liverpool, England), former owner. MChB-B"
+     ],
+     "fecha": "1614-01-01",
+     "url": "https://archive.org/details/arteyvocabulario00torr_0",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Vocabulario de la lengua aymara",
+     "autoria": "Ludovico Bertonio",
+     "fecha": "1879-01-01",
+     "url": "https://archive.org/details/vocabulariodela03bertgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Confessionario para los curas de Indios. : Con la instrucion contra sus ritos : y exhortacion para ayudar a bien morir, y summa de sus priuilegios : y forma de impedimentos del matrimonio.",
+     "autoria": [
+      "Catholic Church. Province of Lima. Concilio Provincial (1583)",
+      "Alcobaza, Diego de"
+     ],
+     "fecha": "1603-01-01",
+     "url": "https://archive.org/details/confessionariopa01cath",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "El ayllu;",
+     "autoria": "Saavedra, Bautista, president, Bolivia, 1870- [from old catalog]",
+     "fecha": "1903-01-01",
+     "url": "https://archive.org/details/elayllu00saavgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Arte de la lengua aymara.",
+     "autoria": [
+      "Torres Rubio, Diego de, 1547-1638",
+      "Villegas V., Víctor. fmo RPJCB",
+      "Peru Digitization Project (John Carter Brown Library RPJCB"
+     ],
+     "fecha": "1616-01-01",
+     "url": "https://archive.org/details/artedelalenguaay02torr",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Arte de la lengua general de los indios del Peru. Por Ivan Roxo Mexia y Ocon, natural de la ciudad del Cuzco, cura rector de la iglesia parroquial del Señor Sebastian desta ciudad de los Reyes, catedratico de dicha lengua en su Real Vniversidad, examinador general en ella por Su Magestad",
+     "autoria": [
+      "Roxo Mexia y Ocón, Juan, b. 1602",
+      "Perry, G. P. fmo RIBRL",
+      "Rogue, Valentin Noel de. fmo RIBRL",
+      "Liverpool Athenaeum (Liverpool, England) fmo RIBRL"
+     ],
+     "fecha": "1648-01-01",
+     "url": "https://archive.org/details/artedelalenguage00roxo",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Nuevos estudios sobre las lenguas americanas. Origen del Kechua y del Aimará",
+     "autoria": "Patrón, Pablo, 1855-1910",
+     "fecha": "1907-01-01",
+     "url": "https://archive.org/details/nuevosestudioss01patrgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Pérou et Bolivie. Récit de voyage suivi d'études archéologiques et ethnographiques et de notes sur l'écriture et les langues des populations indiennes",
+     "autoria": "Wiener, Charles, 1851-1913",
+     "fecha": "1880-01-01",
+     "url": "https://archive.org/details/prouetbolivierci00unse",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "On the Aymara Indians of Bolivia and Peru",
+     "autoria": "David Forbes, Ethnological Society of London",
+     "fecha": "1870-01-01",
+     "url": "https://archive.org/details/onaymaraindians00unkngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Arte de la lengua aymara.",
+     "autoria": [
+      "Torres Rubio, Diego de, 1547-1638",
+      "Villegas V., Víctor. fmo RPJCB",
+      "Peru Digitization Project (John Carter Brown Library RPJCB"
+     ],
+     "fecha": "1616-01-01",
+     "url": "https://archive.org/details/artedelalenguaay03torr",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Vocabulario Aymara",
+     "autoria": "Ludovico Bertonio",
+     "fecha": "1612-01-01",
+     "url": "https://archive.org/details/vocabulario-aymara",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Untersuchungen über Amerika's Bevölkerung aus dem alten Kontinente : dem Herrn Kammerherrn Alexander von Humboldt gewidmet",
+     "autoria": "Vater, Johann Severin, 1771-1826",
+     "fecha": "1810-01-01",
+     "url": "https://archive.org/details/untersuchungenbe00vate",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Decreto. : La Asamblea general sanciona el decreto expedido por la Junta Provisional Gubernativa de estas provincias en 1.o de setiembre de 1811, relativo á la extincion del tributo, y ademas derogada la mita, las encomiendas .",
+     "autoria": [
+      "Provincias Unidas del Río de la Plata. Asamblea General Constituyente (1813-1815)",
+      "Valle, Tomás Antonio, 1757-1830",
+      "Vieytas, Juan Hipólito, 1762-1815",
+      "Vélez, Bernardo, 1783-1862"
+     ],
+     "fecha": "1813-01-01",
+     "url": "https://archive.org/details/decretolaasamble00prov",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Reize naar Peru, : van 1749 tot 1770.",
+     "autoria": "Bayer, Wolfgang, 1722-1796",
+     "fecha": "1782-01-01",
+     "url": "https://archive.org/details/reizenaarperuvan00baye",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Parentacion solemne, que al nombre augusto, y real memoria de la catholica reyna de las Españas, y emperatriz de las Indias, la serenissima señora doña Maria Amalia de Saxonia, mandò hacer en esta santa iglesia Cathedral de Los Reyes, Lima, corte del Perù, el dia 27. de junio de 1761. : El Exmo. señor don Joseph Manso de Velasco, cavallero del Orden de Santiago, conde de Super Unda, gentil-hombre de la camara de Su Magestad, con entrada, teniente generàl de los reales exercitos, virrey, governador, y capitan generàl de estos reynos del Perù, y Chile.",
+     "autoria": "",
+     "fecha": "1761-01-01",
+     "url": "https://archive.org/details/parentacionsolem00unse",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Herrn P. Wolfgang Bayers, ehemaligen americanischen Glaubenspredigers der Gesellschaft Jesu, Reise nach Peru.",
+     "autoria": [
+      "Bayer, Wolfgang, 1722-1796",
+      "Murr, Christoph Gottlieb von, 1733-1811"
+     ],
+     "fecha": "1776-01-01",
+     "url": "https://archive.org/details/herrnpwolfgangba00baye",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Voyage dans le nord de la Bolivie et dans les parties voisines du Pérou : ou visite au district aurifère de Tipuani",
+     "autoria": "Weddell, Hugues Algernon",
+     "fecha": "1853-01-01",
+     "url": "https://archive.org/details/bub_gb_-vUcgZThgSIC",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Discurso de recepción del miembro honorario Pablo Patrón. Origen del kechua y del aymará",
+     "autoria": "Patrón, Pablo, 1855-1910",
+     "fecha": "1900-01-01",
+     "url": "https://archive.org/details/discursoderecepc00patr",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Across the Andes",
+     "autoria": "Post, Charles Johnson, 1873-1956",
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/acrossandes00postgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Across the Andes",
+     "autoria": "Post, Charles Johnson, 1873-1956",
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/acrossandes01postgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Confessionario muy copioso en dos lenguas, aymara y española : con una instruccion a cerca de los siete sacramentos de la Sancta Yglesia, y otras varias cosas, como puede verse por la tabla del mismo libro",
+     "autoria": "Bertonio, Ludovico, author",
+     "fecha": "1612-01-01",
+     "url": "https://archive.org/details/confessionariomu00bert_0",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Bharat Jiwan Varsh -6 Ank -1 Thi 12",
+     "autoria": "",
+     "fecha": "1908-01-01",
+     "url": "https://archive.org/details/dli.ernet.542684",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Bharat Jiwan Varsh -8 Ank -1 Thi 12",
+     "autoria": "",
+     "fecha": "1920-01-01",
+     "url": "https://archive.org/details/dli.ernet.542682",
+     "derechos": "SIN DECLARAR"
+    }
+   ]
+  },
+  {
+   "repositorio": "ia",
+   "consulta": "(tiahuanaco OR tiwanaku) AND mediatype:texts",
+   "resultados": [
+    {
+     "titulo": "NSL Archiv",
+     "autoria": "unglaublichkeiten.com",
+     "fecha": "",
+     "url": "https://archive.org/details/nslarchiv_201910",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "The Religion of Odin: A Handbook",
+     "autoria": "Irv Slauson",
+     "fecha": "1978-01-01",
+     "url": "https://archive.org/details/The_Religion_of_Odin",
+     "derechos": "http://creativecommons.org/licenses/by-nd/3.0/"
+    },
+    {
+     "titulo": "Atlantis Edda & Bible by Hermann Wieland (1925)",
+     "autoria": "Hermann Wieland",
+     "fecha": "1925-01-01",
+     "url": "https://archive.org/details/aebhw25",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Weird Beliefs",
+     "autoria": "Barry Wilson",
+     "fecha": "",
+     "url": "https://archive.org/details/WeirdBeliefs",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "World mythology : an anthology of the great myths and epics",
+     "autoria": "Rosenberg, Donna",
+     "fecha": "1994-01-01",
+     "url": "https://archive.org/details/worldmythologyan00donn_0",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "(31.05.2023) Sonnenspiegel: Das Tagesgestirn im Widerschein menschlichen Erlebens, Erkennens und Bekennens",
+     "autoria": "Dieter Vollmer",
+     "fecha": "1983-01-01",
+     "url": "https://archive.org/details/Sonnenspiegel",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Sanskrit",
+     "autoria": "Alexander R. Putney Suzanne R. Benoit - Human Resonance",
+     "fecha": "",
+     "url": "https://archive.org/details/Sanskrit_bookpdf",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "World mythology : an anthology of the great myths and epics",
+     "autoria": "Rosenberg, Donna",
+     "fecha": "1994-01-01",
+     "url": "https://archive.org/details/worldmythologyan0000rose",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "1916 USDA Bulletin #404 .pdf www.Hempology.org PRiMe4u = www.psywar.org/",
+     "autoria": "USDA",
+     "fecha": "",
+     "url": "https://archive.org/details/1916UsdaBulletin404.pdfWww.hempology.orgPrime4uWww.psywar.org",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "American Indians In The Pacific - Thor Heyerdahl (No OCR)",
+     "autoria": "Heyerdahl, Thor",
+     "fecha": "1952-01-01",
+     "url": "https://archive.org/details/AmericanIndiansPacificHeyerdahl",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "CIA Reading Room 05998606: THE ADAM AND EVE STORY",
+     "autoria": "CIA Reading Room",
+     "fecha": "1966-01-01",
+     "url": "https://archive.org/details/cia-readingroom-document-05998606",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Historia de la civilización peruana contemplada en sus tres etapas clásicas de Tiahuanaco, Hattun Colla y el Cuzco, precedida de un ensayo de determinación de \"la ley de translación\" de las civilizaciones americanas",
+     "autoria": "Cúneo-Vidal, Rómulo",
+     "fecha": "1920-01-01",
+     "url": "https://archive.org/details/historiadelacivi00cune",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Parte primera de la Crónica del Perú. Que trata de las demarcación de sus provincias: la descripción de ellas. Las fundaciones de las nuevas ciudades. Los ritos y costumbres de los indios. Y otras cosas extrañas dignas de ser sabidas. (Primera edición)",
+     "autoria": "de Cieza de León, Pedro (1520 - 1554)",
+     "fecha": "1553-01-01",
+     "url": "https://archive.org/details/PartePrimeraDeLaChronicaDelPeru_201612",
+     "derechos": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+     "titulo": "Constance Irwin Fair Gods And Stone Faces",
+     "autoria": "Constance Irwin",
+     "fecha": "1963-01-01",
+     "url": "https://archive.org/details/constanceirwinfairgodsandstonefaces",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "He Adam And Eve Story: The History Of Cataclysms",
+     "autoria": "Chan Thomas",
+     "fecha": "",
+     "url": "https://archive.org/details/he-adam-and-eve-story-the-history-of-cataclysms",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Arturo Posnansky Tihuanacu. La Cuna Del Hombre Americano ( 1896)",
+     "autoria": "Arturo Posnansky",
+     "fecha": "1958-01-01",
+     "url": "https://archive.org/details/posnansky-tihuanacu",
+     "derechos": "https://creativecommons.org/licenses/by-nd/4.0/"
+    },
+    {
+     "titulo": "Parte primera de la Crónica del Perú. Que trata de las demarcación de sus provincias: la descripción de ellas. Las fundaciones de las nuevas ciudades. Los ritos y costumbres de los indios. Y otras cosas extrañas dignas de ser sabidas. (Segunda edición)",
+     "autoria": "de Cieza de León, Pedro (1520 - 1554); Laet, Hans de, fl. (1545 - 1566)",
+     "fecha": "1554-01-01",
+     "url": "https://archive.org/details/PartePrimeraDeLaChronicaDelPeru",
+     "derechos": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+     "titulo": "Tihuanaco Cuan Del Hombre Americano",
+     "autoria": "wilmichu",
+     "fecha": "",
+     "url": "https://archive.org/details/TihuanacoCuanDelHombreAmericano",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Belstler Hans Du Stehst Im Volk 1943 54 S.",
+     "autoria": "Hans Belstler",
+     "fecha": "",
+     "url": "https://archive.org/details/BelstlerHansDuStehstImVolk194354S.",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The calendar of Tiahuanaco; a disquisition on the time measuring system of the oldest civilization in the world",
+     "autoria": "Bellamy, H. S. (Hans Schindler), 1901-1982",
+     "fecha": "1956-01-01",
+     "url": "https://archive.org/details/calendaroftiahua0000unse",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The ruins at Tiahuanaco",
+     "autoria": [
+      "Bandelier, Adolph Francis Alphonse, 1840-1914",
+      "Jay I. Kislak Reference Collection (Library of Congress) DLC"
+     ],
+     "fecha": "1911-01-01",
+     "url": "https://archive.org/details/ruinsattiahuana00bandgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Tiwanaku Cuna Del Hombre Americano Tomo II",
+     "autoria": "wilmichu",
+     "fecha": "",
+     "url": "https://archive.org/details/TiwanakuCunaDelHombreAmericanoTomoII",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "World prehistory : a brief introduction",
+     "autoria": "Fagan, Brian M",
+     "fecha": "1996-01-01",
+     "url": "https://archive.org/details/worldprehistoryb0000faga_x4t1",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Colón Llegó Después - Jacques de Mahieu",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://archive.org/details/colon-llego-despues-jacques-de-mahieu",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Não Celebraremos A Morte Dos Deuses Brancos",
+     "autoria": "Thule Editora",
+     "fecha": "",
+     "url": "https://archive.org/details/MorteDosDeusesBrancos",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The World's last mysteries",
+     "autoria": "Reader's Digest Association",
+     "fecha": "1978-01-01",
+     "url": "https://archive.org/details/worldslastmyster00read",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "CIA Reading Room cia-rdp79b00752a000300070001-8: THE ADAM AND EVE STORY",
+     "autoria": "CIA Reading Room",
+     "fecha": "1966-01-01",
+     "url": "https://archive.org/details/cia-readingroom-document-cia-rdp79b00752a000300070001-8",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The Archaeology of Tiwanaku",
+     "autoria": "Juan Albarracin-Jordan",
+     "fecha": "1999-01-01",
+     "url": "https://archive.org/details/the-archaeology-of-tiwanaku",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "RANKIN (Sir Ian N.) - Doomsday Just Ahead (2004)",
+     "autoria": "RANKIN, Sir Ian Niall",
+     "fecha": "2004-01-01",
+     "url": "https://archive.org/details/rankin-i.-n.-doomsday-just-ahead-2004",
+     "derechos": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+     "titulo": "Tiahuanaco, Bolivia, 1909",
+     "autoria": "Holmes, William Henry, 1846-1933",
+     "fecha": "1909-01-01",
+     "url": "https://archive.org/details/tiahuanacoboliv00holm",
+     "derechos": "No known copyright restrictions as determined by scanning institution."
+    },
+    {
+     "titulo": "The earth and its peoples : a global history",
+     "autoria": "",
+     "fecha": "2011-01-01",
+     "url": "https://archive.org/details/earthitspeoplesg0000unse_b8c2",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "the great idol of tiahuanaco",
+     "autoria": "h. s. bellamy and p. allan",
+     "fecha": "1959-01-01",
+     "url": "https://archive.org/details/greatidoloftiahu0000hsbe",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Drakkares en el Amazonas (Jacques de Mahieu)",
+     "autoria": "Jacques de Mahieu",
+     "fecha": "",
+     "url": "https://archive.org/details/drakkares-en-el-amazonas-by-jacques-de-mahieu-z-lib.org",
+     "derechos": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Investigaciones de Alejandro Vega Osorio",
+     "autoria": "Alejandro Vega Osorio",
+     "fecha": "",
+     "url": "https://archive.org/details/troyanos-en-america-refundan-el-primer-imperio-de-tiwanaku",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Colón Llegó Después. Los Templarios en América (Jacques de Mahieu)",
+     "autoria": "Jacques de Mahieu",
+     "fecha": "",
+     "url": "https://archive.org/details/330.-colon-llego-despues.-los-templario-en-america-mahieu",
+     "derechos": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "The Stones of Tiahuanaco",
+     "autoria": "Jean-Pierre Protzen",
+     "fecha": "2013-01-01",
+     "url": "https://archive.org/details/the-stones-of-tiahuanaco",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Ancient Americas : the great civilisations",
+     "autoria": "Saunders, Nicholas J",
+     "fecha": "2004-01-01",
+     "url": "https://archive.org/details/ancientamericasg0000saun",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "El Imperio Vikingo de Tiahuanacu (Jacques de Mahieu)",
+     "autoria": "Jacques de Mahieu",
+     "fecha": "",
+     "url": "https://archive.org/details/de-mahieu-jacques-el-imperio-vikingo-de-tiahuanacu",
+     "derechos": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Art through the ages",
+     "autoria": "Gardner, Helen, 1878-1946",
+     "fecha": "1948-01-01",
+     "url": "https://archive.org/details/artthroughages0000gard",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "El Gran Viaje del Dios Sol",
+     "autoria": "Jacques de Mahieu",
+     "fecha": "",
+     "url": "https://archive.org/details/de-mahieu-jacques-el-gran-viaje-del-dios-sol",
+     "derechos": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "ia",
+   "consulta": "(titicaca) AND mediatype:texts AND date:[1800-01-01 TO 1925-12-31]",
+   "resultados": [
+    {
+     "titulo": "The travels of Pedro de Cieza de Léon, A.D. 1532-50, contained in the first part of his Chronicle of Peru",
+     "autoria": [
+      "Cieza de León, Pedro de, 1518-1554",
+      "Markham, Clements R. (Clements Robert), Sir, 1830-1916"
+     ],
+     "fecha": "1864-01-01",
+     "url": "https://archive.org/details/travelsofpedrode33ciez",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The islands of Titicaca and Koati",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/islandstiticaca00bandgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The islands of Titicaca and Koati",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/islandsoftiticac00banduoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The islands of Titicaca and Koati, illustrated",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/islandsoftiticac00band",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The Andes and the Amazon; or, Across the continent of South America ... containing notes of a second journey across the continent from Para to Lima and Lake Titicaca",
+     "autoria": "Orton, James",
+     "fecha": "1875-01-01",
+     "url": "https://archive.org/details/andesamazonoracr00ortouoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "The islands of Titicaca and Koati",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914. n 50036651",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/b24853562",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The islands of Titicaca and Koati",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/islandsoftiticac00band_0",
+     "derechos": "The Library of Congress is unaware of any copyright restrictions for this item."
+    },
+    {
+     "titulo": "The islands of Titicaca and Koati, illustrated",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/cu31924020021675",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Crustacea of Lake Titicaca",
+     "autoria": "Faxon, Walter, 1848-1920",
+     "fecha": "1876-01-01",
+     "url": "https://archive.org/details/crustaceaoflaket00faxo",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Lands of the Southern cross;",
+     "autoria": "Currier, Charles Warren, 1857-",
+     "fecha": "1911-01-01",
+     "url": "https://archive.org/details/LandsOfTheSouthernCross",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Antiquarian, Ethnological, and Other Researches in New Granada, Equador, Peru and Chili: With ...",
+     "autoria": "William Bollaert",
+     "fecha": "1860-01-01",
+     "url": "https://archive.org/details/antiquarianethn02bollgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Aboriginal myths and traditions concerning the Island of Titicaca, Bolivia",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1904-01-01",
+     "url": "https://archive.org/details/aboriginalmythst00banduoft",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The Bolivian Andes; a record of climbing & exploration in the Cordillera Real in the years 1898 and 1900",
+     "autoria": "Conway, William Martin, Sir, 1856-1937",
+     "fecha": "1901-01-01",
+     "url": "https://archive.org/details/bolivianandesar00conwgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Historia de Copacabana y de su milagros imagen de la virgen",
+     "autoria": "Ramos, Alonso",
+     "fecha": "1860-01-01",
+     "url": "https://archive.org/details/historiadecopaca00ramo",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The basin of Lake Titicaca",
+     "autoria": "Bandelier, Adolph Francis Alphonse, 1840-1914",
+     "fecha": "1905-01-01",
+     "url": "https://archive.org/details/cu31924101546442",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The agrarian Indian communities of highland Bolivia",
+     "autoria": "McBride, George McCutchen, 1876-",
+     "fecha": "1921-01-01",
+     "url": "https://archive.org/details/agrarianindianc00mcbrgoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Guía general ilustrada para la investigacíon de los monumentos prehistóricos de Tihuanacu é islas del sol y la luna (Titicaca y Koaty) con breves apuntes sobre los chullpas, Urus y escritura antigua de los aborígenas del altiplano andino, con un cromo, 54 grabados, 3 planos y 4 facsímiles",
+     "autoria": "Posnansky, Arthur, 1873-1946",
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/guageneralilustr00posn",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Aboriginal Myths and Traditions concerning the Island of Titicaca, Bolivia",
+     "autoria": "Bandelier, Adolph F.",
+     "fecha": "1904-04-01",
+     "url": "https://archive.org/details/jstor-659069",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Postcards from Bolivia",
+     "autoria": "Heller, Edmund, 1875-1939",
+     "fecha": "1915-01-01",
+     "url": "https://archive.org/details/postcardsfrombo00hell",
+     "derechos": "No known copyright restrictions as determined by scanning institution."
+    },
+    {
+     "titulo": "Papers from the notes of an engineer",
+     "autoria": "Corning, Frederick Gleason, 1857- [from old catalog]",
+     "fecha": "1889-01-01",
+     "url": "https://archive.org/details/papersfromnotes02corngoog",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "A Geographical Sketch of Titicaca, the Island of the Sun",
+     "autoria": "Gregory, Herbert E.",
+     "fecha": "1913-01-01",
+     "url": "https://archive.org/details/jstor-199943",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Monumentos prehistóricos de Tiahuanacu. Homenaje al XVIIo Congreso de los americanistas",
+     "autoria": "",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/gri_33125006525261",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "Water Surface Temperatures of Lake Titicaca",
+     "autoria": "R. DeC. Ward",
+     "fecha": "1897-01-07",
+     "url": "https://archive.org/details/jstor-1623339",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Hydrographic Sketch of Lake Titicaca",
+     "autoria": "Agassiz, Alexander",
+     "fecha": "1875-05-01",
+     "url": "https://archive.org/details/jstor-20021479",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Lago Titicaca. : plano formado sobre los trabajos de Pentland, Raimondi, Agassiz, etc. : para la conferencia que en la noche del 21 de Diciembre del ano de 1891, dio en el l'oeal de la Sociedad Geografica, el Dr. Dn. Ignacio La Puenta sobre el estudio monografico del Lago, bajo su aspecto fisico e historico",
+     "autoria": "Baluarte, Rafael E",
+     "fecha": "1893-01-01",
+     "url": "https://archive.org/details/lagotiticacaplan00balu",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The Basin of Lake Titicaca",
+     "autoria": "Bandelier, A. F.",
+     "fecha": "1905-01-01",
+     "url": "https://archive.org/details/jstor-198774",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "The Origin and Distribution of the Genera of the Fishes of South America West of the Maracaibo, Orinoco, Amazon, and Titicaca Basins",
+     "autoria": "Eigenmann, Carl H.",
+     "fecha": "1921-01-01",
+     "url": "https://archive.org/details/jstor-984221",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Mission de Crequi Montfort et Senechal de la Grange. Note preliminaire sur les amphipodes recueillies par M. le Dr. Neveu-Lemaire dans le lac Titicaca (juillet 1903)",
+     "autoria": "",
+     "fecha": "1904-01-01",
+     "url": "https://archive.org/details/biostor-103289",
+     "derechos": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+     "titulo": "Mission G. de Créqui-Montfort et E. Sénéchal de la Grange. Note sur les poissons des Lacs Titicaca et Poopo",
+     "autoria": "J Pellegrin",
+     "fecha": "1904-01-01",
+     "url": "https://archive.org/details/biostor-134837",
+     "derechos": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+     "titulo": "A new tinamou from Lake Titicaca",
+     "autoria": "O Bangs",
+     "fecha": "1910-01-01",
+     "url": "https://archive.org/details/biostor-101715",
+     "derechos": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+     "titulo": "The Origin and Distribution of the Genera of the Fishes of South America West of the Maracaibo, Orinoco, Amazon, and Titicaca Basins",
+     "autoria": "Carl H Eigenmann",
+     "fecha": "1921-01-01",
+     "url": "https://archive.org/details/biostor-204203",
+     "derechos": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+     "titulo": "The fishes of the West Coast of Peru and the Titicaca Basin",
+     "autoria": "",
+     "fecha": "1917-01-01",
+     "url": "https://archive.org/details/biostor-66154",
+     "derechos": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+     "titulo": "Hong Kong Daily Press 1874-09-03",
+     "autoria": "",
+     "fecha": "1874-09-03",
+     "url": "https://archive.org/details/NPDP18740903",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Colección facticia de estampas de vistas de Hispanoamérica] [Material gráficoo",
+     "autoria": "A. Bertrano, Hildibrand, E. Therond, Lancelot, C. Maurand, A. Gusmand, Thomas, Laplante, Moynet, Hotelin, Hurel, Riou, Trichon, M.D., Huyot",
+     "fecha": "1890-01-01",
+     "url": "https://archive.org/details/coleccinfacticiadeestampasdevistasde-hispanoamrica-materialgrfico",
+     "derechos": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Hong Kong Daily Press 1877-01-15",
+     "autoria": "",
+     "fecha": "1877-01-15",
+     "url": "https://archive.org/details/NPDP18770115",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Rain Clouds on Lake Titicaca",
+     "autoria": "RALPH ABERCROMBY",
+     "fecha": "1889-05-01",
+     "url": "https://archive.org/details/paper-doi-10_1038_040012a0",
+     "derechos": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "ia",
+   "consulta": "title:(\"string figures\")",
+   "resultados": [
+    {
+     "titulo": "String figures; a study of cat's-cradle in many lands. With an ethnological introd. by Alfred C. Haddon",
+     "autoria": "Jayne, Caroline (Furness) 1873-1909",
+     "fecha": "1906-01-01",
+     "url": "https://archive.org/details/stringfiguresstu00jaynuoft",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "String figures; a study of cat's-cradle in many lands",
+     "autoria": "Jayne, Caroline Furness, 1873-1909",
+     "fecha": "1906-01-01",
+     "url": "https://archive.org/details/cu31924029861469",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "An introduction to string figures",
+     "autoria": "Ball, W. W. Rouse (Walter William Rouse), 1850-1925",
+     "fecha": "1920-01-01",
+     "url": "https://archive.org/details/introductiontost00ballrich",
+     "derechos": "NOT_IN_COPYRIGHT"
+    },
+    {
+     "titulo": "String figures : a study of cat's-cradle in many lands",
+     "autoria": [
+      "Jayne, Caroline Furness, 1873-1909",
+      "Harry Houdini Collection (Library of Congress) DLC"
+     ],
+     "fecha": "1906-01-01",
+     "url": "https://archive.org/details/stringfiguresstu00jayn",
+     "derechos": "The Library of Congress is unaware of any copyright restrictions for this item."
+    },
+    {
+     "titulo": "String figures",
+     "autoria": "Ball, W. W. Rouse (Walter William Rouse), 1850-1925",
+     "fecha": "1921-01-01",
+     "url": "https://archive.org/details/cu31924031228079",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures from Hawaii, including some from New Hebrides and Gilbert Islands",
+     "autoria": "Dickey, Lyle A. (Lyle Alexander), b. 1868",
+     "fecha": "1928-01-01",
+     "url": "https://archive.org/details/agz2530.0001.054.umich.edu",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Cat's Cradle: A Book Of String Figures",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://archive.org/details/cats-cradle-a-book-of-string-figures",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures from the Marquesas and Society Islands",
+     "autoria": "Handy, Willowdean Chatterson",
+     "fecha": "1925-01-01",
+     "url": "https://archive.org/details/stringfiguresfro00hand",
+     "derechos": "Copyright status reviewed by UF staff - Out of copyright"
+    },
+    {
+     "titulo": "String figures and how to make them",
+     "autoria": "Jayne, Caroline Furness",
+     "fecha": "1962-01-01",
+     "url": "https://archive.org/details/stringfigureshow00jayn",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Fun with string figures",
+     "autoria": "Ball, W. W. Rouse (Walter William Rouse), 1850-1925",
+     "fecha": "1971-01-01",
+     "url": "https://archive.org/details/funwithstringfig00ball",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Cat's cradle : a book of string figures",
+     "autoria": "Johnson, Anne Akers",
+     "fecha": "1993-01-01",
+     "url": "https://archive.org/details/catscradlebookof00john",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "A Few American String Figures and Tricks",
+     "autoria": "Haddon, Alfred C.",
+     "fecha": "1903-04-01",
+     "url": "https://archive.org/details/jstor-659053",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures and how to make them; a study of cat's cradle in many lands",
+     "autoria": "Jayne, Caroline Furness, 1873-1909",
+     "fecha": "1962-01-01",
+     "url": "https://archive.org/details/stringfigureshow0000jayn",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Fun With String Figures",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://archive.org/details/fun-with-string-figures",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Artists in string : string figures, their regional distribution and social significance",
+     "autoria": "Haddon, Kathleen",
+     "fecha": "1930-01-01",
+     "url": "https://archive.org/details/artistsinstrings0000hadd_x0n1",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Smärre Meddelanden 09, String figures in Africa",
+     "autoria": "Lindblom, Gerhard",
+     "fecha": "1930-01-01",
+     "url": "https://archive.org/details/SmarreMeddelanden09",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Cat's cradles and other string figures",
+     "autoria": "",
+     "fecha": "1979-01-01",
+     "url": "https://archive.org/details/catscradlesother0000unse_l9e9",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String-figures from the Patomana Indians of British Guiana",
+     "autoria": "Lutz, Frank Eugene, 1879-1943",
+     "fecha": "1912-01-01",
+     "url": "https://archive.org/details/stringfiguresfro0012lutz",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Cat's cradle : a book of string figures",
+     "autoria": "Johnson, Anne Akers",
+     "fecha": "1993-01-01",
+     "url": "https://archive.org/details/isbn_9781591749035",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "STRING FIGURES A STUDY OF U Ktv M N CATS CRADLE IN MANY LANDS BY CAROLINE FURNESS JAYNE WITH AN ETHNOLOGICAL INTRODUCTION BY ALFRED C. HADDON",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://archive.org/details/STRINGFIGURESASTUDYOFUKtvMNCATSCRADLEINMANYLANDSBYCAROLINEFURNESSJAYNEWITHANETHN",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Kwakiutl string figures",
+     "autoria": "Averkieva, Yulia, 1910-1980",
+     "fecha": "1992-01-01",
+     "url": "https://archive.org/details/kwakiutlstringfi0000aver",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Kwakiutl string figures",
+     "autoria": "Averkieva, I͡U. P. (I͡Ulii͡a Pavlovna)",
+     "fecha": "1992-01-01",
+     "url": "https://archive.org/details/kwakiutlstringfi0000aver_w4r2",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Some Australian string figures",
+     "autoria": "Kathleen Haddon",
+     "fecha": "1918-01-01",
+     "url": "https://archive.org/details/biostor-258573",
+     "derechos": "http://creativecommons.org/licenses/by-nc/3.0/"
+    },
+    {
+     "titulo": "String figures from Fiji and western Polynesia",
+     "autoria": "Hornell, James, 1865-1949",
+     "fecha": "1971-01-01",
+     "url": "https://archive.org/details/stringfiguresfro0000horn",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String Figures",
+     "autoria": "Caroline Furness Jayne",
+     "fecha": "1906-01-01",
+     "url": "https://archive.org/details/bwb_C0-AWX-996",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Artists in string : string figures ; their regional distribution and social significance",
+     "autoria": "Haddon, Kathleen",
+     "fecha": "1979-01-01",
+     "url": "https://archive.org/details/artistsinstrings0000hadd",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures and how to make them; a study of cat's cradle in many lands",
+     "autoria": "Jayne, Caroline Furness, 1873-1909",
+     "fecha": "1962-01-01",
+     "url": "https://archive.org/details/stringfigureshow0000jayn_p1o2",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures from Hawaii : including some from New Hebrides and Gilbert Islands",
+     "autoria": "Dickey, Lyle A. (Lyle Alexander), b. 1868",
+     "fecha": "1971-01-01",
+     "url": "https://archive.org/details/stringfiguresfro0000dick",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Fascinating string figures",
+     "autoria": "",
+     "fecha": "1999-01-01",
+     "url": "https://archive.org/details/fascinatingstrin0000unse",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Finger strings : a book of cat's-cradles and string figures",
+     "autoria": "Taylor, Michael, 1959-",
+     "fecha": "2008-01-01",
+     "url": "https://archive.org/details/fingerstringsboo0000tayl",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "He Whai : old and new string figures from Aotearoa New Zealand",
+     "autoria": "O'Connor, Briar",
+     "fecha": "2002-01-01",
+     "url": "https://archive.org/details/hewhaioldnewstri0000ocon",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures, and other monographs",
+     "autoria": "",
+     "fecha": "1960-01-01",
+     "url": "https://archive.org/details/stringfiguresoth0000unse",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures from the Marquesas and Society Islands",
+     "autoria": "Handy, Willowdean Chatterson",
+     "fecha": "1971-01-01",
+     "url": "https://archive.org/details/stringfiguresfro0000hand",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Fadenspiele String Figures Eine Forschende Ausstellung 20. 11. 2024 To 9. 3. 2025",
+     "autoria": "Museum Tinguely.",
+     "fecha": "2024-01-01",
+     "url": "https://archive.org/details/fadenspiele-string-figures-eine-forschende-ausstellung-20.-11.-2024-to-9.-3.-2025",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String figures",
+     "autoria": "Abraham, A. Johnston, 1915-",
+     "fecha": "1988-01-01",
+     "url": "https://archive.org/details/stringfigures0000abra",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Fadenspiele String Figures; Museum Art Gallery Flyer.",
+     "autoria": "Museum Tinguely.",
+     "fecha": "2024-01-01",
+     "url": "https://archive.org/details/fadenspiele-string-figures-museum-art-gallery-flyer.",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "String Figures And Other Monographs",
+     "autoria": "W.W.R. Ball, J. Petersen, H.S. Carslaw, F. Cajori",
+     "fecha": "1960-01-01",
+     "url": "https://archive.org/details/stringfiguresoth0000wwrb",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Wiki - String Figures",
+     "autoria": "",
+     "fecha": "",
+     "url": "https://archive.org/details/wiki-stringfiguresmirahezeorg_w",
+     "derechos": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "string figures and other monographs",
+     "autoria": "W.W. R. Ball",
+     "fecha": "1960-01-01",
+     "url": "https://archive.org/details/stringfiguresoth0000wwrb_u1m1",
+     "derechos": "SIN DECLARAR"
+    },
+    {
+     "titulo": "Cat's Cradle and Other Fantastic String Figures",
+     "autoria": "Elizabeth Encarnacion",
+     "fecha": "2009-01-01",
+     "url": "https://archive.org/details/isbn_9781604640229",
+     "derechos": "SIN DECLARAR"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "telegraph wires",
+   "resultados": [
+    {
+     "titulo": "Making the Steel Wires for the Atlantic Telegraph Cable of 1865.",
+     "autoria": "Wellcome Collection",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/9200579/g76r8a9k",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "The Cliffs at Porthcurnew Bay, Cornwall.",
+     "autoria": "Wellcome Collection",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/9200579/aqj474dz",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "A pair of police constables, wearing stovepipe hats, rushing to send a telegraphic report of a murder. Engraving.",
+     "autoria": "Wellcome Collection",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/9200579/v9wjz7r4",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Using a shell-stricken tree as a telegraph pole for wires",
+     "autoria": "Central Press Ltd",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1417/https___archief_nl_id_foto_af9d68ba_d0b4_102d_bcf8_003048976d84",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "puhelin",
+     "autoria": "Helsingin Puhelinyhdistys HPY",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/117/_3b4643ae_2a64_42ca_89ee_1dfa15a973d9",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "telefoonkabel",
+   "resultados": [
+    {
+     "titulo": "Werkzaamheden voor het leggen van telefoonkabel op de hoek van de Fonteinstraat.",
+     "autoria": "Onbekend",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021633/AtlantisPubliek_detail_aspx_xmldescid_14750758",
+     "derechos": "http://creativecommons.org/licenses/by-sa/3.0/nl/"
+    },
+    {
+     "titulo": "Afbeelding van een technicus van de P.T.T. die de telefoonkabel toont die werd stukgetrokken tijdens grondboringen ten behoeve van de uitbreiding van het Diakonessenhuis (Bosboomstraat 1) te Utrecht.",
+     "autoria": "Werf, F.F. van der, fotograaf",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_2B1BA38701E4510DBCAEA57F0EA78A39",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Een monteur van 1(NL) Signal Squadron bezig met het monteren van een telefoonkabel op een verdeelpunt.",
+     "autoria": "Keeris, Hennie (DV MvD)",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021650/memorix_bc38951c_2e78_2ef4_9712_64d997050200",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Watersnood 1953. Ht gad in de \\\"Vierde weg\\\" bij Rilland Bath. Een reeds gelegde telefoonkabel, welke door het gat in deze \\\"Vierde weg\\\" weer is vernield wordt door manschappen van de verbindingstroepen in veiligheid gebracht",
+     "autoria": "Duinen, […] van / Anefo",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1417/https___archief_nl_id_foto_ae0c8648_d0b4_102d_bcf8_003048976d84",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "Mondkarte",
+   "resultados": [
+    {
+     "titulo": "Mondkarte, Sect. II.",
+     "autoria": "Schumacher, Klaus-Dieter (Herstellung) (Fotograf)",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/188/item_AGAJVYQXIIMEFU6CKJZA7PMF7DUIK3HY",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte des Jean-Dominique Cassini",
+     "autoria": "JeanPatigny",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/15508/https___id_kulturpool_at_fa1dc794_fdb7_4d1a_8986_9e3a3234a5c1_cho",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Mondkarte des Giovanni Domenico Cassini",
+     "autoria": "JeanPatigny",
+     "fecha": "1679",
+     "url": "https://www.europeana.eu/item/15508/https___id_kulturpool_at_095bdea0_6d10_4646_83db_a65c8e759e19_cho",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Historische Mondkarte: Abnehmender Mond im letzten Viertel",
+     "autoria": "http://data.europeana.eu/agent/164594",
+     "fecha": "1636",
+     "url": "https://www.europeana.eu/item/15508/https___id_kulturpool_at_b792cdf8_0e49_4afd_a573_298e2df025e7_cho",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Historische Mondkarte: Zunehmender Mond im ersten Viertel",
+     "autoria": "https://d-nb.info/gnd/118949373",
+     "fecha": "1636",
+     "url": "https://www.europeana.eu/item/15508/https___id_kulturpool_at_3f09c001_65af_4bd4_927c_5cb4dac98dc8_cho",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/440/item_NO6SDYLDGIXDKBQETPRT7WXF4NRH2YBY",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/440/item_RTXP5M3APVEFR2ZCXY2PPCA2QCWGCJSB",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/440/item_VIFHJ3KBBVGLH76LIC77VFUMTK4AQNXJ",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/440/item_WKXUOSZHDBS2VD3QFNUERGS5LHKCSQYR",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/437/item_DXF2XRIMHUQ7T4NXOYZBMV7VOE3EFSU2",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/437/item_FVUQD7BK5WMONFGKCQCCN6XZQ4E3SBRN",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/437/item_KJXZG7PZNOGWX5W44OUHRKBI6V5Z6XEH",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/437/item_Q6ZWEF4A6TNU4AZKFKOP5CNY7PT6FCSX",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/188/item_2ECAFPLHZBH2CKX5KVSSFC6GBU3B4FEG",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/188/item_2YM5YWEQUFTL6DH7APUSKP2D4NXUWMRT",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/188/item_4MT6XF5NQGNFY6GWQZJTSJTQXJUH3GXZ",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/188/item_5OWV4LED6RUSSN6H4CX42LJSQFB3OX7Y",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/188/item_DQTYGJZNXBFIUN6TDMZOSCDI4FQKSLZG",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/188/item_EHIHESFFBXFESFYP2FDH5JDQA5QFBMXO",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Mondkarte in 25 Sectionen und 2 Erläuterungstafeln, Kupferstich, 1892 u. 1878",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/440/item_IFUNDZTVS4IQO6CMTRH6ODWGMWN44TZS",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "lune photographie",
+   "resultados": [
+    {
+     "titulo": "Gezicht op de Maan",
+     "autoria": "Rijksmuseum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/90402/RP_F_2001_7_30_1",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Gezicht op de Maan",
+     "autoria": "Rijksmuseum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/90402/RP_F_2001_7_29_1",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "La Tour de Léandre au clair de lune.",
+     "autoria": "Hellenic Literary and Historical Archive - Cultural Foundation of the National Bank Of Greece",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/122/https___www_searchculture_gr_aggregator_edm_ELIA_000100_25_366164",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Tour denis Lune et tour Boucle, Mont St Michel [onz]",
+     "autoria": "Rijksmuseum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/90402/RP_F_F09412",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Gezicht op Devil's Bridge over de Lune in Kirkby Lonsdale",
+     "autoria": "Rijksmuseum",
+     "fecha": "1900",
+     "url": "https://www.europeana.eu/item/90402/RP_F_F01135_CL",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Firenze, hotelli La Lune San Gervasiossa: Mascha ja Arthur hotellin pihalla ja kuva hotellista",
+     "autoria": "Finnish Heritage Agency",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021009/_622adb77_199f_46bf_99c2_76c0b8d70931",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Vrouw zit op een boomstam boven het water",
+     "autoria": "Rijksmuseum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/90402/RP_F_F00641",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Firenze: Villa Laugier San Domenicossa, Arthur ja näkymä hotellista La Lune San Gervasiossa, Algar neiti Levièren luona (via de Bardi 30) ja Villa Canovaia (via Camerata)",
+     "autoria": "Finnish Heritage Agency",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021009/_163f8d9d_7692_449e_85f0_466a3caaf697",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Sallot holding up a tooth and leaning on a grossly oversized set of dentures through which a fleur-de-lis is growing, in the background is a oversized skull wearing a helmet. Coloured wood engraving by Marchandeux after A. Gill, 1867.",
+     "autoria": "André Gill",
+     "fecha": "1867",
+     "url": "https://www.europeana.eu/item/9200579/kbeye9da",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Brigitte Bardot op reclameaffiche in Utrecht voor de film \\\"Spaanse driften\\\" [\\\"Byoutiers du Clair de Lune\\\"]",
+     "autoria": "Noske, J.D. / Anefo",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1417/https___archief_nl_id_foto_a986186e_d0b4_102d_bcf8_003048976d84",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Grafzerk van Piter Faeszoon van der Lune. Jaartal: 1581. Locatie: noordelijke zijbeuk. Afmeting: 44 x 87 cm. Stenen zerk met inscriptie.",
+     "autoria": "Booms, C. (Chris)",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2058632/11102f90_6a27_84f2_0941_77108f27860c_media_b783c6ca_30e5_7508_3e71_a8ccd08b8fdf",
+     "derechos": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "titulo": "Photo des enfants de Julie ROUSSEAUX épouse LAPLACE lors de l’évacuation",
+     "autoria": "europeana19141918:agent/f392be1ce8580f9642c8cd90750578f1",
+     "fecha": "1917",
+     "url": "https://www.europeana.eu/item/2020601/https___1914_1918_europeana_eu_contributions_13670_attachments_139738",
+     "derechos": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "titulo": "Fotografie: 'Regensburger Privat-Judensiegel aus dem Jahre 1297' aus dem 'Jüdischen Lexikon', 1930",
+     "autoria": "Jewish Museum Vienna",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1669/https___id_kulturpool_at_83a37568_c6c2_4e6d_933f_cc5a59354da0_cho",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Fotografie: Segen über den Neumond (Illustration nach einem Holzschnitt)",
+     "autoria": "Jewish Museum Vienna",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1669/https___id_kulturpool_at_1ee7ddd7_b037_48c9_aa27_eb8e1b9ddee5_cho",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Fotografija Nebesni globus v starem pekinškem observatoriju",
+     "autoria": "http://www.wikidata.org/entity/Q4233718",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/525/RF0765",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Fotografija Nebesni globus in kvadrant v starem pekinškem observatoriju",
+     "autoria": "http://www.wikidata.org/entity/Q4233718",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/525/RF0764",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "månen foto",
+   "resultados": [
+    {
+     "titulo": "Postagentschap en boekwinkel Van Manen. Foto is ingetekend in verband met reclamevergunning",
+     "autoria": "CODA Museum",
+     "fecha": "1969",
+     "url": "https://www.europeana.eu/item/2021636/https___archieven_coda_apeldoorn_nl_detail_php_id_10499008",
+     "derechos": "http://creativecommons.org/licenses/by-sa/3.0/nl/"
+    },
+    {
+     "titulo": "Ab van Manen te Ede.",
+     "autoria": "Koster, Gert Jan",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021653/https___www_archieval_nl_detail_php_id_1333680",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062689",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062693",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062690",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062691",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062695",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062696",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062697",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062698",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062687",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062688",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062692",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Geodetisk rymdforskning via månen och satelliter, Uppsala 1963",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB062694",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Portret van mr. H. van Manen. Borstbeeld van voren, in ovaal.",
+     "autoria": "Lavieter & Co., firma J.L. de , fotograaf",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_EAE1D7DD16CE522AB9C129DEF0F25B53",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "I pjäsen \"Han, hon och månen\", av Nils Beyer, medverkar Gully Dufva som \"mångudinnan\".",
+     "autoria": "Hellström, Yngve",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/916120/pm_photo_POST028009",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "I pjäsen \"Han, hon och månen\". av Nils Beyer, gör Gully Dufva rollen som\"mångudinnan\".",
+     "autoria": "Hellström, Yngve",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/916120/pm_photo_POST028014",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Stadsteatern - \"Mannen i månen\", Uppsala 1952",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB029504",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Stadsteatern - \"Mannen i månen\", Uppsala 1952",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB029510",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Stadsteatern - \"Mannen i månen\", Uppsala 1952",
+     "autoria": "Uppsala-Bild",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91617/upmu_photo_UB029512",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "stone river",
+   "resultados": [
+    {
+     "titulo": "Bisons crossing a river; stone monuments in the background",
+     "autoria": "Wellcome Collection",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/9200579/w8df6b36",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "River with a stone bridge.",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/1280288896",
+     "fecha": "1932",
+     "url": "https://www.europeana.eu/item/122/https___www_searchculture_gr_aggregator_edm_ELIA_000100_22_466623",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "[Stone bridge over a river]",
+     "autoria": "Desconegut",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_102192",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "[Stone Bridge and River Onyar]",
+     "autoria": "Josep Thomas Bigas",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_100981",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "[Riu Onyar i el pont de Pedra]",
+     "autoria": "Desconegut",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_100903",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "[Pont de Pedra sobre el riu Onyar]",
+     "autoria": "Martínez Sánchez, José",
+     "fecha": "-1867",
+     "url": "https://www.europeana.eu/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_044145",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_19446",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_18411",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_18116",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_18126",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_18139",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_18118",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_18162",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Mees istumas Ardus jões kivi peal.",
+     "autoria": "Estonian Rural Museum Foundation",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/401/item_EYGWQJWYM2DHXMELYJCONDFQGUSG52PU",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_19469",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_19036",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_18294",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_19822",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Stone bridge in Krathi river",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/1590865568",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/122/https___www_searchculture_gr_aggregator_edm_ELIA_000100_22_540394",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "sten, stone",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91608/SMVK_VKM_objekt_19532",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "petrified",
+   "resultados": [
+    {
+     "titulo": "Petrified Wood",
+     "autoria": "University of Tartu, Natural History Museum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTUGXGITXESTONIAX1782X127",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Petrified Wood",
+     "autoria": "University of Tartu, Natural History Museum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTUGXGITXESTONIAX1782X140",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Petrified Wood",
+     "autoria": "University of Tartu, Natural History Museum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTUGXGITXESTONIAX1X77",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Petrified Wood",
+     "autoria": "University of Tartu, Natural History Museum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTUGXGITXESTONIAX1707X2846",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Petrified Wood",
+     "autoria": "University of Tartu, Natural History Museum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTUGXGITXESTONIAX148X192",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Petrified Wood",
+     "autoria": "University of Tartu, Natural History Museum",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTUGXGITXESTONIAX10X965",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "sedimentary rocks",
+     "autoria": "The Estonian Museum of Natural History",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTAMGXGITXESTONIAXG229X36",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "sedimentary rocks",
+     "autoria": "The Estonian Museum of Natural History",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTAMGXGITXESTONIAXG229X383",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "sedimentary rocks",
+     "autoria": "The Estonian Museum of Natural History",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTAMGXGITXESTONIAXG229X398",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "sedimentary rocks",
+     "autoria": "The Estonian Museum of Natural History",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTAMGXGITXESTONIAXG285X372",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "sedimentary rocks",
+     "autoria": "The Estonian Museum of Natural History",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/11624/TESTXGITXTAMGXGITXESTONIAXG229X380",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Μυτιλήνη: Απολιθωμένο δένδρο.",
+     "autoria": "Hellenic Literary and Historical Archive - Cultural Foundation of the National Bank Of Greece",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/122/https___www_searchculture_gr_aggregator_edm_ELIA_000100_25_355642",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Animals: petrified brain of a cow",
+     "autoria": "Houtman, M",
+     "fecha": "1777",
+     "url": "https://www.europeana.eu/item/744/item_3460411",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "versteinerter Taschenkrebs",
+     "autoria": "Deutsche Fotothek",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/437/item_F7UXJ27K4LLNE4LDUAVG3O43QPPVEO6Z",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Indian Medicinal Plants and Drugs. Fragments of a Petrified tree",
+     "autoria": "Wellcome Collection",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/9200579/afzpnmbe",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Petrified city",
+     "autoria": "Κατσέλη Αλέκας: Παιδική Αυλαία   Αθήνα",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/122/https___www_searchculture_gr_aggregator_edm_ELIA_000100_29_326940",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Geography: petrified waterfalls in North America. Coloured wood engraving by C. Whymper.",
+     "autoria": "Charles H. Whymper",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/9200579/xjtucbf2",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "In the Petrified Forests of Arizona, U.S.A Keystone View Company, Pestalozzi Educational View Co",
+     "autoria": "Desconegut",
+     "fecha": "-1903",
+     "url": "https://www.europeana.eu/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_350155",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Örebro läns Museum, Örebro Castle.\nSandstone with petrified snakes.",
+     "autoria": "Lindskog, Samuel",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/916121/S_OLM_photo_OLM_192449_1",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Ansicht mit \"Versteinertem Wald\" (sog. \"Sterzeleanum\"; Arankarienstämme aus dem Rotliegenden von Chemnitz-Hilbersdorf)",
+     "autoria": "Hanisch, Willy (Herstellung) (Fotograf)",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/463/item_PBE5BAX6Z24HE677RQF7UGCQZJMONJFI",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "embrace sculpture",
+   "resultados": [
+    {
+     "titulo": "figur, skulptur, sculpture",
+     "autoria": "Balinese",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91619/SMVK_EM_objekt_1017777",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "figur, skulptur, sculpture",
+     "autoria": "Museum of Ethnography",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91619/SMVK_EM_objekt_1017775",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "figur, skulptur, sculpture",
+     "autoria": "Museum of Ethnography",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91619/SMVK_EM_objekt_1018241",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "skulptur, figur, sculpture",
+     "autoria": "Museum of Ethnography",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91619/SMVK_EM_objekt_1017781",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "skulptur, figur, sculpture",
+     "autoria": "Museum of Ethnography",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91619/SMVK_EM_objekt_1017780",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "figur, skulptur, sculpture",
+     "autoria": "Museum of Ethnography",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91619/SMVK_EM_objekt_1018450",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Study for a sculpture - Couple",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/1535959680",
+     "fecha": "1982",
+     "url": "https://www.europeana.eu/item/1316/https___www_searchculture_gr_aggregator_edm_momus_000179_990",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Sculpture of  a man and a woman embracing. Possibly executed in marble. Both figures wear medieval style clothing. The man strides forward whilst the woman leans into him. he holds both of her hands and she leans on his shoulder and he rests his cheek on her head. Their pose is intimate. They stand on a plinth imitating rock.",
+     "autoria": "National Science and Media Museum Bradford",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2058401/_providedCHO_a8ad86b0_e851_fc82_1814_17ec356cca93",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "Tsoclis",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/-2106074903",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1316/https___www_searchculture_gr_aggregator_edm_momus_000179_8578",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Venus and Adonis",
+     "autoria": "Johannes de Mont (Attributed to)",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2064116/Museu_ProvidedCHO_Nationalmuseum__Sweden_133181",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Oedipus and Antigone -2-",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/1535959680",
+     "fecha": "1952",
+     "url": "https://www.europeana.eu/item/1316/https___www_searchculture_gr_aggregator_edm_momus_000179_841",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Oedipus and Antigone",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/1535959680",
+     "fecha": "1952",
+     "url": "https://www.europeana.eu/item/1316/https___www_searchculture_gr_aggregator_edm_momus_000179_9767",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Imprisoned bird - Study for a cut metal artwork",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/1535959680",
+     "fecha": "1976",
+     "url": "https://www.europeana.eu/item/1316/https___www_searchculture_gr_aggregator_edm_momus_000179_884",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "Hands with flower",
+     "autoria": "http://semantics.gr/authorities/searchculture-persons/1535959680",
+     "fecha": "1976",
+     "url": "https://www.europeana.eu/item/1316/https___www_searchculture_gr_aggregator_edm_momus_000179_887",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "Aymara",
+   "resultados": [
+    {
+     "titulo": "Aymara or Colla Indians, photography,",
+     "autoria": "Wassén, Henry",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_114319",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "m/s Aymara satamassa",
+     "autoria": "Finnish Heritage Agency",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021009/_55231FEECF54F55B52B2692A258E6B62",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "m/s Aymara satamassa",
+     "autoria": "Finnish Heritage Agency",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021009/_1F24385514B319F8515D47EC855E0632",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Metriopelia aymara (Prévost, 1840)",
+     "autoria": "The Trustees of the Natural History Museum, London",
+     "fecha": "1971",
+     "url": "https://www.europeana.eu/item/870/NHMUKXZOOXSX1971X2X9",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "m/s Aymara (rak. 1957).",
+     "autoria": "Finnish Heritage Agency",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021009/_5FBA31B98DC87BFF532B3EDDD59380CF",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "muotokuva: laiva m/s Aymara",
+     "autoria": "Forum Marinum Maritime Centre",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/774/_161005290943300",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "m/s Aymara Suomen rannikolla",
+     "autoria": "Levälahti, Kari",
+     "fecha": "1967",
+     "url": "https://www.europeana.eu/item/2021009/_32A1071AD09DEA65E059122DF26D4AC9",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "Amoropsittaca aymara (D'Orbigny, 1839)",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1158/AVESXRMNHXAVESX87930",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1361/BOTANYXUX1321171",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1361/BOTANYXUX1321172",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1311/BOTANYXUX1321176",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Royal Botanic Garden Edinburgh",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1026/E00296876",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1357/BOTANYXUX1321175",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1361/BOTANYXUX1321170",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1380/BOTANYXUX1321174",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Senna aymara H.S.Irwin & Barneby",
+     "autoria": "Naturalis Biodiversity Center",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/1357/BOTANYXUX1321173",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Etelä-Amerikan linjalla liikennöineet M/S Atlanta Makasiinilaiturissa  ja M/S Aymara (taustalla Katajanokanlaiturissa) Eteläsatamassa",
+     "autoria": "von Bonin, Volker",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/117/_A8C7F8F8_1BAD_41EE_9932_BDCB2296F315",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "porträtt, fotografi, photograph",
+     "autoria": "Museum of World Culture",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_1310394",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "indianer, kvinnor, fotografi, photograph",
+     "autoria": "Métraux, Alfred",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_1295630",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "hydda, fotografi, photograph",
+     "autoria": "Métraux, Alfred",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_1295631",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "europeana",
+   "consulta": "La Paz Bolivia",
+   "resultados": [
+    {
+     "titulo": "La Paz, fotografi, photograph",
+     "autoria": "Wassén, Henry",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/91609/SMVK_VKM_fotografi_114314",
+     "derechos": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "titulo": "Frimärke ur Gösta Bodmans filatelistiska motivsamling, påbörjad 1950.\nFrimärke från Bolivia, 1945. Motiv av monoplan på rutten La Paz - Tacna, Bolivia. \"10-årsminne av den första flygningen mellan La Paz och New York, juni, 1935\".",
+     "autoria": "Swedish National Museum of Science and Technology",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/916118/S_TEK_photo_TEKA0223259",
+     "derechos": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+     "titulo": "La Paz, hallituspalatsi",
+     "autoria": "Finnish Heritage Agency",
+     "fecha": "",
+     "url": "https://www.europeana.eu/item/2021009/_877BC6F3985669A803DEEC58F5CAD2E6",
+     "derechos": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "titulo": "PMa 000015 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_7291a8a3939eca89d7dccb09f1c610e99d3a63bf",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000018 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_e94cc357cbbe07095933e2bb2e907f914b610f1d",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000016 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_8aa3f00075c59be93e73bab4430b1b69c5e77fc7",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000104 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_a1217e27b9bd5ea84a2c4924f38cff6a4f580558",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000017 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_f907a37e530a3b345b6bd1bff43750a835b38778",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000088 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_765980a809d289d99a6fab943fb7b802af26f416",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000023 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_a1f4d42dd4b70a948d3984267dce09738e343cd6",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000014 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_1c569cac1906b662b6b6111e8010cb7b673026d3",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000019 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_8b31927bf2028de66c5b1ca33b1f31815ae2400a",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000096 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_b95b885e93394374e18704079465c1463185370a",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000101 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_413b92880a141cf7d85e7e435160484302829811",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000024 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_ebcc4a3f50afaa85aa6bc9b2e061bd4e713b5c15",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000100b BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_ecd9277d58a915a063bd4d7f46ac0683c5f0f061",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000102 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_f312265b72618f7c9983b8e5f19eb437c2170a24",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000099 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_cd1657eb3e4a305282f9657cdf585d433906d8d1",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000093 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_30cd343475a12f65207eb719e3eab58b9bf27384",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "titulo": "PMa 000098 BOL La Paz",
+     "autoria": "Paul M.R. Maeyaert",
+     "fecha": "2018",
+     "url": "https://www.europeana.eu/item/2058612/PMRMaeyaert_3731925aa474982a35e9e6106ddf2efbfd82d32f",
+     "derechos": "http://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "repositorio": "loc",
+   "consulta": "telephone wires",
+   "resultados": [
+    {
+     "titulo": "Telephone wires. Rosslyn, Virginia",
+     "autoria": "vachon, john",
+     "fecha": "1937-01-01",
+     "url": "http://www.loc.gov/item/2017762565/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Telephone wires. Tygart Valley, West Virginia",
+     "autoria": "vachon, john",
+     "fecha": "1939-01-01",
+     "url": "http://www.loc.gov/item/2017718042/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Telephone wires stretched up a mountainside on road. Camp Bird Mine, Ouray County, Colorado",
+     "autoria": "lee, russell",
+     "fecha": "1940-01-01",
+     "url": "http://www.loc.gov/item/2017787657/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Telephone linesmen raising wires to keep them above the flood level. Near Cache, Illinois",
+     "autoria": "lee, russell",
+     "fecha": "1937-01-01",
+     "url": "http://www.loc.gov/item/2017763525/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Rail fence with poor barbed wire fence in foreground. Note telephone line. Person County, North Carolina",
+     "autoria": "lange, dorothea",
+     "fecha": "1939-01-01",
+     "url": "http://www.loc.gov/item/2017772582/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Greenville, South Carolina. Air Service Command. Men of the 1067th signal company of the 25th service group stringing telephone wire",
+     "autoria": "delano, jack",
+     "fecha": "1943-01-01",
+     "url": "http://www.loc.gov/item/2017874112/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Greenville, South Carolina. Air Service Command. Men of the 1067th signal company of the 25th service group stringing telephone wire",
+     "autoria": "delano, jack",
+     "fecha": "1943-01-01",
+     "url": "http://www.loc.gov/item/2017860261/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "[Untitled photo, possibly related to: Greenville, South Carolina. Air Service Command. Men of the 1067th signal company of the 25th service group stringing telephone wire]",
+     "autoria": "delano, jack",
+     "fecha": "1943-01-01",
+     "url": "http://www.loc.gov/item/2017860259/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "[Untitled photo, possibly related to: Greenville, South Carolina. Air Service Command. Men of the 1067th signal company of the 25th service group stringing telephone wire]",
+     "autoria": "delano, jack",
+     "fecha": "1935-01-01",
+     "url": "http://www.loc.gov/item/2017860260/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Longview, Texas to Arkansas state line. War emergency pipeline from Longview, Texas to Norris City, Illinois. Replacing telephone wires which were removed when the pipeline was laid",
+     "autoria": "vachon, john",
+     "fecha": "1942-01-01",
+     "url": "http://www.loc.gov/item/2017838237/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Superintendent of logging operation telephones. A network of telephone wires connects different places of logging operations in the woods. Long Bell Lumber Company, Cowlitz County, Washington. He is wearing \"tin pants\" which are kahki pants that have been waterproofed, usually with paraffin",
+     "autoria": "lee, russell",
+     "fecha": "1941",
+     "url": "http://www.loc.gov/item/2017744387/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Sergeant C.M. Battleship of Sydney, Australia, leader of a RAF (Royal Air Force) attack which destroyed six Junker 52s and damaged others at the El Aden airdrome, examinig some of the telephone wire which was draped from the oil coolers, wireless  masts, tail, and rudder if his plane when he returned to the base. Flying low over the road, he cracked through enemy telephone wires",
+     "autoria": "",
+     "fecha": "1942-01-01",
+     "url": "http://www.loc.gov/item/2017871603/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Even sweepings are saved as the Nassau Smelting and Refining Company does its part to conserve defense materials. Gathered from railroad cars, truck, and operation departments, sweepings will be used to charge a blast furnace. The yield, pure copper, will be refined into wire bar to be rolled and drawn into telephone wire",
+     "autoria": "united states. office of war information",
+     "fecha": "1941-01-01",
+     "url": "http://www.loc.gov/item/2017694506/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "The air raid protective services. No city functions properly if its supply of gas, water, and electricity is blocked or its telephone wires are out of order. Utilities repair crews are on hand to \"shoot trouble\" in any of these services, should bomb damage cause any breaks",
+     "autoria": "hollem, howard r.; united states. office for emergency management",
+     "fecha": "1941-01-01",
+     "url": "http://www.loc.gov/item/2017690097/",
+     "derechos": "ver rights_advisory en la ficha"
+    },
+    {
+     "titulo": "Naval air base, Corpus Christi, Texas. She's still connecting lines--this former telephone operator who is learning how to solder iron wires. Jo Ann Whitington is being trained through an National Youth Administration (NYA) program for a civil service job in the assembly and repairs department of the naval air base at Corpus Christi, Texas. She will be a helper in electrical overhauling work",
+     "autoria": "hollem, howard r.; united states. office of war information",
+     "fecha": "1942-01-01",
+     "url": "http://www.loc.gov/item/2017694639/",
+     "derechos": "ver rights_advisory en la ficha"
+    }
+   ]
+  },
+  {
+   "repositorio": "loc",
+   "consulta": "telegraph poles",
+   "resultados": [
+    {
+     "titulo": "Cotton Pickers",
+     "autoria": "",
+     "fecha": "",
+     "url": "http://www.loc.gov/collections/fsa-owi-black-and-white-negatives/articles-and-essays/documenting-america/cotton-pickers/",
+     "derechos": "ver rights_advisory en la ficha"
+    }
+   ]
+  },
+  {
+   "repositorio": "loc",
+   "consulta": "moonlight",
+   "resultados": []
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+@font-face{font-family:Old;src:url(tipos/old-standard-tt-latin-400-normal.woff2)}
+@font-face{font-family:Old;font-style:italic;src:url(tipos/old-standard-tt-latin-400-italic.woff2)}
+@font-face{font-family:Old;font-weight:700;src:url(tipos/old-standard-tt-latin-700-normal.woff2)}
+@font-face{font-family:Mano;src:url(tipos/nothing-you-could-do-latin-400-normal.woff2)}
+@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;src:url(tipos/archivo-latin-standard-normal.woff2)}
+@page{size:360mm 235mm;margin:0}
+:root{--t:#11100e;--p:#ebe6d8;--g:#5d5a55}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--p);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pliego{position:relative;width:360mm;height:235mm;overflow:hidden;background:var(--p);color:var(--t);break-after:page;font-family:Old,serif;font-size:10.4pt;line-height:14.4pt}
+.pliego:last-child{break-after:auto}
+.pliego.negro{background:var(--t);color:var(--p)}
+.pliego>*{position:absolute}
+.pliego>img{display:block}
+p{margin:0}
+.negra{background:var(--t)}
+.papel{background:var(--p)}
+.cuerpo p,.ficha p{text-align:justify;hyphens:manual;text-wrap:pretty}
+.cuerpo p+p{text-indent:4.2mm}
+.cuerpo i,.ficha i{font-style:italic}
+.ficha{font-size:9.7pt;line-height:13.3pt}
+.ficha .meta{margin-bottom:2.2mm}
+.meta,.dato{font-family:Archivo,sans-serif;font-stretch:88%;font-size:7.3pt;line-height:9.6pt;letter-spacing:.01em;font-weight:420}
+.meta b{font-weight:640}
+.meta .n{font-weight:800;font-size:9pt;margin-right:.6mm}
+.claro{color:var(--p)}
+.tira{background:var(--p);color:var(--t);padding:4.2mm 5mm 4.6mm}
+.tira.osc{background:var(--t);color:var(--p)}
+.verso{font-size:21pt;line-height:27.5pt;letter-spacing:-.004em}
+.verso p{padding-left:7mm;text-indent:-7mm}
+.verso.m{font-size:15.5pt;line-height:21pt}
+.verso.g{font-size:33pt;line-height:38pt;letter-spacing:-.012em}
+.verso.xg{font-size:52pt;line-height:54pt;letter-spacing:-.02em}
+.num{font-size:15pt;line-height:15pt;text-align:center}
+.tit{text-align:center;text-transform:uppercase;letter-spacing:.09em;font-size:17pt;line-height:24pt;font-weight:700}
+.cab{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;font-size:8.2pt;line-height:9pt;z-index:8}
+.cab i{font-style:normal;text-transform:uppercase;letter-spacing:.13em;font-size:7.3pt}
+.cab span:last-child{text-align:right}
+.mano{font-family:Mano,cursive;color:var(--g);line-height:1.32;white-space:nowrap;transform-origin:0 50%}
+.mano.tiza{color:var(--p)}
+.mano.tinta{color:#2c2a27}
+.lapiz{left:0;top:0;width:360mm;height:235mm;fill:none;stroke:var(--g);stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.lapiz.tiza{stroke:var(--p)}
+.lapiz.tinta{stroke:var(--t)}
+.poema p{font-size:12.6pt;line-height:20pt}
+.poema div{margin-bottom:10.93mm}
+.poema+.mano,.poema~.mano{text-align:left}
+.cita{font-size:18pt;line-height:24.5pt}
+.cita p{text-wrap:pretty}
+.indice{columns:2;column-gap:7mm;font-family:Archivo,sans-serif;font-stretch:86%;font-size:7.7pt;line-height:10pt;font-weight:420}
+.indice div{break-inside:avoid;margin-bottom:3mm;padding-left:7mm;position:relative}
+.indice .n{position:absolute;left:0;top:0;font-weight:800;font-size:9pt}
+.indice b{font-weight:640}
+a{color:inherit;text-decoration:none;border-bottom:.15mm solid currentColor}
+.biblio{columns:2;column-gap:7mm;font-size:10.4pt;line-height:14pt}
+.biblio div{break-inside:avoid;margin-bottom:2.9mm}
+.biblio .dato{display:block;margin-top:.4mm}
+.sub{font-weight:700;font-size:10.4pt;margin-bottom:1.6mm}
+.iz .cuerpo p,.iz .ficha p{text-align:left}

@@ -1,0 +1,229 @@
+{
+  "consultado": "2026-12-30",
+  "libros": [
+    {
+      "seccion": "Mito: la luna, la piedra, el agua",
+      "identificador": "islandsoftiticac00band_0",
+      "titulo": "The Islands of Titicaca and Koati",
+      "autoria": "Adolph F. Bandelier",
+      "edicion": "Nueva York, 1910",
+      "enlace": "https://archive.org/details/islandsoftiticac00band_0",
+      "derechos": "«The Library of Congress is unaware of any copyright restrictions for this item.»",
+      "derechos_declarados": true,
+      "nota": "La fuente más cercana al título del poema. De aquí sale la pieza n.º 10.",
+      "citas": [
+        {
+          "pagina": "294",
+          "cita": "one of whom, an aged blind man, also stated that the moon was created there",
+          "comentario": "Un anciano ciego le cuenta que la luna fue creada en la Roca Sagrada."
+        },
+        {
+          "pagina": "294",
+          "cita": "the children were deposited in caves, where they were kept alive by water dripping from the rock of the ceiling",
+          "comentario": "Agua de piedra, literalmente: niños que sobreviven con lo que gotea del techo de una cueva."
+        },
+        {
+          "pagina": "277",
+          "cita": "did not worship the sun as sun, nor the moon as moon. They considered both to be material and created objects",
+          "comentario": "Una luna sin culto, casi la de «no me debes luz»."
+        }
+      ]
+    },
+    {
+      "seccion": "Mito: la luna, la piedra, el agua",
+      "identificador": "mitossupersticio00pareuoft",
+      "titulo": "Mitos, supersticiones y supervivencias populares de Bolivia",
+      "autoria": "M. Rigoberto Paredes",
+      "edicion": "La Paz, 1920",
+      "enlace": "https://archive.org/details/mitossupersticio00pareuoft",
+      "derechos": "Sin declarar: consúltalo antes de reproducirlo",
+      "derechos_declarados": false,
+      "nota": "El libro boliviano que más dialoga con el poema.",
+      "citas": [
+        {
+          "pagina": "81–82",
+          "cita": "Cuentan de él [el zorro], que una vez, se enamoró de la Luna y con objeto de verla de cerca, logró subir al cielo y la abrazó y besó tanto, que dejó estampadas las manchas que hasta ahora se notan en su brillante faz.",
+          "comentario": "El cánido, la luna y el deseo que deja marca."
+        },
+        {
+          "pagina": "28–29",
+          "cita": "redujo a piedras a los culpables",
+          "comentario": "Huirakhocha petrifica a los desobedientes y solo después hace salir el sol, la luna y las estrellas."
+        },
+        {
+          "pagina": "107–108",
+          "cita": null,
+          "comentario": "En los eclipses se golpeaba a los perros para que sus aullidos espantaran al espíritu que devoraba la luna."
+        }
+      ]
+    },
+    {
+      "seccion": "Mito: la luna, la piedra, el agua",
+      "identificador": "b24883566",
+      "titulo": "Peru: Incidents of Travel and Exploration in the Land of the Incas",
+      "autoria": "E. George Squier",
+      "edicion": "Nueva York, 1877",
+      "enlace": "https://archive.org/details/b24883566",
+      "derechos": "Public Domain Mark 1.0",
+      "derechos_declarados": true,
+      "nota": "El capítulo XIX visita Coati, la isla «consagrada a la Luna», y recorre Tiahuanaco con planos y grabados.",
+      "citas": []
+    },
+    {
+      "seccion": "Lengua: maneras de mirar y de llamar",
+      "identificador": "vocabulariodela02bertgoog",
+      "titulo": "Vocabulario de la lengua aymara",
+      "autoria": "Ludovico Bertonio",
+      "edicion": "Juli, 1612; facsímil de Leipzig, 1879",
+      "enlace": "https://archive.org/details/vocabulariodela02bertgoog",
+      "derechos": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+      "derechos_declarados": true,
+      "nota": "La p. 317 es la pieza n.º 24: una columna de verbos para mirar.",
+      "citas": [
+        {
+          "pagina": "317",
+          "cita": "Mirar arriba: Vllutatha. Mirar abaxo: Vllintatha. Mirarse cara a cara: Vllcchuquisitha.",
+          "comentario": "Tres distancias posibles entre dos cuerpos."
+        }
+      ]
+    },
+    {
+      "seccion": "Lengua: maneras de mirar y de llamar",
+      "identificador": "b30524738",
+      "titulo": "Arte de los metales",
+      "autoria": "Álvaro Alonso Barba, cura en Potosí",
+      "edicion": "Madrid, 1640; edición de 1729",
+      "enlace": "https://archive.org/details/b30524738",
+      "derechos": "Public Domain Mark 1.0",
+      "derechos_declarados": true,
+      "nota": "Metalurgia y alquimia escritas desde Potosí.",
+      "citas": [
+        {
+          "pagina": "41",
+          "cita": "llamando Sol al Oro; á la Plata Luna",
+          "comentario": "En Potosí la luna se sacaba de la montaña: plata, piedra y deuda."
+        }
+      ]
+    },
+    {
+      "seccion": "La ciudad y su río",
+      "identificador": "bolivianandesrec1901conw",
+      "titulo": "The Bolivian Andes",
+      "autoria": "Sir Martin Conway",
+      "edicion": "Nueva York y Londres, 1901",
+      "enlace": "https://archive.org/details/bolivianandesrec1901conw",
+      "derechos": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+      "derechos_declarados": true,
+      "nota": "De aquí sale la pieza n.º 21.",
+      "citas": [
+        {
+          "pagina": "92",
+          "cita": "crossing the almost dry bed of La Paz River itself",
+          "comentario": "Un río de piedra que da nombre a la ciudad."
+        }
+      ]
+    },
+    {
+      "seccion": "La ciudad y su río",
+      "identificador": "estudiosobrelac00agrigoog",
+      "titulo": "Estudio sobre la climatología de La Paz",
+      "autoria": "Víctor E. Marchant Y.",
+      "edicion": "La Paz, 1906",
+      "enlace": "https://archive.org/details/estudiosobrelac00agrigoog",
+      "derechos": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+      "derechos_declarados": true,
+      "nota": "Tablas de lluvia, cielo y temperatura: el clima concreto bajo el que alguien mira la luna desde La Paz.",
+      "citas": []
+    },
+    {
+      "seccion": "La ciudad y su río",
+      "identificador": "tiahuanacoboliv00holm",
+      "titulo": "Tiahuanaco, Bolivia, 1909",
+      "autoria": "William Henry Holmes",
+      "edicion": "Manuscrito de campo, 1909",
+      "enlace": "https://archive.org/details/tiahuanacoboliv00holm",
+      "derechos": "«No known copyright restrictions as determined by scanning institution.»",
+      "derechos_declarados": true,
+      "nota": "Dibujos arqueológicos sobre formularios de telegrama. Es la pieza n.º 6.",
+      "citas": []
+    },
+    {
+      "seccion": "La ciudad y su río",
+      "identificador": "postcardsfrombo00hell",
+      "titulo": "Postcards from Bolivia",
+      "autoria": "Colección de Edmund Heller",
+      "edicion": "Ca. 1915",
+      "enlace": "https://archive.org/details/postcardsfrombo00hell",
+      "derechos": "«No known copyright restrictions as determined by scanning institution.»",
+      "derechos_declarados": true,
+      "nota": "Un juego breve de postales; la primera es la pieza n.º 11.",
+      "citas": []
+    },
+    {
+      "seccion": "Viajes ilustrados",
+      "identificador": "bub_gb_-vUcgZThgSIC",
+      "titulo": "Voyage dans le nord de la Bolivie",
+      "autoria": "Hugues Algernon Weddell",
+      "edicion": "París, 1853",
+      "enlace": "https://archive.org/details/bub_gb_-vUcgZThgSIC",
+      "derechos": "Public Domain Mark 1.0",
+      "derechos_declarados": true,
+      "nota": "Un botánico camino a los lavaderos de oro de Tipuani.",
+      "citas": []
+    },
+    {
+      "seccion": "Viajes ilustrados",
+      "identificador": "prouetbolivierc00wiengoog",
+      "titulo": "Pérou et Bolivie",
+      "autoria": "Charles Wiener",
+      "edicion": "París, 1880",
+      "enlace": "https://archive.org/details/prouetbolivierc00wiengoog",
+      "derechos": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+      "derechos_declarados": true,
+      "nota": "Viaje arqueológico y etnográfico con muchos grabados. Conviene mirarlo sabiendo que la mirada del viajero también es un espectáculo.",
+      "citas": []
+    },
+    {
+      "seccion": "Viajes ilustrados",
+      "identificador": "boliviaseptann00bres",
+      "titulo": "Bolivia. Sept années d'explorations",
+      "autoria": "André Bresson",
+      "edicion": "París, 1886",
+      "enlace": "https://archive.org/details/boliviaseptann00bres",
+      "derechos": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+      "derechos_declarados": true,
+      "nota": "Siete años de exploraciones, según el título. No lo revisé por dentro.",
+      "citas": []
+    },
+    {
+      "seccion": "Poesía boliviana",
+      "identificador": "odas00tamagoog",
+      "titulo": "Odas",
+      "autoria": "Franz Tamayo",
+      "edicion": "La Paz, 1898",
+      "enlace": "https://archive.org/details/odas00tamagoog",
+      "derechos": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+      "derechos_declarados": true,
+      "nota": "Un libro temprano de Tamayo. En una de las odas la luna entra a la celda del último Inca.",
+      "citas": [
+        {
+          "pagina": "",
+          "cita": "Y el primer rayo de la luna entraba / Por la ventana á la mazmorra fria",
+          "comentario": "La luna vuelve a acompañar a quien no quedó entero. Localicé los versos en el texto digitalizado, que no conserva el número de página."
+        }
+      ]
+    },
+    {
+      "seccion": "Poesía boliviana",
+      "identificador": "castaliabrbara00jaim",
+      "titulo": "Castalia bárbara",
+      "autoria": "Ricardo Jaimes Freyre",
+      "edicion": "Buenos Aires, 1899",
+      "enlace": "https://archive.org/details/castaliabrbara00jaim",
+      "derechos": "Sin declarar: consúltalo antes de reproducirlo",
+      "derechos_declarados": false,
+      "nota": "Modernismo de nieve y dioses vencidos. No pude abrir el texto (el servidor dio error), así que lo recomiendo por su lugar en la tradición y no por una lectura directa.",
+      "citas": []
+    }
+  ]
+}

@@ -1,0 +1,1253 @@
+{
+  "proyecto": "Curaduría visual para «Aguadepiedra / Caput lupinum»",
+  "generado": "2026-12-30",
+  "piezas": 32,
+  "niveles_de_derechos": {
+    "A": "Licencia o marca explícita: CC0, Public Domain Mark o CC BY 4.0",
+    "B": "La institución declara que no conoce restricciones o que no hay copyright vigente. No es una licencia."
+  },
+  "seleccion": [
+    {
+      "n": 1,
+      "slug": "cabeza-de-lobo-nemi",
+      "titulo": "Wolf-Head Barge Fixture (Cabeza de lobo, remate de embarcación)",
+      "autoria": "Taller romano, sin identificar",
+      "fecha": "1–100 d. C.",
+      "tecnica": "Bronce",
+      "repositorio": "The Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1985.51",
+      "verso": "Caput lupinum",
+      "nota": "«Caput lupinum» era la fórmula con la que el derecho medieval inglés dejaba a alguien fuera de la ley: a partir de ahí llevaba cabeza de lobo y cualquiera podía matarlo. El museo señala que este bronce se parece mucho a los que remataban las vigas de una nave de recreo en el lago Nemi, un lago consagrado a Diana. Es una cabeza de lobo hecha para flotar sobre el agua de una diosa lunar. El epígrafe y la luna caben en el mismo objeto.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "share_license_status = CC0 (API de Cleveland, obra 152710)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/01_cabeza-de-lobo-nemi.jpg",
+          "ancho": 3400,
+          "alto": 2977,
+          "bytes": 5743629,
+          "sha256": "eab31631ab1aab0d6353fa142b0bf906d128d22d252530dca34192cced7074d3",
+          "fuente": "https://openaccess-cdn.clevelandart.org/1985.51/1985.51_print.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3400,
+            2977
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "lobo-y-huellas",
+      "titulo": "Above, an emaciated wolf in a rocky landscape, below, its tracks",
+      "autoria": "Johann Elias Ridinger (1698–1767)",
+      "fecha": "Siglo XVIII",
+      "tecnica": "Aguafuerte y buril, 35,6 × 28,4 cm",
+      "repositorio": "Wellcome Collection (ref. 39392i)",
+      "url": "https://wellcomecollection.org/works/crwxf448",
+      "verso": "Acompaña el cansancio, la tristeza sin rencor",
+      "nota": "Ridinger separa al animal de lo que deja: arriba el cuerpo flaco contra la roca, abajo la huella sobre suelo blando y sobre suelo duro, «en fuga». La lámina enseña a los cazadores a leer una ausencia. El poema hace lo contrario: ve el rastro del cansancio y decide acompañarlo.",
+      "licencia": {
+        "nombre": "Public Domain Mark 1.0",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "nivel": "A",
+        "evidencia": "license.id = pdm (API de Wellcome, imagen v4zvbsmx, archivo V0021103)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Venía en la lista de partida. Wellcome la publica hoy con Public Domain Mark; la copia de Wikimedia Commons conserva una etiqueta anterior CC BY 4.0.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/02_lobo-y-huellas.jpg",
+          "ancho": 2402,
+          "alto": 3035,
+          "bytes": 3124832,
+          "sha256": "aba5bb5ef71f080217af173c60623abb73b73218e41c10af8fa3e62c313666c9",
+          "fuente": "https://iiif.wellcomecollection.org/image/V0021103/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2402,
+            3035
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "cables-telefonicos",
+      "titulo": "Telephone wires. Rosslyn, Virginia",
+      "autoria": "John Vachon (1914–1975), Farm Security Administration",
+      "fecha": "Julio–agosto de 1937",
+      "tecnica": "Negativo de nitrato",
+      "repositorio": "Library of Congress (LC-USF34-008548-D)",
+      "url": "https://www.loc.gov/item/2017762565/",
+      "verso": "la luna aparece entre cables, más cerca y cruel",
+      "nota": "Un poste visto desde abajo, en el ángulo exacto de quien busca la luna y encuentra infraestructura. El cielo está vacío: hay nubes, cruces de madera y líneas que se van del cuadro. La luna no está, y por eso la imagen sirve. Lo cruel es el tendido, que promete comunicación en todas direcciones y no muestra a nadie en el otro extremo.",
+      "licencia": {
+        "nombre": "Dominio público según la Library of Congress",
+        "url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+        "nivel": "B",
+        "evidencia": "La ficha dice «No known restrictions» y que la colección está «in the public domain and … free to use and reuse» (JSON del ítem en loc.gov)",
+        "comprobada": "2026-12-30"
+      },
+      "nota_legal": "Fotografía de un empleado federal de EE. UU. en el ejercicio de su cargo; ese tipo de obra no genera copyright en EE. UU.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/03_cables-telefonicos.jpg",
+          "ancho": 6272,
+          "alto": 8560,
+          "bytes": 8194546,
+          "sha256": "2fa510b27f7c0120f4a181ade9a7bf0948a4a7585f2e26374074a0ee516e89e8",
+          "fuente": "https://tile.loc.gov/storage-services/master/pnp/fsa/8b29000/8b29400/8b29419u.tif",
+          "formato_fuente": "TIFF",
+          "dimensiones_fuente": [
+            6272,
+            8560
+          ],
+          "tratamiento": "TIFF convertido a JPEG"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "un-solo-sentido",
+      "titulo": "Baltimore, Maryland. Workers boarding a trackless trolley at four p.m.",
+      "autoria": "Marjory Collins (1912–1985), Office of War Information",
+      "fecha": "Abril de 1943",
+      "tecnica": "Negativo de nitrato",
+      "repositorio": "Library of Congress (LC-USW3-022058-E)",
+      "url": "https://www.loc.gov/item/2017849673/",
+      "verso": "Entre errores, llevamos años hablándole",
+      "nota": "Gente que sale del trabajo y espera debajo de una red de cables. Un cartel de la policía ordena «One way traffic»: tránsito en un solo sentido. Así se le habla a la luna desde hace años. Mientras la fila sube, una mujer cruza hacia el otro lado y mira algo que la foto no enseña.",
+      "licencia": {
+        "nombre": "Dominio público según la Library of Congress",
+        "url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+        "nivel": "B",
+        "evidencia": "La ficha dice «No known restrictions» y que la colección está «in the public domain and … free to use and reuse» (JSON del ítem en loc.gov)",
+        "comprobada": "2026-12-30"
+      },
+      "nota_legal": "Fotografía hecha para la Office of War Information; las obras de empleados federales de EE. UU. en el ejercicio de su cargo no generan copyright en EE. UU.",
+      "observacion": "Venía en la lista de partida, donde solo constaba la signatura.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/04_un-solo-sentido.jpg",
+          "ancho": 4809,
+          "alto": 4750,
+          "bytes": 3131504,
+          "sha256": "bfb0bd63edf8ea3de18ab856644774376c9d49b138876106dfd1f047c8d4c235",
+          "fuente": "https://tile.loc.gov/storage-services/master/pnp/fsa/8d27000/8d27800/8d27884u.tif",
+          "formato_fuente": "TIFF",
+          "dimensiones_fuente": [
+            4809,
+            4750
+          ],
+          "tratamiento": "TIFF convertido a JPEG"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "cable-atlantico",
+      "titulo": "Specimen of the Atlantic Cable",
+      "autoria": "Autoría no identificada; donación de Cyrus W. Field",
+      "fecha": "1856–1865",
+      "tecnica": "Metal (secciones de cable montadas como monumento)",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/7706",
+      "verso": "Entre errores, llevamos años hablándole",
+      "nota": "Dos trozos de cable submarino levantados como obeliscos, con las fechas grabadas: 5 de agosto de 1858 y 1865. Las dos conmemoran un fracaso. El cable de 1858 enmudeció a las pocas semanas y el de 1865 se rompió en medio del océano. Son monumentos a una conversación interrumpida, con el corte transversal expuesto como si fuera una luna pequeña.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 7706; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/05_cable-atlantico.jpg",
+          "ancho": 2060,
+          "alto": 3144,
+          "bytes": 546259,
+          "sha256": "a02c7af54662f7f4a6824a3c278c7292ba372e54781ad3e565e050e465ad4df3",
+          "fuente": "https://images.metmuseum.org/CRDImages/ad/original/45309.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2060,
+            3144
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "telegrama-sin-escribir",
+      "titulo": "Tiahuanaco, Bolivia, 1909 (hoja de campo, anverso y reverso)",
+      "autoria": "William Henry Holmes (1846–1933)",
+      "fecha": "15 de enero de 1909",
+      "tecnica": "Lápiz sobre formulario impreso del Ferro-Carril de Guaqui á La Paz",
+      "repositorio": "Internet Archive / Smithsonian Institution Archives, vía Biodiversity Heritage Library",
+      "url": "https://archive.org/details/tiahuanacoboliv00holm",
+      "verso": "las palabras raras quedan cortas, sin cuerpo, sin peso ni deseo",
+      "nota": "Un arqueólogo dibuja las ruinas de Tiahuanaco en el papel que tiene a mano: un formulario de telegrama. De un lado queda la piedra, anotada «From the Symbolic Stone». Del otro, un mensaje que nadie envió, con la instrucción impresa «Sírvase escribir con claridad» y una casilla para «Respuesta pagada». Cables, La Paz, piedra y silencio en una sola hoja.",
+      "licencia": {
+        "nombre": "Sin restricciones conocidas (institución que digitalizó)",
+        "url": "https://archive.org/details/tiahuanacoboliv00holm",
+        "nivel": "B",
+        "evidencia": "possible-copyright-status = «No known copyright restrictions as determined by scanning institution.» (metadatos de Internet Archive)",
+        "comprobada": "2026-12-30"
+      },
+      "nota_legal": "Manuscrito de 1909 de un autor fallecido en 1933.",
+      "bolivia": true,
+      "archivos": [
+        {
+          "archivo": "imagenes/06_telegrama-sin-escribir_a.jpg",
+          "ancho": 6519,
+          "alto": 4534,
+          "bytes": 19412661,
+          "sha256": "b9dbc26c30d3b99149088f8fe4303e5895478d64efc19c87015378a236f12c28",
+          "fuente": "https://archive.org/download/tiahuanacoboliv00holm/tiahuanacoboliv00holm_jp2.zip/tiahuanacoboliv00holm_jp2%2Ftiahuanacoboliv00holm_0001.jp2",
+          "formato_fuente": "JPEG2000",
+          "dimensiones_fuente": [
+            6519,
+            4534
+          ],
+          "tratamiento": "JPEG2000 convertido a JPEG"
+        },
+        {
+          "archivo": "imagenes/06_telegrama-sin-escribir_b.jpg",
+          "ancho": 6519,
+          "alto": 4534,
+          "bytes": 18927342,
+          "sha256": "48eb0df636746db9230639a2308888f5b0b0720dbaf7ed4a72db4b52ed20504a",
+          "fuente": "https://archive.org/download/tiahuanacoboliv00holm/tiahuanacoboliv00holm_jp2.zip/tiahuanacoboliv00holm_jp2%2Ftiahuanacoboliv00holm_0002.jp2",
+          "formato_fuente": "JPEG2000",
+          "dimensiones_fuente": [
+            6519,
+            4534
+          ],
+          "tratamiento": "JPEG2000 convertido a JPEG"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "mano-y-manzana",
+      "titulo": "Back of Hand & Shrivelled Apple, lámina II de The Moon",
+      "autoria": "James Nasmyth (1808–1890)",
+      "fecha": "Ca. 1870–1873 (edición de 1874)",
+      "tecnica": "Heliotipia",
+      "repositorio": "Rijksmuseum (RP-F-2001-7-489-3)",
+      "url": "https://id.rijksmuseum.nl/200515677",
+      "verso": "la piel queda y no revela quién está debajo",
+      "nota": "Para explicar las montañas de la luna, un ingeniero fotografía una mano envejecida. Su texto dice que con la edad la carne se encoge «y deja la piel, que apenas encoge, demasiado grande para cubrirla». El verso repite esa física sin conocerla: la piel queda. La luna se explica con un cuerpo que se ha retirado hacia dentro.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "La ficha 200515677 de data.rijksmuseum.nl declara CC0 para la imagen xgFQc",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Venía en la lista de partida. La cita está en la p. 33 de la edición de 1885 (Internet Archive, consideredasmoon00nasmrich).",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/07_mano-y-manzana.jpg",
+          "ancho": 7226,
+          "alto": 4804,
+          "bytes": 3582304,
+          "sha256": "ac535ca86088e50a73dc1091cbbe5953ba3fa61fcb8c3c655ee439bffcfd8e71",
+          "fuente": "https://iiif.micr.io/xgFQc/full/max/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            7226,
+            4804
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "desollado",
+      "titulo": "A male écorché figure holding the skin of his legs in his right hand and the skin of his arms in his left hand",
+      "autoria": "Giulio Bonasone (activo ca. 1531–1576)",
+      "fecha": "155–",
+      "tecnica": "Buril, 15,3 × 10,5 cm",
+      "repositorio": "Wellcome Collection (ref. 98i)",
+      "url": "https://wellcomecollection.org/works/rur4pnud",
+      "verso": "la piel queda y no revela quién está debajo",
+      "nota": "La figura se ha quitado la piel y la sostiene como quien lleva un abrigo en el brazo. Debajo no aparece nadie en particular, solo músculo, igual para todos. Es la refutación anatómica de la intimidad: llegar al fondo del otro no garantiza encontrarlo.",
+      "licencia": {
+        "nombre": "Public Domain Mark 1.0",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "nivel": "A",
+        "evidencia": "license.id = pdm (API de Wellcome, imagen zrshk9zb, archivo V0007726ER)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/08_desollado.jpg",
+          "ancho": 1318,
+          "alto": 1881,
+          "bytes": 912701,
+          "sha256": "afb33a66fae1ddd94d6f2779d328a0e88c7464685c300afe3ec0ee6d3f4d2980",
+          "fuente": "https://iiif.wellcomecollection.org/image/V0007726ER/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            1318,
+            1881
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "rostro-petrificado",
+      "titulo": "A face void of all discernible connection with temperament or expression",
+      "autoria": "Dibujo para Johann Kaspar Lavater; edición de Thomas Holloway; grabado publicado por Charles Grignion",
+      "fecha": "Ca. 1792",
+      "tecnica": "Lápiz",
+      "repositorio": "Wellcome Collection (ref. 29975i)",
+      "url": "https://wellcomecollection.org/works/hmpprk68",
+      "verso": "Una acumulación de personificaciones poco transparentes",
+      "nota": "Lavater creía que toda cara revela un carácter, hasta que tropezó con esta. La llama fisonomía «petrificada», «mitad naturaleza, mitad arte», y se rinde: «no sé qué hacer de ella». Mira hacia arriba, como quien mira la luna, y tiene el mismo problema que la luna: todos le atribuyen un alma y ella no confirma ninguna.",
+      "licencia": {
+        "nombre": "Public Domain Mark 1.0",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "nivel": "A",
+        "evidencia": "license.id = pdm (API de Wellcome, imagen kybatvb7, archivo V0009198ER)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Es el archivo de menor resolución junto con el n.º 8: el máximo que sirve Wellcome.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/09_rostro-petrificado.jpg",
+          "ancho": 1608,
+          "alto": 1803,
+          "bytes": 864176,
+          "sha256": "74a533d470fb471de631a8627e308024adeed5b338bdc317eb92df614538f165",
+          "fuente": "https://iiif.wellcomecollection.org/image/V0009198ER/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            1608,
+            1803
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "slug": "titi-kala",
+      "titulo": "Titi-Kala or Sacred Rock, lámina LIX de The Islands of Titicaca and Koati",
+      "autoria": "Adolph F. Bandelier (1840–1914)",
+      "fecha": "1910",
+      "tecnica": "Fotografía reproducida en semitono",
+      "repositorio": "Internet Archive / The Library of Congress",
+      "url": "https://archive.org/details/islandsoftiticac00band_0",
+      "verso": "Una imagen en conflicto, mito de muchas explicaciones",
+      "nota": "En la isla del Sol, un anciano ciego le contó a Bandelier que la luna fue creada en esta roca. En la misma página, otro relato habla de niños abandonados en cuevas que sobrevivieron con el agua que goteaba de la piedra. Hay dos personas en la foto: una de pie sobre la roca, otra en la sombra de su base. Vistas desde allí deben parecer felices.",
+      "licencia": {
+        "nombre": "Sin restricciones conocidas (Library of Congress)",
+        "url": "https://archive.org/details/islandsoftiticac00band_0",
+        "nivel": "B",
+        "evidencia": "possible-copyright-status = «The Library of Congress is unaware of any copyright restrictions for this item.» (metadatos de Internet Archive)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Los relatos están en la p. 294. El ejemplar de la Universidad de Toronto (islandsoftiticac00banduoft) figura como NOT_IN_COPYRIGHT.",
+      "bolivia": true,
+      "archivos": [
+        {
+          "archivo": "imagenes/10_titi-kala.jpg",
+          "ancho": 3931,
+          "alto": 2496,
+          "bytes": 3074862,
+          "sha256": "fd6ffd3240880486b3dba24f2852f4a07a95ff5b6ae8e765659c228e23925778",
+          "fuente": "https://archive.org/download/islandsoftiticac00band_0/islandsoftiticac00band_0_jp2.zip/islandsoftiticac00band_0_jp2%2Fislandsoftiticac00band_0_0501.jp2",
+          "formato_fuente": "JPEG2000",
+          "dimensiones_fuente": [
+            2496,
+            3931
+          ],
+          "tratamiento": "JPEG2000 convertido a JPEG, girado 90° para leerlo en horizontal"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "slug": "tiahuanaco-postal",
+      "titulo": "Ruinas Tiahuanaco. Bolivia. (tarjeta postal)",
+      "autoria": "Editor boliviano sin identificar; colección de Edmund Heller (1875–1939)",
+      "fecha": "Ca. 1915",
+      "tecnica": "Tarjeta postal impresa en color",
+      "repositorio": "Internet Archive / Smithsonian Institution Archives, vía Biodiversity Heritage Library",
+      "url": "https://archive.org/details/postcardsfrombo00hell",
+      "verso": "Para su cuerpo y tiempo, todos los ríos son de piedra",
+      "nota": "Rigoberto Paredes recoge la tradición: Huirakhocha llegó a Tiahuanaco, convirtió en piedra a los desobedientes y solo después mandó que la luna saliera. En ese orden, la piedra es más antigua que la luna y ella nace para alumbrar un castigo. La postal alinea los monolitos como una fila de personas que se quedó esperando.",
+      "licencia": {
+        "nombre": "Sin restricciones conocidas (institución que digitalizó)",
+        "url": "https://archive.org/details/postcardsfrombo00hell",
+        "nivel": "B",
+        "evidencia": "possible-copyright-status = «No known copyright restrictions as determined by scanning institution.» (metadatos de Internet Archive)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "El relato está en M. Rigoberto Paredes, Mitos, supersticiones y supervivencias populares de Bolivia (La Paz, 1920), pp. 28–29.",
+      "bolivia": true,
+      "archivos": [
+        {
+          "archivo": "imagenes/11_tiahuanaco-postal.jpg",
+          "ancho": 7545,
+          "alto": 4875,
+          "bytes": 7236502,
+          "sha256": "593ecb21e6f6a63c53b09a43c885931718d3e0f49e665992ef435aa5661b879f",
+          "fuente": "https://archive.org/download/postcardsfrombo00hell/page/n0.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            7545,
+            4875
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "slug": "aristarco-de-yeso",
+      "titulo": "Aristarchus & Herodotus, lámina XVIII de The Moon",
+      "autoria": "James Nasmyth (1808–1890)",
+      "fecha": "Ca. 1870–1873 (edición de 1874)",
+      "tecnica": "Fotografía de una maqueta de yeso, reproducida en woodburytipia",
+      "repositorio": "Rijksmuseum (RP-F-2001-7-489-19)",
+      "url": "https://id.rijksmuseum.nl/200628175",
+      "verso": "Una imagen en conflicto, mito de muchas explicaciones",
+      "nota": "Esto no es la luna: es yeso. Ningún telescopio de 1870 podía fotografiar tanto detalle, así que Nasmyth modeló lo que había visto durante años y retrató la maqueta bajo el sol. Es amor de observador, y también falsificación. El río que falta aquí aparece en la pieza siguiente.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "La ficha 200628175 de data.rijksmuseum.nl declara CC0 para la imagen cqOlj",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/12_aristarco-de-yeso.jpg",
+          "ancho": 7538,
+          "alto": 4776,
+          "bytes": 3860393,
+          "sha256": "f98f8e565e63e1530b85dbf8c9cdbe31bd9d982357501d9b517962624962118e",
+          "fuente": "https://iiif.micr.io/cqOlj/full/max/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            7538,
+            4776
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "slug": "aristarco-lunar-orbiter",
+      "titulo": "Crater Aristarchus, Schroter's Valley, and Vicinity",
+      "autoria": "National Aeronautics and Space Administration (NASA), Lunar Orbiter IV",
+      "fecha": "1967",
+      "tecnica": "Copia en gelatina de plata",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/717460",
+      "verso": "Para su cuerpo y tiempo, todos los ríos son de piedra",
+      "nota": "El mismo lugar que Nasmyth hizo en yeso, casi un siglo después y sin nadie mirando: una sonda reveló la película en órbita y la transmitió por franjas. El trazo que serpentea arriba a la izquierda es el valle de Schröter, un cauce de lava. Parece un río y nunca llevó agua. Las costuras horizontales son la distancia misma.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 717460; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "El Met no nombra la sonda en la ficha; la etiqueta mecanografiada del reverso dice «Lunar Orbiter IV – 24 inch Lens».",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/13_aristarco-lunar-orbiter.jpg",
+          "ancho": 2852,
+          "alto": 3217,
+          "bytes": 1511502,
+          "sha256": "d5844b1bdba47e0a240c8bdd2d981fc904648243c605e2e90311956d230240c3",
+          "fuente": "https://images.metmuseum.org/CRDImages/ph/original/DP-12248-079.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2852,
+            3217
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        },
+        {
+          "archivo": "imagenes/13_aristarco-lunar-orbiter_reverso.jpg",
+          "ancho": 2848,
+          "alto": 3219,
+          "bytes": 2514325,
+          "sha256": "6849da4e5392eabef127768dc032ecc8e3a43d568efe005023f7f37787b350d6",
+          "fuente": "https://images.metmuseum.org/CRDImages/ph/original/DP-12248-080.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2848,
+            3219
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "slug": "eclipse-incompleto",
+      "titulo": "Eclipse of the Sun",
+      "autoria": "William y Frederick Langenheim",
+      "fecha": "26 de mayo de 1854",
+      "tecnica": "Siete daguerrotipos",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/283180",
+      "verso": "luna de distancias, transformaciones, espectáculo y memoria",
+      "nota": "La luna está en cada placa y no se ve en ninguna: solo se nota por lo que muerde. Eran ocho daguerrotipos y quedan siete. Según el Met, el que falta correspondía al momento de máxima oscuridad y quizá no mostraba nada. «No me debes luz»: aquí la luna la quita, y la serie pierde justo la imagen en que lo logra.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 283180; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "El Met habla de eclipse total; otras fuentes lo describen como anular.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/14_eclipse-incompleto.jpg",
+          "ancho": 3893,
+          "alto": 1349,
+          "bytes": 669623,
+          "sha256": "28d79b8cc553ac55d06d21f1f76fd008667c6650f0bdd5cf5b8bfdb532af6827",
+          "fuente": "https://images.metmuseum.org/CRDImages/ph/original/DP205277.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3893,
+            1349
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "slug": "eclipse-isla-caroline",
+      "titulo": "[Solar Eclipse from Caroline Island]",
+      "autoria": "H. A. Lawrence",
+      "fecha": "6 de mayo de 1883",
+      "tecnica": "Copia en gelatina de plata, 13,3 × 13,1 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/786870",
+      "verso": "Pero no me debes luz, a nadie le debes nada",
+      "nota": "Un disco negro perfecto y un daño que cruza la placa en diagonal, como un cable. El accidente se volvió parte del cielo. Es la única imagen del conjunto en que la luna aparece como lo que el poema sospecha: un cuerpo opaco, sin deuda con nadie, recortado contra la luz de otro.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 786870; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/15_eclipse-isla-caroline.jpg",
+          "ancho": 3745,
+          "alto": 3695,
+          "bytes": 2546530,
+          "sha256": "4a983f6b4dc7f5bb95683429a3d751cf65dfe3566ea3680362900e0ca36a0d68",
+          "fuente": "https://images.metmuseum.org/CRDImages/ph/original/DP-15797-053.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3745,
+            3695
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "slug": "nocturno-fabricado",
+      "titulo": "[Night View of the Grand Canal, Venice]",
+      "autoria": "Carlo Naya (1816–1882)",
+      "fecha": "Ca. 1875",
+      "tecnica": "Copia a la albúmina, 41,6 × 53,7 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/270389",
+      "verso": "¿Cuántas cosas se habrán prometido usando tu nombre",
+      "nota": "Venecia de noche para enamorados, hecha de día. La luz se oscureció en el laboratorio y la luna es un retoque. Naya vendía a los viajeros la prueba de una promesa que no había ocurrido. Pocas imágenes explican mejor cuánto se ha jurado en nombre de la luna sin consultarla.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 270389; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Venía en la lista de partida. Esta copia del Met supera por mucho a la de 932 × 683 px de Commons.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/16_nocturno-fabricado.jpg",
+          "ancho": 4000,
+          "alto": 3019,
+          "bytes": 2906813,
+          "sha256": "f51cf852c1dba4feb28a616c34528ec5ae5787210bde3958d563986bca173306",
+          "fuente": "https://images.metmuseum.org/CRDImages/ph/original/DP-13004-001.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            4000,
+            3019
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "slug": "ojo-de-amante",
+      "titulo": "«Eye» brooch (Broche de ojo)",
+      "autoria": "Autoría no identificada",
+      "fecha": "Principios del siglo XIX",
+      "tecnica": "Miniatura, posiblemente sobre marfil; perlas, cristal de roca y oro; 1,1 × 1,5 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/825835",
+      "verso": "¿Cuánto perdemos de nosotros en el enredo de ser el deseo del otro?",
+      "nota": "Joya para llevar encima el ojo de alguien sin decir de quién era. Quien la usaba era mirado todo el día; quien fue retratado quedó reducido a un centímetro de sí mismo. Es la respuesta material a la pregunta del verso: se pierde todo menos la parte que el otro eligió.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 825835; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/17_ojo-de-amante.jpg",
+          "ancho": 4000,
+          "alto": 4000,
+          "bytes": 1767914,
+          "sha256": "4b40274934823a0fb046d2f6a58a0ded5c767f564b11e38728e5c89c1099210d",
+          "fuente": "https://images.metmuseum.org/CRDImages/es/original/DP-19402-051.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            4000,
+            4000
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "slug": "manantial-petrificante",
+      "titulo": "Petrifying Springs",
+      "autoria": "Firmado «Whimper»; Wellcome lo atribuye a Charles H. Whymper",
+      "fecha": "Siglo XIX, sin fecha",
+      "tecnica": "Grabado en madera coloreado",
+      "repositorio": "Wellcome Collection (ref. 46578i)",
+      "url": "https://wellcomecollection.org/works/bbgv9c2d",
+      "verso": "la vergüenza de la fe me libera de pedirle agua a la piedra",
+      "nota": "Agua que al caer se vuelve piedra. El grabado invierte el milagro: no hay que golpear la roca para que mane, basta esperar para que el agua se detenga. Es el título del poema dibujado por alguien que no lo leyó.",
+      "licencia": {
+        "nombre": "Public Domain Mark 1.0",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "nivel": "A",
+        "evidencia": "license.id = pdm (API de Wellcome, imagen t49ffs3k, archivo V0025042)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Wellcome lo titula «cataratas petrificadas en Norteamérica», pero las ruinas con arcos recuerdan más a Hierápolis (Pamukkale). La atribución a Charles H. Whymper (n. 1853) también parece dudosa. Ambas son impresiones mías, sin confirmar.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/18_manantial-petrificante.jpg",
+          "ancho": 2850,
+          "alto": 2491,
+          "bytes": 2050793,
+          "sha256": "cf2feead600d727c505caeca22142cfc1f6a8d8a2d766d2205ab977a47596532",
+          "fuente": "https://iiif.wellcomecollection.org/image/V0025042/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2850,
+            2491
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "slug": "moises-al-fondo",
+      "titulo": "Moses Striking the Rock",
+      "autoria": "Abraham Bloemaert (1566–1651)",
+      "fecha": "1596",
+      "tecnica": "Óleo sobre lienzo, 79,7 × 108 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435680",
+      "verso": "la vergüenza de la fe me libera de pedirle agua a la piedra",
+      "nota": "Es el episodio que el verso rechaza, y el cuadro también parece rechazarlo. Moisés y su milagro están al fondo, a la izquierda, en penumbra. El centro lo ocupa una mujer que ya carga el agua. Bloemaert deja la fe en segundo plano y pone delante el peso, la sed y los cuerpos.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 435680; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/19_moises-al-fondo.jpg",
+          "ancho": 3811,
+          "alto": 2821,
+          "bytes": 2724634,
+          "sha256": "c63c9444d8f4b52f818bdc1972e6c22e6d023546fb12f0226fa99c8aca76e6be",
+          "fuente": "https://images.metmuseum.org/CRDImages/ep/original/DP145411.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3811,
+            2821
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "slug": "diosa-del-agua-en-basalto",
+      "titulo": "Head of a Water Deity (Chalchiuhtlicue)",
+      "autoria": "Escultor mexica",
+      "fecha": "Siglo XV – principios del XVI",
+      "tecnica": "Basalto, 22,9 × 20,3 × 17,2 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/307640",
+      "verso": "pedirle agua a la piedra",
+      "nota": "La señora de las aguas, tallada en lava solidificada. Para quien le rezaba no había contradicción en pedirle agua a una piedra: la piedra era la interlocutora. Junto al verso, la cabeza devuelve la pregunta. La vergüenza no está en pedir, sino en haber dejado de creer que alguien escucha.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 307640; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/20_diosa-del-agua-en-basalto.jpg",
+          "ancho": 1932,
+          "alto": 1872,
+          "bytes": 727542,
+          "sha256": "1b5fbfe3c9a31a01c7ccc2569caf9380f1f4c8c5532aa0ade80912027d43121f",
+          "fuente": "https://images.metmuseum.org/CRDImages/ao/original/DP108302.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            1932,
+            1872
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "slug": "valle-de-la-paz",
+      "titulo": "The La Paz Valley, lámina de The Bolivian Andes",
+      "autoria": "Sir William Martin Conway (1856–1937)",
+      "fecha": "1901",
+      "tecnica": "Fotografía reproducida en semitono",
+      "repositorio": "Internet Archive / Brown University Library",
+      "url": "https://archive.org/details/bolivianandesrec1901conw",
+      "verso": "No comprendo a la luna, ni a mi ciudad",
+      "nota": "Conway baja por Obrajes y cruza «el lecho casi seco del propio río de La Paz», entre restos de avalanchas de barro. Una ciudad montada sobre un río que casi siempre es piedra. El poema no nombra su ciudad; esta es una hipótesis de lectura, y una invitación a corregirla.",
+      "licencia": {
+        "nombre": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+        "url": "https://archive.org/details/bolivianandesrec1901conw",
+        "nivel": "B",
+        "evidencia": "possible-copyright-status = «NOT_IN_COPYRIGHT» (metadatos de Internet Archive)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "El pasaje está en la p. 92, frente a la lámina.",
+      "bolivia": true,
+      "archivos": [
+        {
+          "archivo": "imagenes/21_valle-de-la-paz.jpg",
+          "ancho": 3230,
+          "alto": 1987,
+          "bytes": 1321632,
+          "sha256": "4103cdd1e2dc7629ffe77644ab737ebc7c96ffbd1fdf6a30f8cb23d9599c730d",
+          "fuente": "https://archive.org/download/bolivianandesrec1901conw/page/n134.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            1987,
+            3230
+          ],
+          "tratamiento": "JPEG recomprimido, girado 90° para leerlo en horizontal"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "slug": "labios-de-jaspe",
+      "titulo": "Fragment of a Queen's Face",
+      "autoria": "Escultor egipcio, Reino Nuevo",
+      "fecha": "Ca. 1386–1330 a. C.",
+      "tecnica": "Jaspe amarillo, 13 × 12,5 × 12,5 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/544514",
+      "verso": "las palabras raras quedan cortas, sin cuerpo, sin peso ni deseo",
+      "nota": "Una boca de piedra con más deseo que muchas bocas vivas. No se sabe de quién es: faltan los ojos, el nombre y el resto. Las palabras se quedaron sin cuerpo y el cuerpo se quedó sin palabras. De todo lo que no quedó entero en esta selección, es lo único que parece a punto de hablar.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 544514; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/22_labios-de-jaspe.jpg",
+          "ancho": 3407,
+          "alto": 3854,
+          "bytes": 3282068,
+          "sha256": "096887bcc401b6b080388aee5216ff31ff1ee82f143cfbb8894bf52ad2d88d6c",
+          "fuente": "https://images.metmuseum.org/CRDImages/eg/original/DP355835.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3407,
+            3854
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "slug": "luna-de-hilo",
+      "titulo": "Roth's Plate X. Inorganic Nature, en String Figures",
+      "autoria": "Walter E. Roth, a partir de figuras de pueblos aborígenes de Queensland; en Caroline Furness Jayne (1873–1909)",
+      "fecha": "1906",
+      "tecnica": "Dibujo a línea impreso",
+      "repositorio": "Internet Archive / The Library of Congress",
+      "url": "https://archive.org/details/stringfiguresstu00jayn",
+      "verso": "el enredo de ser el deseo del otro",
+      "nota": "Sol, luna y estrella tejidos con un solo hilo entre dos manos. La figura 5 es la luna: existe mientras alguien mantiene la tensión y desaparece al bajar los brazos. No hay mejor diagrama del enredo. Para sostener al otro en forma hay que tener las dos manos ocupadas.",
+      "licencia": {
+        "nombre": "Sin restricciones conocidas (Library of Congress)",
+        "url": "https://archive.org/details/stringfiguresstu00jayn",
+        "nivel": "B",
+        "evidencia": "possible-copyright-status = «The Library of Congress is unaware of any copyright restrictions for this item.» (metadatos de Internet Archive)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Las figuras proceden de Tully River, Atherton, Cape Grafton, Cape Bedford, Princess Charlotte Bay y Burketown; son saber de esas comunidades, no de quien las dibujó. El ejemplar de Toronto (stringfiguresstu00jaynuoft) figura como NOT_IN_COPYRIGHT.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/23_luna-de-hilo.jpg",
+          "ancho": 2110,
+          "alto": 3389,
+          "bytes": 617833,
+          "sha256": "b06ed2c3d17e8874799a8c1c6a597c371186197c0c35cd4dabda91fc65b03124",
+          "fuente": "https://archive.org/download/stringfiguresstu00jayn/page/n448.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2110,
+            3389
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "slug": "vocabulario-de-mirar",
+      "titulo": "Vocabulario de la lengua aymara, p. 317 («Min–Mir»)",
+      "autoria": "Ludovico Bertonio (1557–1625)",
+      "fecha": "1612; edición facsimilar de 1879",
+      "tecnica": "Página impresa",
+      "repositorio": "Internet Archive / New York Public Library",
+      "url": "https://archive.org/details/vocabulariodela02bertgoog",
+      "verso": "ni a ella por haberlas observado",
+      "nota": "Una columna entera de maneras aymaras de mirar: mirar arriba, mirar de paso, mirar tanteando lo que pesa, mirar con enojo, mirar sin pestañear, mirar si la losa está hendida golpeándola. El poema dice que observar no le sirvió para comprender. El diccionario sugiere que quizá usó el verbo equivocado.",
+      "licencia": {
+        "nombre": "Sin copyright vigente (NOT_IN_COPYRIGHT)",
+        "url": "https://archive.org/details/vocabulariodela02bertgoog",
+        "nivel": "B",
+        "evidencia": "possible-copyright-status = «NOT_IN_COPYRIGHT» (metadatos de Internet Archive)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "El ítem de IA fecha a Bertonio 1555–1628. El vocabulario se imprimió en Juli, a orillas del Titicaca.",
+      "bolivia": true,
+      "archivos": [
+        {
+          "archivo": "imagenes/24_vocabulario-de-mirar.jpg",
+          "ancho": 3114,
+          "alto": 4952,
+          "bytes": 1598945,
+          "sha256": "6b6507ea6e677292d057140b5442e48864827c21fad0814d4509c02b735b06ce",
+          "fuente": "https://archive.org/download/vocabulariodela02bertgoog/page/n359.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3114,
+            4952
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "slug": "abrazo-de-piedra",
+      "titulo": "Amuletic stone figurines to ensure fertility, Bolivia (cuatro amuletos)",
+      "autoria": "Talla andina sin identificar; fotografía del Wellcome Historical Medical Museum",
+      "fecha": "Amuletos sin fecha; negativo de mayo de 1960",
+      "tecnica": "Piedra tallada; negativo sobre vidrio",
+      "repositorio": "Wellcome Collection (A300422, A300433, A300453, A300404)",
+      "url": "https://wellcomecollection.org/works/mee9y382",
+      "verso": "La proximidad de cuerpos no disuelve desencuentros",
+      "nota": "Dos cuerpos tallados en un mismo bloque, con los brazos cruzados sobre la espalda ajena y las caras vueltas al frente. No se miran. No pueden separarse ni encontrarse: la piedra resolvió el abrazo y dejó intacto el desencuentro. Era un amuleto, algo a lo que se le pedía. Es la pieza que mejor entiende el poema.",
+      "licencia": {
+        "nombre": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "nivel": "A",
+        "evidencia": "license.id = cc-by (API de Wellcome, imagen tj8tj9c7, archivo M0017987EA); comprobado también en p9mz2v85, f73kqxdh y nganwhqw",
+        "comprobada": "2026-12-30",
+        "atribucion": "Wellcome Collection. CC BY 4.0"
+      },
+      "observacion": "Requiere atribución: «Wellcome Collection. CC BY 4.0». Se desconoce cómo ingresaron al museo.",
+      "bolivia": true,
+      "archivos": [
+        {
+          "archivo": "imagenes/25_abrazo-de-piedra_a.jpg",
+          "ancho": 2958,
+          "alto": 3616,
+          "bytes": 925164,
+          "sha256": "650e4eb9d1e38b389b47f4b3cd380cb911b30a9b92914b12d4a39b7fdf69fd1f",
+          "fuente": "https://iiif.wellcomecollection.org/image/M0017987EA/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2958,
+            3616
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        },
+        {
+          "archivo": "imagenes/25_abrazo-de-piedra_b.jpg",
+          "ancho": 2664,
+          "alto": 4090,
+          "bytes": 1217930,
+          "sha256": "413427e636c4e33e697144da365b63c6de146255cbde4a1b846b4027dfd2adbd",
+          "fuente": "https://iiif.wellcomecollection.org/image/M0017987EB/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2664,
+            4090
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        },
+        {
+          "archivo": "imagenes/25_abrazo-de-piedra_c.jpg",
+          "ancho": 2256,
+          "alto": 4742,
+          "bytes": 829367,
+          "sha256": "7dc203318f0ef7cb2550251209f07f8b1003fd282502a028612757e206d7c128",
+          "fuente": "https://iiif.wellcomecollection.org/image/M0017987EC/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2256,
+            4742
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        },
+        {
+          "archivo": "imagenes/25_abrazo-de-piedra_d.jpg",
+          "ancho": 2822,
+          "alto": 3794,
+          "bytes": 1133079,
+          "sha256": "f098ec9aa9e2e0a9944c0f650c348e8568c224b6ca99357ba8e4c96ac545c485",
+          "fuente": "https://iiif.wellcomecollection.org/image/M0017987ED/full/full/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2822,
+            3794
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "slug": "arbol-por-poste",
+      "titulo": "Using a shell-stricken tree as a telegraph pole for wires",
+      "autoria": "Central Press Ltd",
+      "fecha": "1914–1918",
+      "tecnica": "Fotografía en blanco y negro",
+      "repositorio": "Nationaal Archief (Países Bajos), vía Europeana",
+      "url": "http://hdl.handle.net/10648/af9d68ba-d0b4-102d-bcf8-003048976d84",
+      "verso": "El universo cambia, pero cuidarse es poner el cuerpo",
+      "nota": "Un árbol herido por la artillería hace de poste. Dos hombres trepan y se abrazan al tronco para que el cable llegue. Abajo, la tropa pasa sin mirar. El verso dice que cuidarse es poner el cuerpo, y aquí lo ponen todos: los que suben y el árbol, que ya no puede dar hojas y sostiene una conversación ajena.",
+      "licencia": {
+        "nombre": "Public Domain Mark 1.0",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "nivel": "A",
+        "evidencia": "edmRights = http://creativecommons.org/publicdomain/mark/1.0/ (API de Europeana, registro 1417)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/26_arbol-por-poste.jpg",
+          "ancho": 3024,
+          "alto": 3887,
+          "bytes": 821986,
+          "sha256": "a3dfa40fcb3ba46d9305a5606b03332c784739e5921a356a2720e28058a58e5c",
+          "fuente": "https://service.archief.nl/iip/d5/6a/91/31/90/93/49/80/b8/33/5f/aa/fd/ba/ae/eb/cd76eb2c-da1b-4c52-8122-6cf0dc97bb9a.jp2/full/max/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3024,
+            3887
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "slug": "globo-agrietado",
+      "titulo": "Glass globe cracked by internal pressure, lámina XIX de The Moon",
+      "autoria": "James Nasmyth (1808–1890)",
+      "fecha": "Ca. 1870–1873 (edición de 1874)",
+      "tecnica": "Heliotipia",
+      "repositorio": "Rijksmuseum (RP-F-2001-7-489-20)",
+      "url": "https://id.rijksmuseum.nl/200628177",
+      "verso": "¿La luna solo acompaña a los que no quedaron enteros?",
+      "nota": "Para explicar los rayos que salen del cráter Tycho, Nasmyth llenó de agua una esfera de vidrio, la selló y la metió en un baño caliente. El agua creció más que el vidrio y lo agrietó desde dentro. Las fisuras parten de un punto y rodean el globo sin deshacerlo. La respuesta al verso está en el experimento: ella tampoco quedó entera, y fue por el agua.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "La ficha 200628177 de data.rijksmuseum.nl declara CC0 para la imagen jEgYE",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "Venía en la lista de partida. El experimento está descrito en el cap. XI de la edición de 1885.",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/27_globo-agrietado.jpg",
+          "ancho": 7552,
+          "alto": 4804,
+          "bytes": 3782397,
+          "sha256": "76ffd081ea63e7466600933626f0ff00e5bde9385c18b2ef619c191405af2dd6",
+          "fuente": "https://iiif.micr.io/jEgYE/full/max/0/default.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            7552,
+            4804
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "slug": "zorro-moche",
+      "titulo": "Bottle with fox head",
+      "autoria": "Artista moche",
+      "fecha": "500–800 d. C.",
+      "tecnica": "Cerámica con engobe, 31,8 × 16,5 × 20,3 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/308408",
+      "verso": "el erotismo puede quedarse, también el enojo, el humor y el error",
+      "nota": "Paredes anota en 1920 un cuento del altiplano: el zorro se enamoró de la Luna, subió al cielo «y la abrazó y besó tanto, que dejó estampadas las manchas que hasta ahora se notan en su brillante faz». La luna tiene la cara marcada por un canino enamorado. Esta botella, mitad persona y mitad zorro, sigue con la boca abierta.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 308408; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "observacion": "El cruce es mío: la botella es de la costa norte del Perú y siglos anterior al relato, recogido en Bolivia (Paredes, 1920, pp. 81–82).",
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/28_zorro-moche.jpg",
+          "ancho": 3914,
+          "alto": 4000,
+          "bytes": 2386781,
+          "sha256": "50b2f90564df3530c8ef72d4bfb06b94cf8f4ef3fe8ef39f4c6f8da074086473",
+          "fuente": "https://images.metmuseum.org/CRDImages/ao/original/DP-23624-001.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3914,
+            4000
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "slug": "carro-lunar",
+      "titulo": "The Carriages used on the Moon and which move by sails",
+      "autoria": "Filippo Morghen (1730 – después de 1807), quizá a partir de J.-P. Hoüel",
+      "fecha": "Ca. 1769",
+      "tecnica": "Aguafuerte",
+      "repositorio": "The Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2023.19.4",
+      "verso": "también el enojo, el humor y el error",
+      "nota": "En la luna de Morghen hay viento, palmeras, elefantes y un quiosco con ruedas que avanza a vela. Todo es falso y está dibujado con seriedad. El poema pide que el humor y el error puedan quedarse; esta es la luna donde vivirían.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "share_license_status = CC0 (API de Cleveland, obra 536589)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/29_carro-lunar.jpg",
+          "ancho": 3400,
+          "alto": 2544,
+          "bytes": 4537764,
+          "sha256": "0cf2c45ae3991fa878249ad9d8c60fff0b3770e0ab61244d9b6846a2ae6d5ceb",
+          "fuente": "https://openaccess-cdn.clevelandart.org/2023.19.4/2023.19.4_print.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3400,
+            2544
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "slug": "melancolia",
+      "titulo": "Evening, Melancholy I",
+      "autoria": "Edvard Munch (1863–1944)",
+      "fecha": "1896",
+      "tecnica": "Xilografía coloreada a mano, 37,7 × 45 cm",
+      "repositorio": "The Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1959.82",
+      "verso": "Acompaña el cansancio, la tristeza sin rencor",
+      "nota": "Un hombre junto al mar después de una ruptura. Según el museo, es una de las dos únicas pruebas conocidas de antes de que Munch serrara el bloque en dos. Es la tristeza en el último momento en que todavía era una sola pieza de madera.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "share_license_status = CC0 (API de Cleveland, obra 136154)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/30_melancolia.jpg",
+          "ancho": 3400,
+          "alto": 2948,
+          "bytes": 9234634,
+          "sha256": "b859b40f620f5d8a5ca7fdea9ed9feb56181ccc6fc14ba6825c3ea5908bed99c",
+          "fuente": "https://openaccess-cdn.clevelandart.org/1959.82/1959.82_print.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            3400,
+            2948
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "slug": "polo-sur-lunar",
+      "titulo": "Lunar Photograph, South Pole",
+      "autoria": "Paul Henry (1848–1905)",
+      "fecha": "1890",
+      "tecnica": "Copia a la albúmina, 22,9 × 16,4 cm",
+      "repositorio": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/267137",
+      "verso": "Una piedra en el cielo que se acerca y aleja eternamente",
+      "nota": "La luna sin círculo ni brillo, reducida a un borde que se deshace en lo oscuro. La albúmina la vuelve parda, casi piel. De cerca deja de ser símbolo y pasa a ser superficie dañada.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "isPublicDomain = true (API del Met, objeto 267137; Open Access publica estas imágenes bajo CC0)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/31_polo-sur-lunar.jpg",
+          "ancho": 2933,
+          "alto": 4000,
+          "bytes": 3683358,
+          "sha256": "6bcef3bf188e19e62c5d9b2ba044aebbb4d7a1c1cf457539b5ea188205a3e481",
+          "fuente": "https://images.metmuseum.org/CRDImages/ph/original/DP-15797-009.jpg",
+          "formato_fuente": "JPEG",
+          "dimensiones_fuente": [
+            2933,
+            4000
+          ],
+          "tratamiento": "JPEG original, sin cambios"
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "slug": "fuga-de-omega",
+      "titulo": "Alpha and Omega: Omega's Flight",
+      "autoria": "Edvard Munch (1863–1944)",
+      "fecha": "1908–1909",
+      "tecnica": "Litografía",
+      "repositorio": "The Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1952.81",
+      "verso": "Podría amar lo que se mueve eternamente, y aun así le diría que se quede",
+      "nota": "Alguien se queda sentado entre piedras con la cara en la mano. Alguien se va nadando hacia la columna de luz de la luna. Munch dibuja la orilla con trazo grueso y la fuga con una línea que apenas pesa. Es el último verso visto desde fuera: ya nadie está a tiempo de decirle que se quede.",
+      "licencia": {
+        "nombre": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "nivel": "A",
+        "evidencia": "share_license_status = CC0 (API de Cleveland, obra 130306)",
+        "comprobada": "2026-12-30"
+      },
+      "bolivia": false,
+      "archivos": [
+        {
+          "archivo": "imagenes/32_fuga-de-omega.jpg",
+          "ancho": 5000,
+          "alto": 3415,
+          "bytes": 6470654,
+          "sha256": "616c23401dabaca71db64a1327f58a63792d84ae428dc7a638cbd52a691c7a72",
+          "fuente": "https://openaccess-cdn.clevelandart.org/1952.81/1952.81_full.tif",
+          "formato_fuente": "TIFF",
+          "dimensiones_fuente": [
+            5000,
+            3415
+          ],
+          "tratamiento": "TIFF convertido a JPEG"
+        }
+      ]
+    }
+  ]
+}
