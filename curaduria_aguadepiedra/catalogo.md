@@ -6,6 +6,7 @@
 - [`imagenes/`](imagenes): los archivos descargados, sin retoques.
 - [`cuaderno/`](cuaderno): el cuaderno de investigación. Allí las imágenes sí están intervenidas.
 - [`ensayo/`](ensayo): *Quedarse piedra*, la investigación imaginada como si hubiera ocurrido antes de escribir el poema.
+- [`indesign/`](indesign): los dos documentos en IDML, para editarlos en InDesign.
 - [`libros_bolivia.md`](libros_bolivia.md): libros de Bolivia y del altiplano en Internet Archive.
 - [`scripts/`](scripts): las búsquedas y la verificación, para repetirlas.
 

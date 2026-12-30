@@ -89,7 +89,7 @@ def img(ref, x, y, w, h, crop=None, foco=(.5, .5), dpi=190, lo="1", hi="99", gam
     s = CACHE / (hashlib.sha1(repr(a).encode()).hexdigest()[:16] + ".jpg")
     if not s.exists():
         _tareas[s] = (ref, w, h, s, crop, foco, dpi, lo, hi, gamma, curva, blur, halo, grano, plano, invertir, rot, espejo)
-    return f'<img src="_cache/{s.name}" alt="" style="left:{x}mm;top:{y}mm;width:{w}mm;height:{h}mm;z-index:{z};{estilo}">'
+    return f'<img src="_cache/{s.name}" data-ref="{ref}" alt="" style="left:{x}mm;top:{y}mm;width:{w}mm;height:{h}mm;z-index:{z};{estilo}">'
 
 
 def facsimil(ref, x, y, w, h, crop, **k):

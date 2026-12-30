@@ -53,7 +53,7 @@ P.append(pliego(
 
 # portadilla
 P.append(pliego(cab(),
-    mano(28, 196, "leer primero sin imágenes  →", 14, -3),
+    mano(28, 196, "leer primero sin imágenes", 14, -3), trazo([(88.5, 196.9), (98, 196.2)], [(95.4, 194.3), (98, 196.2)], [(98, 196.2), (95.9, 198.4)], grosor=.36, amp=.1),
     caja("num", 194, 40, 150, "*"),
     caja("tit", 194, 52, 150, "Aguadepiedra"),
     caja("num", 194, 63, 150, "<i>Caput lupinum</i>"),
